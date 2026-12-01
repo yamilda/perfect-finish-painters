@@ -83,15 +83,15 @@ export default function Header() {
         </div>
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20 sm:h-24">
+        <div className="flex items-center justify-between gap-2 h-20 sm:h-24">
           {/* Logo */}
-          <Link href="/" className="flex items-center">
+          <Link href="/" className="flex items-center shrink-0">
             <Image
               src="/logo.webp"
               alt="Perfect Finish Painters"
               width={320}
               height={80}
-              className={`h-12 sm:h-16 w-auto transition-all duration-300 ${
+              className={`h-10 min-[360px]:h-12 sm:h-16 w-auto transition-all duration-300 ${
                 useSolidHeader ? "" : "brightness-0 invert"
               }`}
               priority
@@ -151,10 +151,11 @@ export default function Header() {
           </nav>
 
           {/* CTA Button */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-2 sm:gap-4">
+            {/* Under 390px the ES toggle lives in the mobile menu only, so the logo keeps its shape. */}
             <Link
               href={langToggle.href}
-              className={`flex items-center gap-1.5 ${phoneColor} ${textHover} transition-colors text-sm font-medium`}
+              className={`hidden min-[390px]:flex items-center gap-1.5 ${phoneColor} ${textHover} transition-colors text-sm font-medium`}
               aria-label={langToggle.title}
               title={langToggle.title}
               hrefLang={langToggle.label === "ES" ? "es" : "en"}
@@ -187,7 +188,8 @@ export default function Header() {
               href="/quiz"
               className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-4 py-2 rounded-full text-sm font-medium transition-colors whitespace-nowrap"
             >
-              Get Free Estimate
+              <span className="sm:hidden">Free Estimate</span>
+              <span className="hidden sm:inline">Get Free Estimate</span>
             </Link>
           </div>
 
