@@ -10,7 +10,7 @@ export interface Review {
 // schema is always truthful (mismatched/inflated counts are a manual-action risk).
 // The `reviews` array below is a curated on-page sample, NOT the full count.
 export const GOOGLE_RATING = "5.0"
-export const GOOGLE_REVIEW_COUNT = "29"
+export const GOOGLE_REVIEW_COUNT = "31" // live Google count, checked Dec 14, 2026
 
 export const reviews: Review[] = [
   {
