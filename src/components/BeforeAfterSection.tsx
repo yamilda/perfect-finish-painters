@@ -86,21 +86,14 @@ const projects = [
     title: "Bathroom Wall Refresh",
     category: "Interior",
     alt: "Before-and-after split image of a small bathroom with walls painted from white to light blue, showing cluttered before and clean after with visible wood flooring.",
-    after: "/bathroom-painting-blue-before-after-linwood-nj.webp",
-    before: "/before/bathroom-painting-blue-linwood-nj.webp",
+    after: "/bathroom-beadboard-ceiling-painting-before-after-ocean-view-nj.webp",
+    before: null,
   },
   {
     title: "Bathroom Paint Transformation",
     category: "Interior",
     alt: "Before-and-after view of a bathroom showing the change from floral wallpaper and beige ceiling to white walls and black ceiling with black tile accents.",
     after: "/bathroom-wallpaper-removal-painting-before-after-absecon-nj.webp",
-    before: null,
-  },
-  {
-    title: "Bathroom Wall Refresh",
-    category: "Interior",
-    alt: "Before-and-after image of a bathroom with walls repainted from white to light blue, showing a cluttered state on the left and a clean, updated space on the right with an octagonal window and white vanity.",
-    after: "/bathroom-beadboard-ceiling-painting-before-after-somers-point-nj.webp",
     before: null,
   },
   {

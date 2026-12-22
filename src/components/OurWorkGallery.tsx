@@ -17,6 +17,7 @@ const galleryCategory: Record<string, string> = {
   "smithville-garage-doors": "Exterior",
   "linwood-epoxy": "Flooring",
   "somers-point-lighthouse": "Exterior",
+  "ocean-view-bathroom": "Interior",
 };
 const verifiedProjects = verifiedJobs.map((p) => ({
   src: p.photo.src,
@@ -153,25 +154,11 @@ const projects = [
     desc: "We painted the vertical paneled walls and wainscoting in a deep maroon color, updating the space from raw wood to a polished, elegant finish.",
   },
   {
-    src: "/bathroom-painting-blue-before-after-linwood-nj.webp",
-    alt: "Before-and-after split image of a small bathroom with walls painted from white to light blue, showing cluttered before and clean after with visible wood flooring.",
-    category: "Interior",
-    title: "Bathroom Wall Refresh",
-    desc: "We painted the bathroom walls in a soft light blue, creating a brighter and more inviting space while protecting the fixtures and floor during the process.",
-  },
-  {
     src: "/bathroom-wallpaper-removal-painting-before-after-absecon-nj.webp",
     alt: "Before-and-after view of a bathroom showing the change from floral wallpaper and beige ceiling to white walls and black ceiling with black tile accents.",
     category: "Interior",
     title: "Bathroom Paint Transformation",
     desc: "Removed outdated floral wallpaper and painted the walls white and ceiling black for a sleek, modern bathroom update.",
-  },
-  {
-    src: "/bathroom-beadboard-ceiling-painting-before-after-somers-point-nj.webp",
-    alt: "Before-and-after image of a bathroom with walls repainted from white to light blue, showing a cluttered state on the left and a clean, updated space on the right with an octagonal window and white vanity.",
-    category: "Interior",
-    title: "Bathroom Wall Refresh",
-    desc: "Transformed the bathroom by painting the walls and ceiling in a soft light blue, enhancing the space around the white vanity, toilet, and octagonal window.",
   },
   {
     src: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",

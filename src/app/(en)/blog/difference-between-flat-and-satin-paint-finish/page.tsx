@@ -122,14 +122,14 @@ export default function FlatVsSatinPost() {
 
             <figure className="my-8 rounded-2xl overflow-hidden shadow-lg not-prose">
               <Image
-                src="/bathroom-painting-blue-before-after-linwood-nj.webp"
-                alt="Bathroom walls repainted in satin blue before and after in Linwood NJ"
-                width={1200}
-                height={675}
+                src="/bathroom-beadboard-ceiling-painting-before-after-ocean-view-nj.webp"
+                alt="Bathroom walls repainted in satin blue, before and after, in Ocean View NJ"
+                width={1440}
+                height={1097}
                 className="w-full h-auto"
                 loading="lazy"
               />
-              <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Bathroom in Linwood — satin finish was the call here. Wipeable, humidity-tolerant, and it stays uniform after touch-ups.</figcaption>
+              <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Bathroom in Ocean View — satin finish was the call here. Wipeable, humidity-tolerant, and it stays uniform after touch-ups.</figcaption>
             </figure>
 
             <h2 className="text-2xl font-bold text-[#1e3a5f] mt-10 mb-4">Why Is Satin Paint the Workhorse?</h2>

@@ -2,6 +2,12 @@
 // prefilled message (service/town when the page knows them). Phones open the
 // messaging app; desktop visitors still see the number to text.
 // `?&body=` is the form both iOS and Android Messages accept.
+//
+// English pages also get "Or send a quick request" next to it: the short form with
+// photo upload (QuickEstimate.tsx), opened in a dialog. Pass quick={false} where a
+// form is already on screen.
+
+import QuickEstimateButton from "@/components/QuickEstimate";
 
 const SMS_NUMBER = "+16093774226";
 export const TEXT_NUMBER_DISPLAY = "(609) 377-4226";
@@ -23,16 +29,19 @@ interface Props {
   lang?: "en" | "es";
   align?: "start" | "center";
   className?: string;
+  /** Show the quick-request button (English only). */
+  quick?: boolean;
 }
 
-export default function TextPhotosLink({ service, town, tone = "light", lang = "en", align = "start", className = "" }: Props) {
+export default function TextPhotosLink({ service, town, tone = "light", lang = "en", align = "start", className = "", quick = true }: Props) {
   const color =
     tone === "dark"
       ? "text-white/85 hover:text-white decoration-white/40"
       : "text-[#1e3a5f] hover:text-[#2563eb] decoration-[#2563eb]/40";
   const justify = align === "center" ? "justify-center text-center" : "justify-center sm:justify-start text-center sm:text-left";
+  const withQuick = quick && lang === "en";
   return (
-    <p className={`mt-4 flex ${justify} ${className}`}>
+    <div className={`mt-4 flex flex-wrap items-center gap-x-6 gap-y-3 ${justify} ${className}`}>
       <a
         href={smsHref({ service, town, lang })}
         className={`inline-flex items-center gap-2 text-[15px] sm:text-base font-medium underline underline-offset-4 transition-colors ${color}`}
@@ -52,6 +61,7 @@ export default function TextPhotosLink({ service, town, tone = "light", lang = "
           </span>
         )}
       </a>
-    </p>
+      {withQuick && <QuickEstimateButton service={service} town={town} tone={tone} placement={tone === "dark" ? "cta" : "hero"} />}
+    </div>
   );
 }

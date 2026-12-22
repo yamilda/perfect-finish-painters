@@ -71,7 +71,7 @@ const projects = [
     title: "Paneled Wall Transformation",
   },
   {
-    src: "/bathroom-painting-blue-before-after-linwood-nj.webp",
+    src: "/bathroom-beadboard-ceiling-painting-before-after-ocean-view-nj.webp",
     alt: "Before-and-after split image of a small bathroom with walls painted from white to light blue, showing cluttered before and clean after with visible wood flooring.",
     category: "Interior",
     title: "Bathroom Wall Refresh",
@@ -81,12 +81,6 @@ const projects = [
     alt: "Before-and-after view of a bathroom showing the change from floral wallpaper and beige ceiling to white walls and black ceiling with black tile accents.",
     category: "Interior",
     title: "Bathroom Paint Transformation",
-  },
-  {
-    src: "/bathroom-beadboard-ceiling-painting-before-after-somers-point-nj.webp",
-    alt: "Before-and-after image of a bathroom with walls repainted from white to light blue, showing a cluttered state on the left and a clean, updated space on the right with an octagonal window and white vanity.",
-    category: "Interior",
-    title: "Bathroom Wall Refresh",
   },
   {
     src: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",

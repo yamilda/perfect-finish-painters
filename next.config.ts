@@ -19,6 +19,19 @@ const nextConfig: NextConfig = {
         destination: "/deck-staining",
         permanent: true,
       },
+      // One bathroom job was posted twice under the wrong towns (Linwood and
+      // Somers Point). Brandon confirmed Dec 22, 2026 it is in Ocean View; the old
+      // image URLs (possibly in Google Images) go to the single renamed file.
+      ...[
+        "/bathroom-painting-blue-before-after-linwood-nj.webp",
+        "/bathroom-beadboard-ceiling-painting-before-after-somers-point-nj.webp",
+        "/before/bathroom-painting-blue-linwood-nj.webp",
+        "/before/bathroom-painting-blue-linwood-nj.jpg",
+      ].map((source) => ({
+        source,
+        destination: "/bathroom-beadboard-ceiling-painting-before-after-ocean-view-nj.webp",
+        permanent: true,
+      })),
     ];
   },
   async headers() {

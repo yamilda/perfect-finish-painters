@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
 };
 
-const lastUpdated = "November 15, 2026";
+const lastUpdated = "December 22, 2026";
 
 export default function PrivacyPage() {
   const breadcrumbJsonLd = {
@@ -77,8 +77,8 @@ export default function PrivacyPage() {
           <ul className="list-disc pl-6 space-y-2">
             <li>
               <strong>Contact and project details</strong> — name, phone number, email address,
-              project address, and any notes or photos you submit through our estimate quiz,
-              contact form, WhatsApp, email, or phone call.
+              project address or town, and any notes or photos you submit through our estimate
+              quiz, quick estimate form, contact form, text message, WhatsApp, email, or phone call.
             </li>
             <li>
               <strong>Usage data</strong> — pages visited, referring URL, approximate location
@@ -116,7 +116,8 @@ export default function PrivacyPage() {
           <p>We share limited information only with service providers that help us run the business:</p>
           <ul className="list-disc pl-6 space-y-2">
             <li><strong>Vercel</strong> — website hosting and aggregated page-view analytics.</li>
-            <li><strong>SJ Tech Solution LLC</strong> — our website provider; runs Semetry analytics and delivers contact-form messages to us.</li>
+            <li><strong>SJ Tech Solution LLC</strong> — our website provider; runs Semetry analytics and delivers contact-form and quick-request messages to us.</li>
+            <li><strong>Senku</strong> — the estimate and customer software (run by SJ Tech) where your estimate request and photos are stored for us.</li>
             <li><strong>Google</strong> — Analytics, Ads, and Google Business Profile.</li>
             <li><strong>Meta (Facebook)</strong> — Pixel for ad measurement and retargeting.</li>
             <li><strong>Email provider</strong> — to receive and respond to your messages.</li>
@@ -127,6 +128,25 @@ export default function PrivacyPage() {
             We may also disclose information if required by law, court order, or to enforce our
             terms or protect our rights.
           </p>
+
+          <h2 id="sms" className="text-2xl font-bold text-[#1e3a5f] mt-10 mb-4">Text Messages (SMS)</h2>
+          <p>
+            If you check &ldquo;OK to text me about my estimate&rdquo; on our quick estimate form or
+            estimate quiz, or you text us first, we may text you about your estimate and your
+            project (questions, photos, scheduling). Checking the box is optional and is never
+            required to get an estimate.
+          </p>
+          <ul className="list-disc pl-6 space-y-2">
+            <li>Message frequency varies with your project.</li>
+            <li>Msg &amp; data rates may apply.</li>
+            <li>Reply <strong>STOP</strong> to opt out at any time. Reply <strong>HELP</strong> for help, or call (609) 377-4226.</li>
+            <li>
+              We do not sell or share your mobile number or your text-message consent with third
+              parties or affiliates for their marketing or promotional purposes. Text-messaging
+              opt-in data and consent are not shared with any third party, except the service
+              providers that deliver our messages for us.
+            </li>
+          </ul>
 
           <h2 className="text-2xl font-bold text-[#1e3a5f] mt-10 mb-4">How Long We Keep It</h2>
           <p>

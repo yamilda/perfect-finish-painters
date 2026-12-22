@@ -185,6 +185,23 @@ export const projects: Project[] = [
       alt: "Before and after of a wooden garden lighthouse in Somers Point, NJ: weathered tan finish refinished bright white",
     },
   },
+  // Town confirmed by Brandon on Dec 22, 2026 ("that job is in Ocean View"). It was
+  // listed twice before, as Linwood and as Somers Point. Ocean View (Dennis Township,
+  // Cape May County) has no town page, so there is no townSlug.
+  {
+    id: "ocean-view-bathroom",
+    place: "Ocean View",
+    title: "Bathroom wall refresh",
+    summary:
+      "Bathroom walls repainted from white to a soft light blue around the white vanity and octagonal window, with the fixtures and floor protected the whole time.",
+    service: { label: "Interior painting", href: "/interior-painting" },
+    photo: {
+      src: "/bathroom-beadboard-ceiling-painting-before-after-ocean-view-nj.webp",
+      width: 1440,
+      height: 1097,
+      alt: "Before and after of a bathroom in Ocean View, NJ: white walls repainted a soft light blue around the white vanity, toilet and octagonal window",
+    },
+  },
 ];
 
 export const projectById = (id: string) => projects.find((p) => p.id === id);

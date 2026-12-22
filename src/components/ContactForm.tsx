@@ -126,7 +126,7 @@ export default function ContactForm() {
                 Call Us
               </a>
             </div>
-            <TextPhotosLink />
+            <TextPhotosLink quick={false} />
           </div>
 
           {/* Right: Contact form — POSTs to /api/lead (Senku + owner email, SJ Tech BCC) */}

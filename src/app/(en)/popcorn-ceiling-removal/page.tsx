@@ -68,7 +68,7 @@ export default function PopcornCeilingRemovalPage() {
 
     },
     mainEntity: [
-      { "@type": "Question", name: "How much does popcorn ceiling removal cost in NJ?", acceptedAnswer: { "@type": "Answer", text: "Popcorn ceiling removal in Atlantic County typically costs $2-$4 per square foot depending on ceiling height, room size, and whether asbestos testing is needed. Most single rooms run $400-$800. Free estimates — call 609-377-4226." } },
+      { "@type": "Question", name: "How much does popcorn ceiling removal cost in NJ?", acceptedAnswer: { "@type": "Answer", text: "Popcorn ceiling removal is about $1,200 per room, depending on room size. Ceiling height, the condition of the surface underneath, and asbestos testing (if your ceiling needs it) are listed in your free written estimate. Free estimates — call 609-377-4226." } },
       { "@type": "Question", name: "Does popcorn ceiling contain asbestos?", acceptedAnswer: { "@type": "Answer", text: "Popcorn ceilings installed before 1980 may contain asbestos. We recommend testing before removal. If asbestos is present, a licensed abatement contractor handles removal before we do the finish work." } },
       { "@type": "Question", name: "How long does popcorn ceiling removal take?", acceptedAnswer: { "@type": "Answer", text: "A single room typically takes one day including scraping, skim coating, and priming. Larger projects or homes with multiple rooms take 2-4 days. Painting the finished ceiling adds one more day." } },
       { "@type": "Question", name: "Can you paint over popcorn ceilings instead of removing them?", acceptedAnswer: { "@type": "Answer", text: "Yes. If the popcorn texture is in good condition and you like the look, we can paint over it. However, most homeowners prefer removal for a clean, modern smooth finish that increases home value." } },
@@ -199,7 +199,7 @@ export default function PopcornCeilingRemovalPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-6">How Much Does Popcorn Ceiling Removal Cost in Atlantic County, NJ?</h2>
           </ScrollReveal>
           <p className="text-[#64748b] text-lg leading-relaxed">
-            Most rooms cost between <strong className="text-[#1e3a5f]">$400 and $800</strong> depending on room size, ceiling height, and the condition of the surface underneath. Multi-room projects often qualify for volume pricing. We provide free, detailed estimates before any work begins — no surprises and no obligation. Take our 60-second quiz or call (609) 377-4226 to get started.
+            Popcorn ceiling removal is about <strong className="text-[#1e3a5f]">$1,200 per room</strong>, depending on room size. Ceiling height and the condition of the surface underneath can change the price, and your written estimate spells that out. Multi-room projects often qualify for volume pricing. We provide free, detailed estimates before any work begins — no surprises and no obligation. Take our 60-second quiz or call (609) 377-4226 to get started.
           </p>
           <PriceIncludesNote>
             masking the room for dust, scraping the texture, skim coating where the ceiling needs it, priming, ceiling paint, and cleanup. These are typical ranges, not quotes. Asbestos testing, water damage, and replacing drywall (like the Mays Landing ceiling above) are listed in your free written estimate if your ceiling needs them.

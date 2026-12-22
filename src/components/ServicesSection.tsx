@@ -32,7 +32,7 @@ const services: ServiceCard[] = [
       "Skim coating where needed",
       "Primed & painted",
       "Full ceiling rebuilds when needed",
-      "Most single rooms $400–$800",
+      "About $1,200 per room, depending on size",
     ],
     icon: (
       <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">

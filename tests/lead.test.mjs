@@ -237,3 +237,124 @@ test("contact form: a held reply still shows the thank-you but fires no Lead ana
   assert.equal(form.match(/\bheld\b/g).length, 1);
   assert.match(submit, /\n      setStatus\("sent"\);\n/);
 });
+
+// ── Quick estimate form (Dec 22, 2026): town, photos, SMS consent ──────────────
+import { validatePhotos, sniffPhoto, normalizeLead, PHOTO_LIMITS } from "../src/lib/lead.ts";
+
+const JPEG = new Uint8Array([0xff, 0xd8, 0xff, 0xe0, 0, 16, 0x4a, 0x46, 0x49, 0x46, 0, 1]);
+const PNG = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 0, 0, 0, 13]);
+const WEBP = new TextEncoder().encode("RIFF\0\0\0\0WEBPVP8 ");
+const quick = {
+  formType: "quick",
+  name: "Casey Example",
+  phone: "609-555-0142",
+  town: "Egg  Harbor Township",
+  service: "Popcorn Ceiling Removal",
+  notes: "Two bedrooms.",
+  smsConsent: "true",
+  page: "/popcorn-ceiling-removal",
+  website: "",
+  submissionId: ID,
+  elapsedMs: 9000,
+};
+
+function senkuReplies(senku) {
+  const calls = [];
+  const fetchFn = async (url, init) => {
+    calls.push({ url: String(url), init });
+    if (String(url) === GUARD_URL) return Response.json({ verdict: "pass" });
+    if (String(url) === SENKU_URL) return senku(init);
+    return new Response("{}", { status: 200 });
+  };
+  return { calls, fetchFn };
+}
+
+test("quick form with photos: Senku first (multipart: town, consent, page, photos), then an email that links the stored photos", async () => {
+  const { photos } = validatePhotos([JPEG, PNG]);
+  const links = ["https://files.example/quiz-photos/a.jpg?token=1", "https://files.example/quiz-photos/b.png?token=2"];
+  const f = senkuReplies(() => Response.json({ success: true, photoLinks: links }, { status: 201 }));
+  const r = await handleLead(quick, ENV, f.fetchFn, photos);
+  assert.deepEqual(r, { status: 200, body: { ok: true, id: ID } });
+  assert.deepEqual(f.calls.map((c) => c.url), [GUARD_URL, SENKU_URL, RESEND_URL]);
+
+  const guardBody = JSON.parse(f.calls[0].init.body);
+  assert.equal(guardBody.formType, "quick-form");
+  assert.deepEqual(guardBody.lead.fields, { service: "Popcorn Ceiling Removal", town: "Egg Harbor Township" });
+
+  const fd = f.calls[1].init.body;
+  assert.ok(fd instanceof FormData);
+  assert.equal(fd.get("slug"), "perfect-finish-painters");
+  assert.equal(fd.get("address"), "Egg Harbor Township");
+  assert.equal(fd.get("projectTypes"), "Popcorn Ceiling Removal");
+  assert.equal(fd.get("leadSource"), "quick-form");
+  assert.equal(fd.get("smsConsent"), "true");
+  assert.equal(fd.get("landing_page"), "/popcorn-ceiling-removal");
+  assert.equal(fd.get("utm_source"), "website");
+  const sent = fd.getAll("photos");
+  assert.deepEqual(sent.map((p) => [p.name, p.type]), [["photo-1.jpg", "image/jpeg"], ["photo-2.png", "image/png"]]);
+
+  const email = JSON.parse(f.calls[2].init.body);
+  assert.match(email.subject, /^New quick estimate request — Casey Example$/);
+  assert.equal("attachments" in email, false);
+  for (const l of links) assert.ok(email.text.includes(l) && email.html.includes(l.replace(/&/g, "&amp;")));
+  assert.match(email.text, /Town: Egg Harbor Township/);
+  assert.match(email.text, /OK to text about this estimate: Yes/);
+});
+
+test("quick form with photos: Senku down still emails Brandon, with the photos attached", async () => {
+  const { photos } = validatePhotos([JPEG]);
+  const f = senkuReplies(() => new Response("down", { status: 500 }));
+  const r = await handleLead(quick, ENV, f.fetchFn, photos);
+  assert.equal(r.status, 200);
+  const email = JSON.parse(f.calls[2].init.body);
+  assert.equal(email.attachments.length, 1);
+  assert.equal(email.attachments[0].filename, "photo-1.jpg");
+  assert.equal(Buffer.from(email.attachments[0].content, "base64").subarray(0, 3).toString("hex"), "ffd8ff");
+  assert.match(email.text, /1 photo\(s\) attached/);
+});
+
+test("quick form: the honeypot and the spam guard still stop it before any delivery", async () => {
+  const { photos } = validatePhotos([JPEG]);
+  const bot = senkuReplies(() => Response.json({ success: true }));
+  assert.deepEqual(await handleLead({ ...quick, website: "https://spam.example" }, ENV, bot.fetchFn, photos), { status: 200, body: { ok: true } });
+  assert.equal(bot.calls.length, 0);
+  const spam = fakeFetch(() => Response.json({ verdict: "spam" }));
+  const r = await handleLead(quick, ENV, spam.fetchFn, photos);
+  assert.equal(r.body.held, true);
+  assert.deepEqual(spam.urls(), [GUARD_URL]);
+});
+
+test("photos: only real JPEG/PNG/WebP bytes, at most 5, size-capped", () => {
+  assert.equal(sniffPhoto(JPEG).type, "image/jpeg");
+  assert.equal(sniffPhoto(PNG).type, "image/png");
+  assert.equal(sniffPhoto(WEBP).type, "image/webp");
+  assert.equal(sniffPhoto(new TextEncoder().encode("<svg onload=alert(1)>")), null);
+  assert.equal(sniffPhoto(new TextEncoder().encode("GIF89a....")), null);
+  assert.equal(validatePhotos([JPEG, new TextEncoder().encode("<html>")]).ok, false);
+  assert.equal(validatePhotos(Array(6).fill(JPEG)).ok, false);
+  const big = new Uint8Array(PHOTO_LIMITS.eachBytes + 1); big.set(JPEG);
+  assert.equal(validatePhotos([big]).ok, false);
+  const ok = validatePhotos([JPEG, PNG, WEBP]);
+  assert.deepEqual(ok.photos.map((p) => p.name), ["photo-1.jpg", "photo-2.png", "photo-3.webp"]);
+});
+
+test("normalizeLead: SMS consent only on an explicit yes; formType and page are checked", () => {
+  assert.equal(normalizeLead({ ...quick }).lead.smsConsent, true);
+  for (const v of ["false", "", undefined, "yes please", 1]) {
+    assert.equal("smsConsent" in normalizeLead({ ...quick, smsConsent: v }).lead, false, String(v));
+  }
+  assert.equal(normalizeLead({ ...quick, formType: "admin" }).ok, false);
+  assert.equal("page" in normalizeLead({ ...quick, page: "https://evil.example/x" }).lead, false);
+  assert.equal(normalizeLead({ ...quick, town: "x".repeat(61) }).ok, false);
+});
+
+const quickForm = readFileSync(new URL("../src/components/QuickEstimate.tsx", import.meta.url), "utf8");
+test("quick form markup: Semetry can name it, honeypot present, consent box unchecked and optional", () => {
+  assert.match(quickForm, /<form id=\{formId\} name="quick-estimate" aria-label="Quick estimate request"/);
+  assert.match(quickForm, /name="website" tabIndex=\{-1\}/);
+  assert.match(quickForm, /<input type="checkbox" name="smsConsent" className=/);
+  assert.doesNotMatch(quickForm, /defaultChecked|name="smsConsent"[^>]*required/);
+  // lead_success + Meta Lead only when SJ Tech's guard did not hold it.
+  assert.match(quickForm, /if \(data\.held !== true\) \{\n\s+track\("lead_success"/);
+  assert.match(quickForm, /fetch\("\/api\/lead", \{ method: "POST", body \}\)/);
+});
