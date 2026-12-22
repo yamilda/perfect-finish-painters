@@ -30,16 +30,16 @@ export default function SherwinWilliamsBannerES() {
                 <svg className="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                 </svg>
-                Exclusivo Sherwin-Williams
+                Pintura Sherwin-Williams
               </div>
               <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">
-                Solo Usamos Pintura de Dise&ntilde;ador Sherwin-Williams
+                Usamos Principalmente Pintura Premium Sherwin-Williams
               </h3>
               <p className="text-white/80 text-sm sm:text-base leading-relaxed max-w-2xl">
-                Cada proyecto recibe lo mejor — usamos exclusivamente las l&iacute;neas premium de Sherwin-Williams incluyendo{" "}
+                Nuestras pinturas principales son las l&iacute;neas premium de Sherwin-Williams, incluyendo{" "}
                 <span className="text-[#60a5fa] font-semibold">Duration</span> exterior con tecnolog&iacute;a PermaLast&#174; que ofrece 70% m&aacute;s grosor de pel&iacute;cula sin descascararse ni ampollarse, y{" "}
                 <span className="text-[#60a5fa] font-semibold">Emerald</span> interior — pintura y primer en uno con bloqueo avanzado de manchas, protecci&oacute;n antimicrobiana y lavabilidad excepcional.
-                Ambas tienen menos de 50 g/L de VOC y ofrecen cobertura real en una sola capa.
+                Ambas tienen menos de 50 g/L de VOC. Aplicamos primer donde la superficie lo necesita (drywall nuevo, parches, manchas, cambios fuertes de color) y luego las manos de acabado que el trabajo requiere, normalmente dos. &iquest;Prefiere otra marca o un color espec&iacute;fico? Solo d&iacute;ganos.
               </p>
             </div>
 
@@ -60,7 +60,7 @@ export default function SherwinWilliamsBannerES() {
                 href="/quiz"
                 className="inline-flex items-center gap-2 bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-colors"
               >
-                Estimado Gratis
+                Mi Estimado Gratis
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>

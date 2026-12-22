@@ -11,6 +11,8 @@ import FloatingCTA from "@/components/FloatingCTA";
 import SherwinWilliamsBanner from "@/components/SherwinWilliamsBanner";
 import ToughJobsCard from "@/components/ToughJobsCard";
 import HolidayLightingPromo from "@/components/HolidayLightingPromo";
+import GoogleRatingBadge from "@/components/GoogleRatingBadge";
+import TextPhotosLink from "@/components/TextPhotosLink";
 import { HOLIDAY_LIGHTING_PROMO, GOVEE_PAGE_HREF } from "@/data/promo";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, reviews } from "@/data/reviews";
 
@@ -42,27 +44,43 @@ export const metadata: Metadata = {
   },
 };
 
+// Core services first (Brandon, Dec 21: popcorn ceilings, skim coating, drywall
+// restoration and larger repaints get more prominence). Photos are verified jobs.
 const services = [
   {
-    title: "Interior Painting",
-    desc: "Walls, ceilings, trim, and accent walls.",
-    image: "/basement-room-painting-flooring-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of a basement room in Egg Harbor Township: patched gray walls and a covered floor, then lilac walls and wood-look flooring under a drop ceiling",
-    href: "/interior-painting",
+    title: "Interior & Whole-House Repaints",
+    desc: "Single rooms to whole homes, foyers and stairwells.",
+    image: "/projects/great-room-painting-before-after-northfield-nj.webp",
+    alt: "Before and after of a Northfield, NJ great room with a vaulted ceiling and arched windows: tan walls repainted a light neutral",
+    href: "/interior-painting#whole-house-repaints",
+  },
+  {
+    title: "Popcorn Ceiling Removal",
+    desc: "Scraped, skim coated smooth, primed and painted.",
+    image: "/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp",
+    alt: "Smooth, freshly textured and painted ceiling after popcorn removal in a Mays Landing, NJ home",
+    href: "/popcorn-ceiling-removal",
+  },
+  {
+    title: "Drywall Repair & Skim Coating",
+    desc: "Patches, cracks, water damage, full restoration.",
+    image: "/projects/drywall-finishing-before-after-egg-harbor-township-nj.webp",
+    alt: "Before and after in Egg Harbor Township, NJ: open studs with insulation, then smooth finished white drywall",
+    href: "/drywall-repair#skim-coating",
   },
   {
     title: "Exterior Painting",
     desc: "Siding, shutters, doors, and trim.",
-    image: "/exterior-siding-staining-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame",
+    image: "/projects/exterior-repaint-white-to-green-before-after-hamilton-township-nj.webp",
+    alt: "Before and after of a house in Hamilton Township, NJ: white siding repainted olive green with white trim",
     href: "/exterior-painting",
   },
   {
-    title: "Drywall Repairs",
-    desc: "Holes, cracks, and surface restoration.",
-    image: "/drywall-ceiling-repair-before-after-mays-landing-nj.webp",
-    alt: "Before and after of a stained, patched drywall ceiling in a Mays Landing living area repaired and painted smooth white, with walls going from beige to light gray",
-    href: "/drywall-repair",
+    title: "Garage Makeovers",
+    desc: "Drywall, paint, and epoxy floors.",
+    image: "/projects/garage-golf-simulator-room-before-after-egg-harbor-township-nj.webp",
+    alt: "Before and after of a garage in Egg Harbor Township, NJ turned into a golf simulator room with a flake epoxy floor",
+    href: "/garage-makeovers",
   },
   {
     title: "Flooring",
@@ -71,6 +89,17 @@ const services = [
     alt: "Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim",
     href: "/flooring",
   },
+];
+
+const moreServices = [
+  { label: "Cabinet painting", href: "/cabinet-painting" },
+  { label: "Ceiling painting", href: "/ceiling-painting" },
+  { label: "Wallpaper removal", href: "/wallpaper-removal" },
+  { label: "Deck staining", href: "/deck-staining" },
+  { label: "Fence staining", href: "/fence-staining" },
+  { label: "Epoxy floors", href: "/epoxy-floor-coating" },
+  { label: "Garage doors", href: "/garage-door-painting" },
+  { label: "Commercial", href: "/commercial-painting" },
 ];
 
 // aggregateRating + review live here (not in the root layout) because ReviewsSection
@@ -270,7 +299,7 @@ export default function Home() {
                 href="/quiz"
                 className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center gap-2 shadow-lg shadow-black/25"
               >
-                Start 60-Second Quiz
+                Get My Free Estimate
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
@@ -284,6 +313,10 @@ export default function Home() {
                 </svg>
                 Or call us directly
               </a>
+            </div>
+            <TextPhotosLink tone="dark" align="center" className="lg:justify-start lg:text-left" />
+            <div className="mt-5 flex justify-center lg:justify-start">
+              <GoogleRatingBadge tone="dark" />
             </div>
             <div className="flex flex-wrap justify-center lg:justify-start gap-4 sm:gap-6 mt-8 text-sm text-white/80">
               <span className="flex items-center gap-2">
@@ -352,7 +385,7 @@ export default function Home() {
               Professional painting and home improvement in Mays Landing and throughout South Jersey.
             </p>
           </ScrollReveal>
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
             {services.map((s) => (
               <ScrollReveal key={s.title}>
                 <Link href={s.href} className="group block">
@@ -373,8 +406,17 @@ export default function Home() {
               </ScrollReveal>
             ))}
           </div>
+          <p className="text-center text-sm text-[#64748b] mt-6 leading-relaxed">
+            Also:{" "}
+            {moreServices.map((m, i) => (
+              <span key={m.href}>
+                <Link href={m.href} className="text-[#1e3a5f] hover:text-[#2563eb] underline underline-offset-2">{m.label}</Link>
+                {i < moreServices.length - 1 ? " · " : ""}
+              </span>
+            ))}
+          </p>
           <ScrollReveal>
-            <div className="text-center mt-8">
+            <div className="text-center mt-6">
               <Link
                 href="/services"
                 className="inline-flex items-center gap-2 text-[#2563eb] hover:text-[#1d4ed8] font-semibold transition-colors"

@@ -7,6 +7,10 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import ServiceTestimonials from "@/components/ServiceTestimonials";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
+import { projectById, type Project } from "@/data/projects";
+import TextPhotosLink from "@/components/TextPhotosLink";
 
 export const metadata: Metadata = {
   title: "Interior Painting in Atlantic County NJ | Perfect Finish",
@@ -33,6 +37,12 @@ export const metadata: Metadata = {
   },
 };
 
+// Real interior jobs with verified towns (photos Brandon sent Dec 14-15, 2026).
+const recentInterior = ["northfield-great-room", "northfield-office", "estell-manor-bedroom"]
+  .map(projectById)
+  .filter((p): p is Project => Boolean(p));
+const foyer = projectById("northfield-foyer")!;
+
 export default function InteriorPaintingPage() {
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -48,7 +58,8 @@ export default function InteriorPaintingPage() {
     "@context": "https://schema.org",
     "@type": "Service",
     name: "Interior Painting",
-    description: "Professional interior painting for walls, ceilings, trim, baseboards, doors, and accent walls. Includes surface prep, priming, and premium paint application. Most rooms completed in 1 day.",
+    description: "Professional interior painting for walls, ceilings, trim, baseboards, doors, and accent walls, from single rooms to whole-house repaints. Includes surface prep, primer where needed, and premium paint application. Most single rooms take about a day.",
+    image: [foyer, ...recentInterior].map((p) => `https://perfectfinishpainter.com${p.photo.src}`),
     provider: { "@id": "https://perfectfinishpainter.com/#business" },
     areaServed: areaServedCities,
     url: "https://perfectfinishpainter.com/interior-painting",
@@ -67,9 +78,9 @@ export default function InteriorPaintingPage() {
     },
     mainEntity: [
       { "@type": "Question", name: "How much does interior painting cost in Mays Landing NJ?", acceptedAnswer: { "@type": "Answer", text: "Most interior rooms in Atlantic County cost between $500 and $1,000 depending on room size, wall condition, and paint quality. We offer free estimates — call 609-377-4226." } },
-      { "@type": "Question", name: "How long does it take to paint a room?", acceptedAnswer: { "@type": "Answer", text: "A single room typically takes one day. A full interior takes 3 to 5 days depending on size and prep work needed." } },
+      { "@type": "Question", name: "How long does it take to paint a room?", acceptedAnswer: { "@type": "Answer", text: "A single room typically takes about a day. A full interior usually takes 3 to 5 days, depending on the size of the home, the prep work, and how big the color changes are. You get the schedule with your estimate." } },
       { "@type": "Question", name: "Do you move furniture before painting?", acceptedAnswer: { "@type": "Answer", text: "Yes. We shift furniture to the center of the room and cover it with drop cloths. For larger or fragile items we may ask you to move them before we arrive." } },
-      { "@type": "Question", name: "What paint brands do you use for interior painting?", acceptedAnswer: { "@type": "Answer", text: "We use premium paints from Benjamin Moore and Sherwin-Williams. We can also apply paint you supply. We always use low-VOC formulas for better indoor air quality." } },
+      { "@type": "Question", name: "What paint brands do you use for interior painting?", acceptedAnswer: { "@type": "Answer", text: "We primarily use Sherwin-Williams, usually Emerald or Duration Home on walls. If you want a specific product or color from another brand, such as Benjamin Moore, we can use it, and we can also apply paint you supply. We use low-VOC formulas for better indoor air quality." } },
       { "@type": "Question", name: "Do you serve Northfield, Linwood, and Egg Harbor Township for interior painting?", acceptedAnswer: { "@type": "Answer", text: "Yes. We handle interior painting throughout Atlantic County including Mays Landing, Northfield, Linwood, EHT, Galloway, Somers Point, and all surrounding towns." } },
     ],
   };
@@ -108,21 +119,23 @@ export default function InteriorPaintingPage() {
                 Whether it&apos;s a single room refresh or a whole-home makeover, Perfect Finish Painters delivers clean, professional interior painting throughout Mays Landing and South Jersey. We handle walls, ceilings, trim, baseboards, doors, and accent walls — all with proper prep and premium paint. We handle interior painting jobs across Atlantic County — from older craftsman homes in Northfield and Linwood to new construction in Egg Harbor Township and Galloway.
               </p>
               <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
-                Most rooms in the Mays Landing area cost between <strong className="text-[#1e3a5f]">$500 and $1,000</strong> depending on room size, wall condition, and paint quality. A single room typically takes one day to complete, while a full interior takes 3 to 5 days.
+                Most rooms in the Mays Landing area cost between <strong className="text-[#1e3a5f]">$500 and $1,000</strong> depending on room size, wall condition, and paint quality. A single room typically takes about a day; a full interior usually takes 3 to 5 days, depending on size and prep.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                  Get Free Estimate
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                <Link href="/quiz?service=interior-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+                  Get My Free Estimate
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
                 </Link>
-                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
                   Call (609) 377-4226
                 </a>
               </div>
+              <TextPhotosLink service="Interior painting" />
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/basement-room-painting-flooring-before-after-egg-harbor-township-nj.webp" alt="Before and after of a basement room in Egg Harbor Township: patched gray walls and a covered floor, then lilac walls and wood-look flooring under a drop ceiling" width={600} height={450} className="w-full h-auto" />
+                <Image src={foyer.photo.src} alt={foyer.photo.alt} width={foyer.photo.width} height={foyer.photo.height} priority sizes="(max-width: 1024px) 100vw, 430px" className="w-full h-auto" />
+                <p className="bg-white text-[#64748b] text-sm px-4 py-3">Before and after: a two-story foyer we repainted in Northfield, NJ.</p>
               </div>
             </ScrollReveal>
           </div>
@@ -136,11 +149,52 @@ export default function InteriorPaintingPage() {
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Room-by-Room Interior Painting — Living Rooms, Bedrooms, Kitchens &amp; Bathrooms</h3>
           <p className="text-[#64748b] mb-4">Every room has different demands. Kitchens and bathrooms need moisture-resistant paint that can handle humidity and splashes. Living rooms and bedrooms need durable finishes that look great and clean up easily. We choose the right product for each space.</p>
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Accent Walls &amp; Custom Color Matching</h3>
-          <p className="text-[#64748b] mb-4">Want to make a statement? We create clean accent walls and can match any color you bring us. We work with Benjamin Moore, Sherwin-Williams, and other premium brands to get the exact shade you&apos;re looking for.</p>
+          <p className="text-[#64748b] mb-4">Want to make a statement? We create clean accent walls and can match any color you bring us. We primarily use Sherwin-Williams, and we can color-match a shade from another brand&apos;s fan deck so you get the exact color you&apos;re looking for.</p>
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Ceiling &amp; Trim Painting</h3>
           <p className="text-[#64748b] mb-4">Fresh ceilings brighten a room instantly, and clean trim ties the whole look together. We tape every edge, cut clean lines, and deliver a finished result that makes the entire room feel new.</p>
           <h2 className="text-2xl font-bold text-[#1e3a5f] mt-12 mb-4">How Much Does Interior Painting Cost in South Jersey?</h2>
           <p className="text-[#64748b] mb-4">Most interior rooms in Atlantic County cost between $500–$1,000 depending on size, ceiling height, and prep work needed. We provide free, detailed estimates before starting any work — no surprises. Take our 60-second quiz or call 609-377-4226.</p>
+          <PriceIncludesNote>
+            moving and covering furniture, standard prep (filling nail holes and small dings, sanding, caulking, spot-priming patches), premium paint for the walls, and cleanup. These are typical ranges, not quotes. Ceilings, trim and doors, bigger drywall repairs, and extra coats for a big color change are itemized in your free written estimate before we start.
+          </PriceIncludesNote>
+        </div>
+      </section>
+
+      {/* Recent verified interior jobs */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">What Do Our Recent Interior Repaints Look Like?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
+            Real before-and-afters from recent jobs in <Link href="/painters-northfield-nj" className="text-[#2563eb] hover:underline">Northfield</Link> and <Link href="/painters-estell-manor-nj" className="text-[#2563eb] hover:underline">Estell Manor</Link>.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5 items-start">
+            {recentInterior.map((p) => (
+              <figure key={p.id} className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+                <Image src={p.photo.src} alt={p.photo.alt} width={p.photo.width} height={p.photo.height} loading="lazy" sizes="(max-width: 768px) 100vw, 290px" className="w-full h-auto" />
+                <figcaption className="p-4">
+                  <span className="block text-xs font-semibold uppercase tracking-wide text-[#2563eb]">{p.place}, NJ</span>
+                  <span className="block font-semibold text-[#1e3a5f] mt-1">{p.title}</span>
+                  <span className="block text-sm text-[#64748b] mt-1">{p.summary}</span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Larger projects */}
+      <section id="whole-house-repaints" className="py-16 px-4 sm:px-6 lg:px-8 bg-[#f1f5f9] scroll-mt-32">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-4">Do You Take On Whole-House and Larger Repaints?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg mb-4 leading-relaxed">
+            Yes. Besides single rooms, we take on multi-room and whole-house interior repaints, including the hard parts: two-story foyers and stairwells, great rooms with vaulted ceilings, and big color changes like the Northfield foyer above.
+          </p>
+          <p className="text-[#64748b] text-lg mb-4 leading-relaxed">
+            On larger jobs we work room by room so you can keep living in the house, and your written estimate lists each room, the prep it needs, and what&apos;s being painted (walls, ceilings, trim, doors). If the walls need more than a patch, we handle <Link href="/drywall-repair#skim-coating" className="text-[#2563eb] hover:underline">skim coating and drywall repair</Link> and <Link href="/popcorn-ceiling-removal" className="text-[#2563eb] hover:underline">popcorn ceiling removal</Link> as part of the same project.
+          </p>
+          <p className="text-[#64748b] text-lg leading-relaxed">
+            Timing depends on the size of the home and the prep. We give you the schedule with the estimate.
+          </p>
         </div>
       </section>
 
@@ -158,7 +212,7 @@ export default function InteriorPaintingPage() {
               "Trim, baseboards, doors & window frames",
               "Proper prep: sanding, patching, priming & taping",
               "Drop cloths and furniture protection",
-              "Premium paints from trusted brands",
+              "Premium Sherwin-Williams paint (other brands on request)",
               "Final walkthrough and touch-ups",
             ].map((item) => (
               <div key={item} className="flex items-start gap-3 bg-white rounded-xl p-4 shadow-sm border border-[#e2e8f0]">
@@ -181,7 +235,7 @@ export default function InteriorPaintingPage() {
           <div className="space-y-6">
             {[
               { step: "1", title: "Surface Preparation", desc: "We fill holes, sand rough spots, tape edges, and prime bare surfaces. Good prep is what separates a lasting paint job from one that peels." },
-              { step: "2", title: "Paint Application", desc: "We apply two coats of premium paint using brushes and rollers for a smooth, even finish. We use low-VOC paints for better indoor air quality." },
+              { step: "2", title: "Paint Application", desc: "We apply the finish coats the surface and color change need, typically two, with brushes and rollers for a smooth, even finish. We use low-VOC paints for better indoor air quality." },
               { step: "3", title: "Detail Work", desc: "Trim, baseboards, doors, and window frames get careful attention with angled brushes for crisp, clean lines." },
               { step: "4", title: "Cleanup & Walkthrough", desc: "We remove all tape and drop cloths, clean up completely, and do a final walkthrough with you to make sure everything looks perfect." },
             ].map((item) => (
@@ -214,16 +268,19 @@ export default function InteriorPaintingPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Transform Your Space?</h2>
           <p className="text-white/70 text-lg mb-8">Get a free personalized estimate in 60 seconds.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=interior-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Interior painting" tone="dark" align="center" />
         </div>
       </section>
+
+      <ServiceTestimonials names={["William O.", "Rachel J."]} heading="What Do Customers Say About Our Interior Painting?" />
 
       <FAQSection items={faqJsonLd.mainEntity} />
 

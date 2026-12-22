@@ -7,6 +7,9 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextPhotosLink from "@/components/TextPhotosLink";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
+import { projectById } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Garage Door Painting in Atlantic County NJ | Perfect Finish",
@@ -30,6 +33,8 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "https://perfectfinishpainter.com/garage-door-painting" },
 };
+
+const smithvilleDoors = projectById("smithville-garage-doors")!;
 
 export default function GarageDoorPaintingPage() {
   const breadcrumbJsonLd = {
@@ -101,20 +106,22 @@ export default function GarageDoorPaintingPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
             <div>
               <p className="text-[#64748b] text-lg mb-6 leading-relaxed">
-                Nothing changes a house&apos;s curb appeal faster than a freshly painted garage door. It&apos;s the single biggest surface on the front of most homes — and when it&apos;s faded, peeling, or the wrong color, it drags down the whole exterior. A quality repaint or wood-grain stain costs a fraction of replacing the door and lasts 7–10 years.
+                Nothing changes a house&apos;s curb appeal faster than a freshly painted garage door. It&apos;s the single biggest surface on the front of most homes — and when it&apos;s faded, peeling, or the wrong color, it drags down the whole exterior. A quality repaint or wood-grain stain costs a fraction of replacing the door and can last 7–10 years with the right prep.
               </p>
               <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
                 We paint and stain steel, aluminum, and wood garage doors across Atlantic County. Single doors typically run <strong className="text-[#1e3a5f]">$300–$900</strong>, double doors <strong className="text-[#1e3a5f]">$600–$1,500</strong>, and most jobs finish in a single day without removing the door.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                  Get Free Estimate
+              <PriceIncludesNote className="mb-8 -mt-4" />
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                <Link href="/quiz?service=garage-door-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+                  Get My Free Estimate
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
                 </Link>
-                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
                   Call (609) 377-4226
                 </a>
               </div>
+              <TextPhotosLink service="Garage door painting" />
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
@@ -122,6 +129,20 @@ export default function GarageDoorPaintingPage() {
               </div>
             </ScrollReveal>
           </div>
+        </div>
+      </section>
+
+      {/* Recent verified job */}
+      <section className="pb-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-4">What Does a Garage Door Repaint Look Like?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg mb-6 leading-relaxed">
+            A recent job in Smithville, in <Link href="/painters-galloway-nj" className="text-[#2563eb] hover:underline">Galloway Township</Link>: {smithvilleDoors.summary.charAt(0).toLowerCase() + smithvilleDoors.summary.slice(1)}
+          </p>
+          <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+            <Image src={smithvilleDoors.photo.src} alt={smithvilleDoors.photo.alt} width={smithvilleDoors.photo.width} height={smithvilleDoors.photo.height} loading="lazy" sizes="(max-width: 896px) 100vw, 896px" className="w-full h-auto" />
+            <figcaption className="p-4 text-sm text-[#64748b]">Before and after: white garage doors painted black in Smithville, NJ.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -182,14 +203,15 @@ export default function GarageDoorPaintingPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Transform Your Curb Appeal?</h2>
           <p className="text-white/70 text-lg mb-8">Free on-site estimate. Color samples brought to your door.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=garage-door-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Garage door painting" tone="dark" align="center" />
         </div>
       </section>
 

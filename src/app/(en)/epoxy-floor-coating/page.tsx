@@ -7,6 +7,9 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import { projectById } from "@/data/projects";
+import TextPhotosLink from "@/components/TextPhotosLink";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
 
 export const metadata: Metadata = {
   title: "Epoxy Floor Coating in Atlantic County NJ | Perfect Finish",
@@ -30,6 +33,8 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "https://perfectfinishpainter.com/epoxy-floor-coating" },
 };
+
+const linwoodEpoxy = projectById("linwood-epoxy")!;
 
 export default function EpoxyFloorCoatingPage() {
   const breadcrumbJsonLd = {
@@ -107,15 +112,17 @@ export default function EpoxyFloorCoatingPage() {
               <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
                 We diamond-grind every floor, repair cracks and spalls, and install 100%-solids epoxy or polyaspartic systems with decorative flake, metallic, or solid-color finishes. Typical 2-car garages in the Mays Landing area run <strong className="text-[#1e3a5f]">$2,000–$4,500</strong>.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                  Get Free Estimate
+              <PriceIncludesNote className="mb-8 -mt-4" />
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                <Link href="/quiz?service=epoxy-floor-coating" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+                  Get My Free Estimate
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
                 </Link>
-                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
                   Call (609) 377-4226
                 </a>
               </div>
+              <TextPhotosLink service="Epoxy floor coating" />
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
@@ -175,18 +182,27 @@ export default function EpoxyFloorCoatingPage() {
 
           <h3 className="text-2xl font-bold text-[#1e3a5f] mt-12 mb-3">Recent Project: A Garage Turned Golf Simulator Room</h3>
           <p className="text-[#64748b] text-lg leading-relaxed mb-6">
-            We did this whole garage: finished the drywall, painted the walls, put down a blue-gray epoxy flake floor, and set up the golf simulator. <Link href="/blog/garage-drywall-finishing-south-jersey" className="text-[#2563eb] hover:underline">See the job from drywall to finish</Link>, or see what goes into our <Link href="/garage-makeovers" className="text-[#2563eb] hover:underline">full garage makeovers</Link>.
+            We did this whole garage in <Link href="/painters-egg-harbor-township-nj" className="text-[#2563eb] hover:underline">Egg Harbor Township</Link>: finished the drywall, painted the walls, put down a blue-gray epoxy flake floor, and set up the golf simulator. <Link href="/blog/garage-drywall-finishing-south-jersey" className="text-[#2563eb] hover:underline">See the job from drywall to finish</Link>, or see what goes into our <Link href="/garage-makeovers" className="text-[#2563eb] hover:underline">full garage makeovers</Link>.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
-              <Image src="/garage-epoxy-flake-floor-coating-south-jersey-nj.webp" alt="Garage floor finished in a blue-gray epoxy flake coating, with sage green walls" width={1600} height={1200} loading="lazy" className="w-full h-auto" />
+              <Image src="/garage-epoxy-flake-floor-coating-south-jersey-nj.webp" alt="Garage floor in Egg Harbor Township, NJ finished in a blue-gray epoxy flake coating, with sage green walls" width={1600} height={1200} loading="lazy" className="w-full h-auto" />
               <figcaption className="p-4 text-sm text-[#64748b]">Blue-gray epoxy flake floor, wall to wall.</figcaption>
             </figure>
             <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
-              <Image src="/garage-finished-painted-walls-flake-floor-south-jersey-nj.webp" alt="Finished garage with sage green painted walls, recessed lights, and a blue-gray epoxy flake floor" width={1600} height={1200} loading="lazy" className="w-full h-auto" />
+              <Image src="/garage-finished-painted-walls-flake-floor-south-jersey-nj.webp" alt="Finished garage in Egg Harbor Township, NJ with sage green painted walls, recessed lights, and a blue-gray epoxy flake floor" width={1600} height={1200} loading="lazy" className="w-full h-auto" />
               <figcaption className="p-4 text-sm text-[#64748b]">Walls, ceiling and floor finished, ready for the simulator.</figcaption>
             </figure>
           </div>
+
+          <h3 className="text-2xl font-bold text-[#1e3a5f] mt-12 mb-3">Recent Project: A Linwood Garage Floor</h3>
+          <p className="text-[#64748b] text-lg leading-relaxed mb-6">
+            {linwoodEpoxy.summary} See more work in <Link href="/painters-linwood-nj" className="text-[#2563eb] hover:underline">Linwood</Link>.
+          </p>
+          <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+            <Image src={linwoodEpoxy.photo.src} alt={linwoodEpoxy.photo.alt} width={linwoodEpoxy.photo.width} height={linwoodEpoxy.photo.height} loading="lazy" sizes="(max-width: 896px) 100vw, 896px" className="w-full h-auto" />
+            <figcaption className="p-4 text-sm text-[#64748b]">Before and after: bare concrete to a gray flake epoxy floor in Linwood, NJ.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -204,14 +220,15 @@ export default function EpoxyFloorCoatingPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Upgrade Your Floor?</h2>
           <p className="text-white/70 text-lg mb-8">Free on-site estimate. Moisture test included.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=epoxy-floor-coating" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Epoxy floor coating" tone="dark" align="center" />
         </div>
       </section>
 

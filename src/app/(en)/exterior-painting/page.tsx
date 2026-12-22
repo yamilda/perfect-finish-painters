@@ -7,6 +7,8 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import { projectById } from "@/data/projects";
+import TextPhotosLink from "@/components/TextPhotosLink";
 
 export const metadata: Metadata = {
   title: "Exterior House Painters, Atlantic County NJ | Perfect Finish",
@@ -30,8 +32,14 @@ export const metadata: Metadata = {
 };
 
 // Real exterior jobs. New job photos drop in here: add an entry with its file in /public.
+// The first three are verified Hamilton Township jobs (Brandon's Dec 2026 photos;
+// the olive green house is the same home as the white-to-green before/after).
+const hamiltonRepaint = projectById("hamilton-exterior")!;
+const hamiltonDoor = projectById("hamilton-door")!;
 const exteriorProjects = [
-  { src: "/exterior-painting-olive-green-siding-white-trim-south-jersey-nj.webp", width: 1448, height: 1086, town: "South Jersey", title: "Full exterior repaint", alt: "Two-story house with olive green siding, white trim and soffits, black shutters, and a black porch railing" },
+  { src: hamiltonRepaint.photo.src, width: hamiltonRepaint.photo.width, height: hamiltonRepaint.photo.height, town: "Hamilton Township", title: "White siding to olive green", alt: hamiltonRepaint.photo.alt },
+  { src: hamiltonDoor.photo.src, width: hamiltonDoor.photo.width, height: hamiltonDoor.photo.height, town: "Hamilton Township", title: "Entry door, wood-grain finish", alt: hamiltonDoor.photo.alt },
+  { src: "/exterior-painting-olive-green-siding-white-trim-south-jersey-nj.webp", width: 1448, height: 1086, town: "Hamilton Township", title: "Full exterior repaint", alt: "Two-story house in Hamilton Township, NJ with olive green siding, white trim and soffits, black shutters, and a black porch railing" },
   { src: "/front-door-refinishing-before-after-somers-point-nj.webp", width: 3076, height: 2048, town: "Somers Point", title: "Front door refinish", alt: "Front door refinishing before and after in Somers Point NJ" },
   { src: "/garage-door-painting-wood-stain-before-after-brigantine-nj.webp", width: 3076, height: 2048, town: "Brigantine", title: "Garage door wood-grain finish", alt: "Before and after of a carriage-style garage door in Brigantine: white panels refinished to a brown wood-grain look, with gray shingle siding and a white frame" },
   { src: "/shed-exterior-painting-before-after-mays-landing-nj.webp", width: 1440, height: 1440, town: "Mays Landing", title: "Shed repaint with black trim", alt: "Before and after of a weathered tan wood shed in Mays Landing repainted white, with black double doors, black shutters, and black corner trim" },
@@ -75,7 +83,7 @@ export default function ExteriorPaintingPage() {
     },
     mainEntity: [
       { "@type": "Question", name: "How often should I repaint my house exterior in New Jersey?", acceptedAnswer: { "@type": "Answer", text: "Exterior paint in NJ typically lasts 5-7 years. Homes near the shore in Margate, Ventnor, and Brigantine may need repainting sooner due to salt air and humidity." } },
-      { "@type": "Question", name: "What is the best exterior paint for South Jersey homes?", acceptedAnswer: { "@type": "Answer", text: "We recommend 100% acrylic latex paint with UV and mildew resistance. Benjamin Moore Aura Exterior and Sherwin-Williams Duration hold up well against coastal humidity and temperature swings." } },
+      { "@type": "Question", name: "What is the best exterior paint for South Jersey homes?", acceptedAnswer: { "@type": "Answer", text: "We recommend 100% acrylic latex paint with UV and mildew resistance. Our usual choice is Sherwin-Williams Duration Exterior, which holds up well against coastal humidity and temperature swings. If you prefer another premium brand, we can use it." } },
       { "@type": "Question", name: "Do you power wash before exterior painting?", acceptedAnswer: { "@type": "Answer", text: "Yes. Every exterior job includes power washing, scraping loose paint, sanding rough areas, priming bare wood, and caulking gaps before we apply any paint." } },
       { "@type": "Question", name: "How much does exterior painting cost in Atlantic County NJ?", acceptedAnswer: { "@type": "Answer", text: "Exterior pricing depends on the size of your home, number of stories, surface condition, and materials. We provide free on-site estimates — call 609-377-4226." } },
       { "@type": "Question", name: "Do you paint vinyl siding?", acceptedAnswer: { "@type": "Answer", text: "Yes. We paint vinyl, aluminum, wood, stucco, and brick exteriors. Each surface requires different prep and paint selection — we assess before quoting." } },
@@ -114,17 +122,18 @@ export default function ExteriorPaintingPage() {
                 Boost your curb appeal and protect your home from the elements. Perfect Finish Painters provides full exterior painting for homes and businesses throughout Mays Landing and Atlantic County — from siding and shutters to doors, trim, and fascia.
               </p>
               <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
-                South Jersey&apos;s coastal humidity, salt air, and seasonal temperature swings demand the right paint. We use <strong className="text-[#1e3a5f]">100% acrylic latex paints</strong> with UV and mildew resistance from brands like Benjamin Moore and Sherwin-Williams. Every exterior project is quoted after a free on-site or photo-based assessment.
+                South Jersey&apos;s coastal humidity, salt air, and seasonal temperature swings demand the right paint. We use <strong className="text-[#1e3a5f]">100% acrylic latex paints</strong> with UV and mildew resistance, primarily Sherwin-Williams Duration. Every exterior project is quoted after a free on-site or photo-based assessment.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                  Get Free Estimate
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                <Link href="/quiz?service=exterior-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+                  Get My Free Estimate
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
                 </Link>
-                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
                   Call (609) 377-4226
                 </a>
               </div>
+              <TextPhotosLink service="Exterior painting" />
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
@@ -224,14 +233,15 @@ export default function ExteriorPaintingPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Boost Your Curb Appeal?</h2>
           <p className="text-white/70 text-lg mb-8">Get a free personalized estimate in 60 seconds.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=exterior-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Exterior painting" tone="dark" align="center" />
         </div>
       </section>
 

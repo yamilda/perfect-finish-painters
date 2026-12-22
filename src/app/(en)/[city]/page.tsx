@@ -5,7 +5,9 @@ import { notFound } from "next/navigation";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
+import TextPhotosLink from "@/components/TextPhotosLink";
 import { serviceAreas } from "@/data/service-areas";
+import { projectsForTown } from "@/data/projects";
 
 interface CityPageProps {
   params: Promise<{ city: string }>;
@@ -72,6 +74,9 @@ export default async function CityPage({ params }: CityPageProps) {
   const area = serviceAreas.find((a) => a.slug === city);
   if (!area) notFound();
 
+  // Real jobs with a verified town (src/data/projects.ts) for this page.
+  const townProjects = projectsForTown(area.slug);
+
   // City-specific Service with geo-aware areaServed. Merges by @id with the HousePainter
   // in the root layout — avoids duplicate LocalBusiness entities on the same page.
   const serviceJsonLd = {
@@ -96,8 +101,11 @@ export default async function CityPage({ params }: CityPageProps) {
       },
     },
     // Image schema only when a real project block renders on the page (no unbacked image claims).
-    ...(area.project && {
-      image: area.project.images.map((im) => `https://perfectfinishpainter.com${im.src}`),
+    ...((area.project || townProjects.length > 0) && {
+      image: [
+        ...(area.project ? area.project.images.map((im) => im.src) : []),
+        ...townProjects.map((p) => p.photo.src),
+      ].map((src) => `https://perfectfinishpainter.com${src}`),
     }),
   };
 
@@ -225,20 +233,65 @@ export default async function CityPage({ params }: CityPageProps) {
             </div>
           )}
 
-          {/* CTA */}
-          <div className="flex flex-col sm:flex-row gap-4">
+          {/* Recent verified jobs for this town: photo, what we did, link to the service */}
+          {townProjects.length > 0 && (
+            <div className="mb-10">
+              <h2 className="text-2xl font-bold text-[#1e3a5f] mb-3">
+                {area.projectsHeading ?? `What Have We Painted in ${area.name} Recently?`}
+              </h2>
+              {area.projectsIntro && <p className="text-[#64748b] mb-5 leading-relaxed">{area.projectsIntro}</p>}
+              <div className={`grid grid-cols-1 gap-5 items-start ${townProjects.length === 3 ? "md:grid-cols-3" : townProjects.length > 1 ? "md:grid-cols-2" : "max-w-2xl"}`}>
+                {townProjects.map((p) => (
+                  <figure key={p.id} className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+                    <Image
+                      src={p.photo.src}
+                      alt={p.photo.alt}
+                      width={p.photo.width}
+                      height={p.photo.height}
+                      className="w-full h-auto"
+                      sizes={townProjects.length === 3 ? "(max-width: 768px) 100vw, 290px" : "(max-width: 768px) 100vw, 672px"}
+                      loading="lazy"
+                    />
+                    <figcaption className="p-4">
+                      <span className="block text-xs font-semibold uppercase tracking-wide text-[#2563eb]">{p.place}, NJ</span>
+                      <span className="block font-semibold text-[#1e3a5f] mt-1">{p.title}</span>
+                      <span className="block text-sm text-[#64748b] mt-1 leading-relaxed">{p.summary}</span>
+                      <Link href={p.service.href} className="inline-block text-sm text-[#2563eb] font-semibold hover:underline mt-2">
+                        {p.service.label} &rarr;
+                      </Link>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {area.nearby && (
+            <p className="text-[#64748b] mb-10 leading-relaxed">
+              {area.nearby.text}{" "}
+              {area.nearby.links.map((l, i) => (
+                <span key={l.href}>
+                  <Link href={l.href} className="text-[#2563eb] hover:underline">{l.label}</Link>
+                  {i < area.nearby!.links.length - 1 ? " and " : "."}
+                </span>
+              ))}
+            </p>
+          )}
+
+          {/* CTA: town is passed through /quiz to the Senku quiz (pre-fills the Town field) */}
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
             <Link
-              href="/quiz"
-              className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg shadow-black/25"
+              href={`/quiz?town=${encodeURIComponent(area.name)}`}
+              className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg shadow-black/25"
             >
-              Get Free Estimate
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </Link>
             <a
               href="tel:+16093774226"
-              className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2"
+              className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2"
             >
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -246,6 +299,7 @@ export default async function CityPage({ params }: CityPageProps) {
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink town={area.name} />
         </div>
       </section>
 
@@ -257,18 +311,18 @@ export default async function CityPage({ params }: CityPageProps) {
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {[
-              { title: "Interior Painting", desc: "Walls, ceilings, trim, and accent walls in any room.", href: "/interior-painting" },
+              { title: "Interior Painting", desc: "Single rooms to whole-house repaints: walls, ceilings, trim.", href: "/interior-painting" },
+              { title: "Popcorn Ceiling Removal", desc: "Texture scraped, skim coated smooth, primed and painted.", href: "/popcorn-ceiling-removal" },
+              { title: "Drywall Repair & Skim Coating", desc: "Patch holes, fix cracks, and restore smooth surfaces.", href: "/drywall-repair" },
               { title: "Exterior Painting", desc: "Siding, shutters, doors, and trim to boost curb appeal.", href: "/exterior-painting" },
-              { title: "Drywall Repair", desc: "Patch holes, fix cracks, and restore smooth surfaces.", href: "/drywall-repair" },
               { title: "Flooring Installation", desc: "Professional flooring to complete your renovation.", href: "/flooring" },
               { title: "Deck Staining", desc: "Clean, sand, stain, and seal your deck for South Jersey weather.", href: "/deck-staining" },
               { title: "Fence Staining", desc: "Stain and seal wood fences to hold up against coastal weather.", href: "/fence-staining" },
               { title: "Garage Door Painting", desc: "Solid color or wood-grain stain finishes for instant curb appeal.", href: "/garage-door-painting" },
               { title: "Epoxy Floor Coating", desc: "Diamond-ground, 100%-solids epoxy for garages and basements.", href: "/epoxy-floor-coating" },
               { title: "Garage Makeovers", desc: "Drywall, paint, epoxy floor, and door: the whole garage, one crew.", href: "/garage-makeovers" },
-              { title: "Govee Permanent Lighting", desc: "Year-round roofline lighting, installed straight and sealed by painters.", href: "/govee-permanent-lighting" },
-              { title: "Shed Restoration", desc: "Bring your shed back to life with repair and painting.", href: "/shed-restoration" },
-              { title: "Commercial Painting", desc: "Office, retail, and commercial property painting.", href: "/services" },
+              { title: "Commercial Painting", desc: "Office, retail, and commercial property painting.", href: "/commercial-painting" },
+              { title: "Govee Lighting (Seasonal)", desc: "Year-round roofline lighting, installed straight and sealed by painters.", href: "/govee-permanent-lighting" },
             ].map((service) => (
               <Link key={service.title} href={service.href} className="bg-white rounded-xl p-5 shadow-sm border border-[#e2e8f0] hover:border-[#2563eb] transition-colors block">
                 <h3 className="text-[#1e3a5f] font-semibold mb-1">{service.title}</h3>

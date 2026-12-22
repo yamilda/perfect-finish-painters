@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 import ContactForm from "@/components/ContactForm";
+import TextPhotosLink from "@/components/TextPhotosLink";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata: Metadata = {
@@ -83,6 +84,13 @@ export default function ContactPage() {
               Call or text <a href="tel:+16093774226" className="text-[#2563eb] font-semibold hover:underline">(609) 377-4226</a>,
               send a message below, or use WhatsApp if you prefer Spanish — Brandon answers personally.
             </p>
+            <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-4">
+              <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg self-start">
+                Get My Free Estimate
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
+              </Link>
+            </div>
+            <TextPhotosLink />
           </ScrollReveal>
         </div>
       </section>

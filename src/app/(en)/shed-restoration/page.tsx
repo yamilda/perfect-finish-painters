@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextPhotosLink from "@/components/TextPhotosLink";
 
 export const metadata: Metadata = {
   title: "Shed Restoration in Atlantic County NJ | Perfect Finish",
@@ -101,15 +102,16 @@ export default function ShedRestorationPage() {
               <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
                 Whether your shed needs a fresh coat of paint or a full restoration with wood repair, scraping, sanding, and priming — we handle the whole job. We use weather-resistant exterior paint built to hold up in the Atlantic County climate so you&apos;re not doing this again in two years.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                  Get Free Estimate
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                <Link href="/quiz?service=shed-restoration" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+                  Get My Free Estimate
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
                 </Link>
-                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
                   Call (609) 377-4226
                 </a>
               </div>
+              <TextPhotosLink service="Shed restoration" />
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
@@ -162,14 +164,15 @@ export default function ShedRestorationPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Can We Bring Your Old Shed Back to Life?</h2>
           <p className="text-white/70 text-lg mb-8">Free estimates. No pressure. Just honest work.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=shed-restoration" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Shed restoration" tone="dark" align="center" />
         </div>
       </section>
 

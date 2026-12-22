@@ -16,8 +16,9 @@ export function middleware(request: NextRequest) {
   // /?q={search_term_string} stragglers from old SearchAction schema. Attribution
   // params must survive the strip or every ad/social click loses its campaign
   // tagging (GA4 campaign, Google Ads gclid, Meta fbclid) before gtag/fbq run.
-  // `service` = quiz pre-select (BOOK NOW links) — /quiz forwards it to Senku.
-  const KEEP_PARAM = /^(utm_|gclid$|gbraid$|wbraid$|fbclid$|msclkid$|ttclid$|li_fat_id$|ref$|_gl$|service$)/;
+  // `service` / `town` = quiz pre-fill from service and town page CTAs — /quiz
+  // forwards them to Senku.
+  const KEEP_PARAM = /^(utm_|gclid$|gbraid$|wbraid$|fbclid$|msclkid$|ttclid$|li_fat_id$|ref$|_gl$|service$|town$)/;
   if (search && !pathname.startsWith("/api") && !pathname.startsWith("/_next")) {
     const keys = [...request.nextUrl.searchParams.keys()];
     if (!keys.some((k) => KEEP_PARAM.test(k))) {

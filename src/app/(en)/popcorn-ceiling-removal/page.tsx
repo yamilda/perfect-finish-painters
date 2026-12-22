@@ -6,6 +6,8 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextPhotosLink from "@/components/TextPhotosLink";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
 import { areaServedCities } from "@/data/service-areas";
 
 export const metadata: Metadata = {
@@ -107,15 +109,16 @@ export default function PopcornCeilingRemovalPage() {
           <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
             We pair popcorn ceiling removal with <Link href="/interior-painting" className="text-[#2563eb] hover:underline">interior painting</Link> so your ceilings and walls look brand new. If there&apos;s any underlying damage, our <Link href="/drywall-repair" className="text-[#2563eb] hover:underline">drywall repair</Link> team fixes it before we prime and paint.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Get Free Estimate
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+            <Link href="/quiz?service=popcorn-ceiling-removal" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Popcorn ceiling removal" />
         </div>
       </section>
 
@@ -173,7 +176,7 @@ export default function PopcornCeilingRemovalPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">Recent Project: Popcorn Ceiling Removal in Mays Landing, NJ</h2>
           </ScrollReveal>
           <p className="text-[#64748b] text-lg leading-relaxed mb-8">
-            A start-to-finish ceiling job on a bayfront home in Mays Landing. The original textured ceiling was scraped and torn out down to the joists, hung with new drywall, taped and skim-coated smooth, then finished with a clean knockdown texture and fresh ceiling paint — all with the room fully masked to keep dust contained, exactly the process described above.
+            A start-to-finish ceiling job in a home in Mays Landing. The original textured ceiling was scraped and torn out down to the joists, hung with new drywall, taped and skim-coated smooth, then finished with a clean knockdown texture and fresh ceiling paint — all with the room fully masked to keep dust contained, exactly the process described above.
           </p>
           <figure>
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
@@ -196,8 +199,11 @@ export default function PopcornCeilingRemovalPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-6">How Much Does Popcorn Ceiling Removal Cost in Atlantic County, NJ?</h2>
           </ScrollReveal>
           <p className="text-[#64748b] text-lg leading-relaxed">
-            Most rooms cost between <strong className="text-[#1e3a5f]">$300 and $800</strong> depending on room size, ceiling height, and the condition of the surface underneath. Multi-room projects often qualify for volume pricing. We provide free, detailed estimates before any work begins — no surprises and no obligation. Take our 60-second quiz or call (609) 377-4226 to get started.
+            Most rooms cost between <strong className="text-[#1e3a5f]">$400 and $800</strong> depending on room size, ceiling height, and the condition of the surface underneath. Multi-room projects often qualify for volume pricing. We provide free, detailed estimates before any work begins — no surprises and no obligation. Take our 60-second quiz or call (609) 377-4226 to get started.
           </p>
+          <PriceIncludesNote>
+            masking the room for dust, scraping the texture, skim coating where the ceiling needs it, priming, ceiling paint, and cleanup. These are typical ranges, not quotes. Asbestos testing, water damage, and replacing drywall (like the Mays Landing ceiling above) are listed in your free written estimate if your ceiling needs them.
+          </PriceIncludesNote>
         </div>
       </section>
 
@@ -240,14 +246,15 @@ export default function PopcornCeilingRemovalPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready for Smooth, Modern Ceilings?</h2>
           <p className="text-white/70 text-lg mb-8">Get a free personalized estimate in 60 seconds.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=popcorn-ceiling-removal" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Popcorn ceiling removal" tone="dark" align="center" />
         </div>
       </section>
 

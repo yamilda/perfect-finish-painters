@@ -105,7 +105,7 @@ export default function BlogPost() {
             <p className="text-[#64748b] mb-6">Contact Perfect Finish Painters in Mays Landing, NJ, for expert exterior painting services in South Jersey. Our team is here to help you achieve a stunning, durable finish. Schedule your consultation now!</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                Get Free Estimate
+                Get My Free Estimate
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
               </Link>
               <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">

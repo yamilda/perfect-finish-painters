@@ -7,6 +7,10 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import ServiceTestimonials from "@/components/ServiceTestimonials";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
+import { projectById } from "@/data/projects";
+import TextPhotosLink from "@/components/TextPhotosLink";
 
 export const metadata: Metadata = {
   title: "Drywall Repair in Atlantic County NJ | Perfect Finish",
@@ -29,6 +33,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://perfectfinishpainter.com/drywall-repair" },
 };
 
+const ehtDrywall = projectById("eht-drywall")!;
+
 export default function DrywallRepairPage() {
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -48,6 +54,7 @@ export default function DrywallRepairPage() {
     provider: { "@id": "https://perfectfinishpainter.com/#business" },
     areaServed: areaServedCities,
     url: "https://perfectfinishpainter.com/drywall-repair",
+    image: [`https://perfectfinishpainter.com${ehtDrywall.photo.src}`],
   };
 
   const faqJsonLd = {
@@ -65,7 +72,7 @@ export default function DrywallRepairPage() {
       { "@type": "Question", name: "How much does drywall repair cost in Atlantic County NJ?", acceptedAnswer: { "@type": "Answer", text: "Small repairs start at $150. Larger repairs involving water damage or multiple rooms are quoted after a free assessment. Call 609-377-4226 for a free estimate." } },
       { "@type": "Question", name: "Can you repair water-damaged drywall in South Jersey?", acceptedAnswer: { "@type": "Answer", text: "Yes. We handle water damage restoration including removing damaged sections, treating for mold, installing new drywall, and matching existing texture." } },
       { "@type": "Question", name: "Do you match existing drywall texture?", acceptedAnswer: { "@type": "Answer", text: "Yes. We match orange peel, knockdown, smooth, and other textures so repairs are invisible once painted." } },
-      { "@type": "Question", name: "How long does drywall repair take?", acceptedAnswer: { "@type": "Answer", text: "Small repairs are often completed same day. Larger water damage repairs typically take 2-3 days including drying time between coats." } },
+      { "@type": "Question", name: "How long does drywall repair take?", acceptedAnswer: { "@type": "Answer", text: "Small repairs can often be finished the same day. Larger water damage repairs and skim coating typically take 2-3 days, because each coat of compound has to dry before the next." } },
       { "@type": "Question", name: "Do you serve Egg Harbor Township and Galloway for drywall repair?", acceptedAnswer: { "@type": "Answer", text: "Yes. We handle drywall repair throughout Atlantic County including Mays Landing, EHT, Galloway, Northfield, Linwood, Somers Point, and all surrounding areas." } },
     ],
   };
@@ -100,17 +107,18 @@ export default function DrywallRepairPage() {
                 From small nail holes to large patches, Perfect Finish Painters restores your walls to a smooth, paint-ready finish. We handle cracks, water damage, texture matching, and everything in between — often combined with interior painting for a seamless result. We serve drywall repair customers throughout Atlantic County — Mays Landing, Egg Harbor Township, Galloway, Northfield, Linwood, Somers Point, and all surrounding areas.
               </p>
               <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
-                Small repairs start at <strong className="text-[#1e3a5f]">$150</strong> and same-day service is available for minor jobs. Larger repairs involving water damage or multiple rooms are quoted after a free assessment.
+                Small repairs start at <strong className="text-[#1e3a5f]">$150</strong> and many minor jobs can be done the same day. Larger repairs involving water damage or multiple rooms are quoted after a free assessment.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-                  Get Free Estimate
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+                <Link href="/quiz?service=drywall-repair" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+                  Get My Free Estimate
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
                 </Link>
-                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+                <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
                   Call (609) 377-4226
                 </a>
               </div>
+              <TextPhotosLink service="Drywall repair" />
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
@@ -136,7 +144,33 @@ export default function DrywallRepairPage() {
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Ceiling Skim Coating &amp; Crack Repair</h3>
           <p className="text-[#64748b] mb-4">Ceiling cracks and uneven surfaces are common in aging South Jersey homes. We skim coat ceilings to a smooth finish and repair hairline cracks caused by settling. We also handle popcorn ceiling removal — see our <Link href="/popcorn-ceiling-removal" className="text-[#2563eb] hover:underline">popcorn ceiling removal page</Link> for details.</p>
           <h2 className="text-2xl font-bold text-[#1e3a5f] mt-12 mb-4">How Much Does Drywall Repair Cost in Atlantic County, NJ?</h2>
-          <p className="text-[#64748b] mb-4">Small repairs like nail pops and minor holes start around $150. Larger patches, water damage, and texture matching are quoted on-site based on the scope of work. We offer same-day service for small repairs in most of Atlantic County. Take our free estimate quiz or call <a href="tel:+16093774226" className="text-[#2563eb] hover:underline">609-377-4226</a>.</p>
+          <p className="text-[#64748b] mb-4">Small repairs like nail pops and minor holes start around $150. Larger patches, water damage, and texture matching are quoted on-site based on the scope of work. Small repairs can often be done the same day in most of Atlantic County. Take our free estimate quiz or call <a href="tel:+16093774226" className="text-[#2563eb] hover:underline">609-377-4226</a>.</p>
+          <PriceIncludesNote />
+        </div>
+      </section>
+
+      {/* Skim coating + drywall restoration (linked from the nav and home page as /drywall-repair#skim-coating) */}
+      <section id="skim-coating" className="py-16 px-4 sm:px-6 lg:px-8 scroll-mt-32">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-4">What Is Skim Coating, and When Does a Wall Need It?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg mb-4 leading-relaxed">
+            Skim coating is a thin coat of joint compound spread over a whole wall or ceiling and sanded smooth, so the surface paints like new drywall. Patching spot by spot still shows under fresh paint when a wall has a lot wrong with it, so we skim coat:
+          </p>
+          <ul className="list-disc pl-6 text-[#64748b] text-lg mb-6 space-y-1">
+            <li>ceilings after the <Link href="/popcorn-ceiling-removal" className="text-[#2563eb] hover:underline">popcorn texture comes off</Link></li>
+            <li>walls torn up by <Link href="/wallpaper-removal" className="text-[#2563eb] hover:underline">wallpaper removal</Link></li>
+            <li>walls and ceilings with years of old patches, cracks, or rough spots</li>
+          </ul>
+          <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Drywall restoration, down to the studs</h3>
+          <p className="text-[#64748b] text-lg mb-6 leading-relaxed">
+            When a wall is past patching, we hang new drywall, tape and finish it, and paint it. This job in {ehtDrywall.place} went from open studs and insulation to smooth, finished white walls.
+          </p>
+          <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] shadow-sm">
+            <Image src={ehtDrywall.photo.src} alt={ehtDrywall.photo.alt} width={ehtDrywall.photo.width} height={ehtDrywall.photo.height} loading="lazy" sizes="(max-width: 896px) 100vw, 896px" className="w-full h-auto" />
+            <figcaption className="text-[#64748b] text-sm p-4">
+              Before and after: new drywall, taped, finished and painted in <Link href="/painters-egg-harbor-township-nj" className="text-[#2563eb] hover:underline">Egg Harbor Township, NJ</Link>. Another job there: a garage we turned into a <Link href="/garage-makeovers" className="text-[#2563eb] hover:underline">golf simulator room</Link>.
+            </figcaption>
+          </figure>
         </div>
       </section>
 
@@ -152,7 +186,7 @@ export default function DrywallRepairPage() {
               "Texture matching (smooth, orange peel, knockdown)",
               "Ceiling repairs and skim coating",
               "Seamless finish ready for paint",
-              "Same-day repairs for small jobs",
+              "Same-day repairs for many small jobs",
             ].map((item) => (
               <div key={item} className="flex items-start gap-3 bg-white rounded-xl p-4 shadow-sm border border-[#e2e8f0]">
                 <svg className="w-5 h-5 text-[#2563eb] mt-0.5 shrink-0" fill="currentColor" viewBox="0 0 20 20">
@@ -177,18 +211,21 @@ export default function DrywallRepairPage() {
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-white mb-4">Need Drywall Fixed?</h2>
-          <p className="text-white/70 text-lg mb-8">Get a free estimate — most small repairs done same day.</p>
+          <p className="text-white/70 text-lg mb-8">Get a free estimate. Many small repairs can be done the same day.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=drywall-repair" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Drywall repair" tone="dark" align="center" />
         </div>
       </section>
+
+      <ServiceTestimonials names={["Devon W."]} heading="What Do Customers Say About Our Drywall Work?" />
 
       <FAQSection items={faqJsonLd.mainEntity} />
 

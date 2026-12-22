@@ -2,6 +2,7 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
+import TextPhotosLink from "@/components/TextPhotosLink";
 
 const SERVICES = [
   "Interior Painting",
@@ -90,7 +91,7 @@ export default function ContactForm() {
                 href="/quiz"
                 className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg shadow-blue-500/25"
               >
-                Get Your Free Estimate
+                Get My Free Estimate
                 <svg
                   className="w-5 h-5"
                   fill="none"
@@ -125,6 +126,7 @@ export default function ContactForm() {
                 Call Us
               </a>
             </div>
+            <TextPhotosLink />
           </div>
 
           {/* Right: Contact form — POSTs to /api/lead (Senku + owner email, SJ Tech BCC) */}

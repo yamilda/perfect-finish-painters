@@ -28,7 +28,7 @@ export default function NotFound() {
             href="/quiz"
             className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-3 rounded-full font-semibold transition-colors inline-flex items-center justify-center gap-2"
           >
-            Get Free Estimate
+            Get My Free Estimate
           </Link>
         </div>
       </div>

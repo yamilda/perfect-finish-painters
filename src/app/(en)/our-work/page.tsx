@@ -125,7 +125,7 @@ export default function OurWorkPage() {
               <strong>Prime</strong> matters more than most homeowners realize. The right primer locks the surface, evens absorption, and stops bleed-through. We use high-adhesion primers on glossy surfaces, stain-blocking primers over water marks, and rust-inhibiting primers on metal. On coastal exteriors we back-prime new wood and seal end-grain — small details that decide whether the paint film survives salt air.
             </p>
             <p className="text-[#64748b] text-lg leading-relaxed mb-5">
-              <strong>Paint</strong> is the visible part. We use premium Sherwin-Williams and Benjamin Moore products on interiors and marine-grade exterior coatings on shore homes — never the cheapest gallon to pad margin. Two coats minimum on every project, cut lines clean, and brush and roller marks knocked down so the finish reads smooth.
+              <strong>Paint</strong> is the visible part. We primarily use premium Sherwin-Williams paint, with exterior coatings rated for shore conditions on coastal homes — never the cheapest gallon to pad margin. Primer where the surface needs it, typically two finish coats, cut lines clean, and brush and roller marks knocked down so the finish reads smooth.
             </p>
             <p className="text-[#64748b] text-lg leading-relaxed">
               <strong>Protect</strong> is the cleanup. Dropcloths and plastic come up daily so you can use the rest of the home, fixtures and outlet covers go back on, hardware reinstalls clean, and the room is walk-through ready when we leave. You shouldn&apos;t be able to tell painters were in your home outside of the room that got the work.
@@ -234,16 +234,16 @@ export default function OurWorkPage() {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/quiz"
-                className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg shadow-blue-500/25"
+                className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg shadow-blue-500/25"
               >
-                Start 60-Second Quiz
+                Get My Free Estimate
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
               </Link>
               <a
                 href="tel:+16093774226"
-                className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2"
+                className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2"
               >
                 Call (609) 377-4226
               </a>

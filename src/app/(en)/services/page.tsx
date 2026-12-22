@@ -84,7 +84,7 @@ export default function ServicesPage() {
         name: "What paint brands does Perfect Finish Painters use?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "We exclusively use Sherwin-Williams premium paint lines including Duration Exterior with PermaLast® technology, Emerald Interior paint & primer in one, Duration Home for high-traffic areas, and Emerald Urethane Trim Enamel for doors, windows, and trim. All are under 50 g/L VOC.",
+          text: "We primarily use Sherwin-Williams premium paint lines, including Duration Exterior with PermaLast® technology, Emerald Interior paint & primer in one, Duration Home for high-traffic areas, and Emerald Urethane Trim Enamel for doors, windows, and trim. All are under 50 g/L VOC. If you want a specific product or color from another brand, we can use it.",
         },
       },
       {
@@ -92,7 +92,7 @@ export default function ServicesPage() {
         name: "What is Sherwin-Williams Duration paint?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Sherwin-Williams Duration Exterior is formulated with PermaLast® acrylic co-polymer technology that delivers 70% higher film build than other top-line exterior paints. It won't peel or blister, offers true one-coat coverage on repaints, has less than 50 g/L VOC, and is available in matte, satin, and semi-gloss finishes. Ideal for South Jersey's coastal climate.",
+          text: "Sherwin-Williams Duration Exterior is formulated with PermaLast® acrylic co-polymer technology that delivers 70% higher film build than other top-line exterior paints. It's built to resist peeling and blistering, has less than 50 g/L VOC, and is available in matte, satin, and semi-gloss finishes. Ideal for South Jersey's coastal climate.",
         },
       },
       {
@@ -100,7 +100,7 @@ export default function ServicesPage() {
         name: "What is Sherwin-Williams Emerald paint?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Sherwin-Williams Emerald Interior is a paint and primer in one with advanced stain-blocking technology, anti-microbial agents that inhibit mold and mildew growth, and exceptional washability in all finishes. It delivers one-coat coverage with less than 50 g/L VOC and is available in flat, matte, eg-shel, satin, and semi-gloss finishes. It resists yellowing over time and water streaking.",
+          text: "Sherwin-Williams Emerald Interior is a paint and primer in one with advanced stain-blocking technology, anti-microbial agents that inhibit mold and mildew growth, and exceptional washability in all finishes. It has less than 50 g/L VOC and is available in flat, matte, eg-shel, satin, and semi-gloss finishes. It resists yellowing over time and water streaking.",
         },
       },
     ],

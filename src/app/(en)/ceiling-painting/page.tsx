@@ -4,6 +4,9 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextPhotosLink from "@/components/TextPhotosLink";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
+import ServiceTestimonials from "@/components/ServiceTestimonials";
 import { areaServedCities } from "@/data/service-areas";
 
 export const metadata: Metadata = {
@@ -121,15 +124,16 @@ export default function CeilingPaintingPage() {
           <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
             We pair ceiling painting with <Link href="/interior-painting" className="text-[#2563eb] hover:underline">interior painting</Link> for a complete room refresh, and our <Link href="/drywall-repair" className="text-[#2563eb] hover:underline">drywall repair</Link> team handles any cracks or water damage before we paint. Need popcorn texture removed first? Check out our <Link href="/popcorn-ceiling-removal" className="text-[#2563eb] hover:underline">popcorn ceiling removal</Link> service.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Get Free Estimate
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+            <Link href="/quiz?service=ceiling-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Ceiling painting" />
         </div>
       </section>
 
@@ -185,6 +189,7 @@ export default function CeilingPaintingPage() {
           <p className="text-[#64748b] text-lg leading-relaxed">
             Most ceiling painting projects cost between <strong className="text-[#1e3a5f]">$200 and $600 per ceiling</strong> depending on the size of the room, ceiling height, surface condition, and whether repairs are needed beforehand. Vaulted and cathedral ceilings typically cost more due to the additional equipment and time required. Multi-room projects often qualify for volume pricing. We provide free, detailed estimates before any work begins — no surprises and no obligation. Take our 60-second quiz or call (609) 377-4226 to get started.
           </p>
+          <PriceIncludesNote />
         </div>
       </section>
 
@@ -262,16 +267,19 @@ export default function CeilingPaintingPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready for Fresh, Bright Ceilings?</h2>
           <p className="text-white/70 text-lg mb-8">Get a free personalized estimate in 60 seconds.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=ceiling-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Ceiling painting" tone="dark" align="center" />
         </div>
       </section>
+
+      <ServiceTestimonials names={["Devon W."]} heading="What Do Customers Say About Our Ceiling Work?" />
 
       <Footer />
       <FloatingCTA />

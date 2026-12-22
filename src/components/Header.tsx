@@ -21,6 +21,31 @@ const esToEn: Record<string, string> = {
 
 const SPANISH_LANDING = "/pintores-cerca-de-mi";
 
+// Services menu. Core painting work first (Brandon, Dec 21, 2026); Govee
+// lighting is listed last as a seasonal extra so it doesn't compete.
+const coreServiceLinks = [
+  { label: "Interior Painting", href: "/interior-painting" },
+  { label: "Whole-House Repaints", href: "/interior-painting#whole-house-repaints" },
+  { label: "Popcorn Ceiling Removal", href: "/popcorn-ceiling-removal" },
+  { label: "Skim Coating", href: "/drywall-repair#skim-coating" },
+  { label: "Drywall Repair & Restoration", href: "/drywall-repair" },
+  { label: "Exterior Painting", href: "/exterior-painting" },
+];
+const moreServiceLinks = [
+  { label: "Cabinet Painting", href: "/cabinet-painting" },
+  { label: "Ceiling Painting", href: "/ceiling-painting" },
+  { label: "Wallpaper Removal", href: "/wallpaper-removal" },
+  { label: "Garage Makeovers", href: "/garage-makeovers" },
+  { label: "Epoxy Floor Coating", href: "/epoxy-floor-coating" },
+  { label: "Garage Door Painting", href: "/garage-door-painting" },
+  { label: "Deck Staining", href: "/deck-staining" },
+  { label: "Fence Staining", href: "/fence-staining" },
+  { label: "Flooring", href: "/flooring" },
+  { label: "Shed Restoration", href: "/shed-restoration" },
+  { label: "Commercial Painting", href: "/commercial-painting" },
+  { label: "Govee Lighting (seasonal)", href: "/govee-permanent-lighting" },
+];
+
 function getLanguageToggle(pathname: string) {
   if (pathname.startsWith("/pintores-")) {
     return { href: esToEn[pathname] ?? "/", label: "EN", title: "View in English", mobileLabel: "View in English" };
@@ -112,12 +137,39 @@ export default function Header() {
             >
               About
             </Link>
-            <Link
-              href="/services"
-              className={`${textColor} ${textHover} transition-colors whitespace-nowrap`}
-            >
-              Services
-            </Link>
+            {/* Services + dropdown (hover or keyboard focus). Core services first;
+                Govee lighting stays in the list as a seasonal extra. */}
+            <div className="relative group">
+              <Link
+                href="/services"
+                className={`${textColor} ${textHover} transition-colors whitespace-nowrap inline-flex items-center gap-1`}
+                aria-haspopup="true"
+              >
+                Services
+                <svg className="w-3.5 h-3.5 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                </svg>
+              </Link>
+              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-3 invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-opacity duration-150 z-50">
+                <div className="w-[34rem] bg-white rounded-2xl shadow-xl border border-[#e2e8f0] p-5 grid grid-cols-2 gap-x-6 gap-y-1">
+                  <p className="col-span-2 text-xs font-semibold uppercase tracking-wide text-[#2563eb] mb-1">Most requested</p>
+                  {coreServiceLinks.map((l) => (
+                    <Link key={l.href} href={l.href} className="text-[#1e3a5f] hover:text-[#2563eb] font-semibold text-sm py-1.5 whitespace-nowrap">
+                      {l.label}
+                    </Link>
+                  ))}
+                  <p className="col-span-2 text-xs font-semibold uppercase tracking-wide text-[#64748b] mt-3 mb-1 pt-3 border-t border-[#e2e8f0]">More services</p>
+                  {moreServiceLinks.map((l) => (
+                    <Link key={l.href} href={l.href} className="text-[#64748b] hover:text-[#1e3a5f] text-sm py-1 whitespace-nowrap">
+                      {l.label}
+                    </Link>
+                  ))}
+                  <Link href="/services" className="col-span-2 mt-3 pt-3 border-t border-[#e2e8f0] text-[#2563eb] font-semibold text-sm hover:underline">
+                    All services &amp; pricing &rarr;
+                  </Link>
+                </div>
+              </div>
+            </div>
             <Link
               href="/our-work"
               className={`${textColor} ${textHover} transition-colors whitespace-nowrap`}
@@ -189,7 +241,7 @@ export default function Header() {
               className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-4 py-2 rounded-full text-sm font-medium transition-colors whitespace-nowrap"
             >
               <span className="sm:hidden">Free Estimate</span>
-              <span className="hidden sm:inline">Get Free Estimate</span>
+              <span className="hidden sm:inline">Get My Free Estimate</span>
             </Link>
           </div>
 
@@ -226,7 +278,7 @@ export default function Header() {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="lg:hidden py-4 border-t border-[#e2e8f0] bg-white rounded-b-xl">
+          <div className="lg:hidden py-4 border-t border-[#e2e8f0] bg-white rounded-b-xl max-h-[calc(100dvh-8rem)] overflow-y-auto overscroll-contain">
             <nav className="flex flex-col gap-4">
               <Link
                 href="/"
@@ -249,6 +301,18 @@ export default function Header() {
               >
                 Services
               </Link>
+              <div className="flex flex-col gap-3 pl-4 border-l-2 border-[#e2e8f0] -mt-1">
+                {coreServiceLinks.map((l) => (
+                  <Link
+                    key={l.href}
+                    href={l.href}
+                    className="text-[#64748b] hover:text-[#1e3a5f] transition-colors text-sm"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    {l.label}
+                  </Link>
+                ))}
+              </div>
               {HOLIDAY_LIGHTING_PROMO && (
                 <Link
                   href={GOVEE_PAGE_HREF}

@@ -5,6 +5,8 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import TextPhotosLink from "@/components/TextPhotosLink";
+import PriceIncludesNote from "@/components/PriceIncludesNote";
 import { areaServedCities } from "@/data/service-areas";
 
 export const metadata: Metadata = {
@@ -102,15 +104,16 @@ export default function CabinetPaintingPage() {
           <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
             We also handle <Link href="/interior-painting" className="text-[#2563eb] hover:underline">interior painting</Link> so you can update your walls, trim, and cabinets all in one project for a complete kitchen refresh.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Get Free Estimate
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+            <Link href="/quiz?service=cabinet-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Cabinet painting" />
         </div>
       </section>
 
@@ -121,7 +124,7 @@ export default function CabinetPaintingPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-6">Why Paint Instead of Replace Your Cabinets?</h2>
           </ScrollReveal>
           <p className="text-[#64748b] text-lg leading-relaxed">
-            New kitchen cabinets typically cost <strong className="text-[#1e3a5f]">$15,000 or more</strong> installed — and the project can take weeks, leaving your kitchen torn apart. Professional cabinet painting delivers the same dramatic transformation for <strong className="text-[#1e3a5f]">$1,200 to $3,500</strong>, depending on cabinet count and condition. The work takes just 2 to 4 days, and you can use your kitchen throughout most of the process. If your cabinet boxes are structurally solid, painting is the smart move — you get a fresh, modern look at a fraction of the cost.
+            New kitchen cabinets typically cost <strong className="text-[#1e3a5f]">$15,000 or more</strong> installed — and the project can take weeks, leaving your kitchen torn apart. Professional cabinet painting delivers the same dramatic transformation for <strong className="text-[#1e3a5f]">$2,500 to $5,500</strong> for most kitchens, depending on cabinet count, door style and condition. The work typically takes 3 to 5 days, and you can use your kitchen throughout most of the process. If your cabinet boxes are structurally solid, painting is the smart move — you get a fresh, modern look at a fraction of the cost.
           </p>
         </div>
       </section>
@@ -168,8 +171,11 @@ export default function CabinetPaintingPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-6">How Much Does Cabinet Painting Cost in Atlantic County, NJ?</h2>
           </ScrollReveal>
           <p className="text-[#64748b] text-lg leading-relaxed">
-            Most kitchen cabinet painting projects in Atlantic County cost between <strong className="text-[#1e3a5f]">$1,200 and $3,500</strong> depending on the number of cabinets, their condition, and the finish you choose. The typical project takes 2 to 4 days. We provide free, detailed estimates before any work begins — take our 60-second quiz or call <a href="tel:+16093774226" className="text-[#2563eb] hover:underline">(609) 377-4226</a> to get started.
+            Most kitchen cabinet painting projects in Atlantic County cost between <strong className="text-[#1e3a5f]">$2,500 and $5,500</strong> depending on the number of cabinets, door style, their condition, and the finish you choose. The typical project takes 3 to 5 days. We provide free, detailed estimates before any work begins — take our 60-second quiz or call <a href="tel:+16093774226" className="text-[#2563eb] hover:underline">(609) 377-4226</a> to get started.
           </p>
+          <PriceIncludesNote>
+            cleaning and degreasing, sanding, a bonding primer, and typically two coats of enamel on the doors, drawer fronts and cabinet frames, plus cleanup. These are typical ranges, not quotes. Repairs, extra colors, and anything else your kitchen needs are listed in your free written estimate before we start.
+          </PriceIncludesNote>
         </div>
       </section>
 
@@ -212,14 +218,15 @@ export default function CabinetPaintingPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Transform Your Kitchen?</h2>
           <p className="text-white/70 text-lg mb-8">Get a free personalized estimate in 60 seconds.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quiz
+            <Link href="/quiz?service=cabinet-painting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Cabinet painting" tone="dark" align="center" />
         </div>
       </section>
 

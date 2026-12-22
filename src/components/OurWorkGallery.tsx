@@ -2,40 +2,80 @@
 
 import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
+import { projects as verifiedJobs } from "@/data/projects";
+
+// Brandon's Dec 14-15, 2026 photos: real jobs with verified towns (src/data/projects.ts).
+const galleryCategory: Record<string, string> = {
+  "northfield-foyer": "Interior",
+  "northfield-great-room": "Interior",
+  "northfield-office": "Interior",
+  "estell-manor-bedroom": "Interior",
+  "eht-golf-garage": "Drywall",
+  "eht-drywall": "Drywall",
+  "hamilton-exterior": "Exterior",
+  "hamilton-door": "Exterior",
+  "smithville-garage-doors": "Exterior",
+  "linwood-epoxy": "Flooring",
+  "somers-point-lighthouse": "Exterior",
+};
+const verifiedProjects = verifiedJobs.map((p) => ({
+  src: p.photo.src,
+  alt: p.photo.alt,
+  category: galleryCategory[p.id] ?? "Interior",
+  title: `${p.title}, ${p.place}`,
+  desc: p.summary,
+}));
 
 const projects = [
-  // Job photos sent Nov 25, 2026. Town not recorded, so no town in the alt text.
+  ...verifiedProjects.slice(0, 1),
+  {
+    src: "/projects/two-story-foyer-painted-northfield-nj.webp",
+    alt: "Finished two-story foyer in Northfield, NJ: soft neutral walls, white doors and trim, and a stained staircase railing",
+    category: "Interior",
+    title: "Finished foyer, Northfield",
+    desc: "The same Northfield foyer after the repaint, from the front door.",
+  },
+  ...verifiedProjects.slice(1),
+  {
+    src: "/projects/exterior-repaint-green-siding-hamilton-township-nj.webp",
+    alt: "Two-story house in Hamilton Township, NJ with olive green siding, white trim, and a white garage door",
+    category: "Exterior",
+    title: "Olive green exterior, Hamilton Township",
+    desc: "The finished repaint from the driveway side.",
+  },
+  // Job photos sent Nov 25, 2026. Towns confirmed by Brandon's Dec 2026 photos of the
+  // same jobs: the green house is in Hamilton Township, the garage in Egg Harbor Township.
   {
     src: "/exterior-painting-olive-green-siding-white-trim-south-jersey-nj.webp",
-    alt: "Two-story house with olive green siding, white trim and soffits, black shutters, and a black porch railing",
+    alt: "Two-story house in Hamilton Township, NJ with olive green siding, white trim and soffits, black shutters, and a black porch railing",
     category: "Exterior",
     title: "Full Exterior Repaint",
-    desc: "Olive green siding with crisp white trim and soffits.",
+    desc: "Olive green siding with crisp white trim and soffits, Hamilton Township.",
   },
   {
     src: "/exterior-trim-soffit-work-in-progress-south-jersey-nj.webp",
-    alt: "Perfect Finish crew member working on the porch soffit and trim of a green house",
+    alt: "Perfect Finish crew member working on the porch soffit and trim of a green house in Hamilton Township, NJ",
     category: "Exterior",
     title: "Trim & Soffit Work",
     desc: "Our crew detailing the porch soffit and trim on the same house.",
   },
   {
     src: "/garage-drywall-taping-in-progress-south-jersey-nj.webp",
-    alt: "Garage with new drywall taped and mudded, a rolling scaffold, and a metal garage door",
+    alt: "Garage in Egg Harbor Township, NJ with new drywall taped and mudded, a rolling scaffold, and a metal garage door",
     category: "Drywall",
     title: "Garage Drywall, Mid-Job",
-    desc: "New drywall taped and mudded before sanding and paint.",
+    desc: "New drywall taped and mudded before sanding and paint, Egg Harbor Township.",
   },
   {
     src: "/garage-finished-painted-walls-flake-floor-south-jersey-nj.webp",
-    alt: "Finished garage with sage green painted walls, recessed lights, and a blue-gray epoxy flake floor",
+    alt: "Finished garage in Egg Harbor Township, NJ with sage green painted walls, recessed lights, and a blue-gray epoxy flake floor",
     category: "Drywall",
     title: "Garage, Finished",
     desc: "We did the whole garage: drywall, paint, epoxy floor, and the golf simulator setup.",
   },
   {
     src: "/garage-epoxy-flake-floor-coating-south-jersey-nj.webp",
-    alt: "Garage floor finished in a blue-gray epoxy flake coating, with sage green walls",
+    alt: "Garage floor in Egg Harbor Township, NJ finished in a blue-gray epoxy flake coating, with sage green walls",
     category: "Flooring",
     title: "Garage Epoxy Flake Floor",
     desc: "Blue-gray epoxy flake floor in the same garage, ready for the golf simulator.",
@@ -47,13 +87,8 @@ const projects = [
     title: "Shed Transformation",
     desc: "Complete exterior repaint with weather-resistant finish.",
   },
-  {
-    src: "/basement-room-painting-flooring-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of a basement room in Egg Harbor Township: patched gray walls and a covered floor, then lilac walls and wood-look flooring under a drop ceiling",
-    category: "Interior",
-    title: "Complete Room Renovation",
-    desc: "Fresh interior paint paired with new flooring installation.",
-  },
+  // "Complete Room Renovation" (basement, EHT) removed Dec 22, 2026: the photo carries a
+  // "Created in Collageable" app watermark. Brandon asked for the branded photos instead.
   {
     src: "/basement-ceiling-painting-black-before-after-hammonton-nj.webp",
     alt: "Before and after of an exposed basement ceiling in Hammonton: unfinished joists, ducts, and beams painted black",

@@ -4,18 +4,26 @@ import { serviceAreas } from '@/data/service-areas'
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://perfectfinishpainter.com'
 
-  // Dates reflect the last real HTML change. The 2026-11-10 pass updated
+  // Dates reflect the last real HTML change. 2026-12-22: Brandon's update (new job
+  // photos, CTA + pricing/paint copy fixes) on the pages set to that date below.
+  // The 2026-11-10 pass updated
   // alt text, social cards, and metadata across the site.
   const defaultDate = '2026-11-10'
-  const homeDate = '2026-11-26'
+  const homeDate = '2026-12-22'
   const summerBlogDate = '2026-11-10'
   const goveeDate = '2026-11-25'
   // 2026-11-25: exterior page projects/FAQ, flat-vs-satin title + quick answer, blog index title.
   const visibilityDate = '2026-11-25'
 
+  // 2026-12-22: towns that got a verified job photo block or a "closest jobs" line.
+  const cityUpdated = new Set([
+    'painters-northfield-nj', 'painters-egg-harbor-township-nj', 'painters-mays-landing-nj',
+    'painters-galloway-nj', 'painters-linwood-nj', 'painters-somers-point-nj',
+    'painters-estell-manor-nj', 'painters-absecon-nj', 'painters-brigantine-nj',
+  ])
   const cityPages = serviceAreas.map((area) => ({
     url: `${baseUrl}/${area.slug}`,
-    lastModified: '2026-11-26',
+    lastModified: cityUpdated.has(area.slug) ? '2026-12-22' : '2026-11-26',
     changeFrequency: 'monthly' as const,
     priority: 0.8,
   }))
@@ -35,13 +43,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: visibilityDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/our-work`,
-      lastModified: visibilityDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.9,
     },
@@ -53,13 +61,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/contact`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
       url: `${baseUrl}/faq`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -83,25 +91,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/interior-painting`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/exterior-painting`,
-      lastModified: visibilityDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/drywall-repair`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/flooring`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -113,31 +121,31 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/deck-staining`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/fence-staining`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/garage-door-painting`,
-      lastModified: '2026-11-26',
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/epoxy-floor-coating`,
-      lastModified: '2026-11-26',
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/garage-makeovers`,
-      lastModified: '2026-11-26',
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.9,
     },
@@ -245,13 +253,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/popcorn-ceiling-removal`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/cabinet-painting`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -263,37 +271,37 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/ceiling-painting`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/wallpaper-removal`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/pintores-cerca-de-mi`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/pintores-pleasantville-nj`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/pintores-atlantic-city-nj-es`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },
     {
       url: `${baseUrl}/pintores-vineland-nj`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-22',
       changeFrequency: 'monthly',
       priority: 0.8,
     },

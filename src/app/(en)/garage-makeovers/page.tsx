@@ -7,6 +7,8 @@ import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import { projectById } from "@/data/projects";
+import TextPhotosLink from "@/components/TextPhotosLink";
 
 const title = "Garage Makeovers in Atlantic County NJ | Perfect Finish";
 const description =
@@ -33,12 +35,16 @@ export const metadata: Metadata = {
   alternates: { canonical: url },
 };
 
-// The golf simulator garage (Nov 2026): Perfect Finish did the drywall, paint, epoxy floor and simulator setup.
+// The golf simulator garage in Egg Harbor Township (fall 2026): Perfect Finish did the drywall, paint,
+// epoxy floor and simulator setup. Town confirmed by Brandon's Dec 15 photo (same garage).
 const golfGarage = [
-  { src: "/garage-drywall-taping-in-progress-south-jersey-nj.webp", label: "1. Drywall", caption: "New drywall taped and mudded from a rolling scaffold.", alt: "Garage with new drywall taped and mudded, a rolling scaffold, and a metal garage door" },
-  { src: "/garage-finished-painted-walls-flake-floor-south-jersey-nj.webp", label: "2. Paint", caption: "Sanded smooth and painted a soft sage green.", alt: "Finished garage with sage green painted walls, recessed lights, and a blue-gray epoxy flake floor" },
-  { src: "/garage-epoxy-flake-floor-coating-south-jersey-nj.webp", label: "3. Floor", caption: "Blue-gray epoxy flake floor, then the golf simulator setup.", alt: "Garage floor finished in a blue-gray epoxy flake coating, with sage green walls" },
+  { src: "/garage-drywall-taping-in-progress-south-jersey-nj.webp", label: "1. Drywall", caption: "New drywall taped and mudded from a rolling scaffold.", alt: "Garage in Egg Harbor Township, NJ with new drywall taped and mudded, a rolling scaffold, and a metal garage door" },
+  { src: "/garage-finished-painted-walls-flake-floor-south-jersey-nj.webp", label: "2. Paint", caption: "Sanded smooth and painted a soft sage green.", alt: "Finished garage in Egg Harbor Township, NJ with sage green painted walls, recessed lights, and a blue-gray epoxy flake floor" },
+  { src: "/garage-epoxy-flake-floor-coating-south-jersey-nj.webp", label: "3. Floor", caption: "Blue-gray epoxy flake floor, then the golf simulator setup.", alt: "Garage floor in Egg Harbor Township, NJ finished in a blue-gray epoxy flake coating, with sage green walls" },
 ];
+const golfBeforeAfter = projectById("eht-golf-garage")!;
+const linwoodEpoxy = projectById("linwood-epoxy")!;
+const smithvilleDoors = projectById("smithville-garage-doors")!;
 
 export default function GarageMakeoversPage() {
   const breadcrumbJsonLd = {
@@ -58,7 +64,7 @@ export default function GarageMakeoversPage() {
     alternateName: ["Garage Remodeling", "Garage Renovation", "Garage Golf Simulator Room"],
     description:
       "Full garage makeovers: drywall installation and finishing, wall and ceiling painting, epoxy flake floor coating, garage door refinishing, and setup for golf simulators and home gyms.",
-    image: golfGarage.map((p) => `https://perfectfinishpainter.com${p.src}`),
+    image: [golfBeforeAfter.photo.src, ...golfGarage.map((p) => p.src), linwoodEpoxy.photo.src, smithvilleDoors.photo.src].map((src) => `https://perfectfinishpainter.com${src}`),
     provider: { "@id": "https://perfectfinishpainter.com/#business" },
     areaServed: areaServedCities,
     url,
@@ -85,7 +91,7 @@ export default function GarageMakeoversPage() {
         name: "Can you set up a golf simulator in my garage?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes. This fall we took a garage from new drywall to a finished golf simulator room: drywall, paint, an epoxy flake floor, and the simulator setup. Tell us which simulator you have or plan to buy, and we'll plan the room around it.",
+          text: "Yes. This fall we took a garage in Egg Harbor Township from a cluttered storage space to a finished golf simulator room: drywall, paint, an epoxy flake floor, and the simulator setup. Tell us which simulator you have or plan to buy, and we'll plan the room around it.",
         },
       },
       {
@@ -162,24 +168,29 @@ export default function GarageMakeoversPage() {
           <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
             Perfect Finish handles the whole thing with one crew: <Link href="/drywall-repair" className="text-[#2563eb] hover:underline">drywall</Link>, <Link href="/interior-painting" className="text-[#2563eb] hover:underline">walls and ceiling paint</Link>, an <Link href="/epoxy-floor-coating" className="text-[#2563eb] hover:underline">epoxy flake floor</Link>, and a refinished <Link href="/garage-door-painting" className="text-[#2563eb] hover:underline">garage door</Link>. No juggling three contractors and three schedules.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Get Free Estimate
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
+            <Link href="/quiz?service=garage-makeovers" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-[#2563eb] text-[#2563eb] hover:bg-[#2563eb] hover:text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Garage makeover" />
         </div>
       </section>
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#f1f5f9]">
         <div className="max-w-4xl mx-auto">
           <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-4">How Did We Turn a Garage Into a Golf Simulator Room?</h2></ScrollReveal>
-          <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
-            This fall we did a whole garage, start to finish: drywall, paint, an epoxy flake floor, and the golf simulator setup. Here&apos;s how it went.
+          <p className="text-[#64748b] text-lg mb-6 leading-relaxed">
+            This fall we did a whole garage in <Link href="/painters-egg-harbor-township-nj" className="text-[#2563eb] hover:underline">Egg Harbor Township</Link>, start to finish: drywall, paint, an epoxy flake floor, and the golf simulator setup. It started as a packed storage garage with bare walls.
           </p>
+          <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm mb-6">
+            <Image src={golfBeforeAfter.photo.src} alt={golfBeforeAfter.photo.alt} width={golfBeforeAfter.photo.width} height={golfBeforeAfter.photo.height} loading="lazy" sizes="(max-width: 896px) 100vw, 896px" className="w-full h-auto" />
+            <figcaption className="p-4 text-sm text-[#64748b]">Before and after: the same garage, from storage to a golf simulator room. Here&apos;s how it went:</figcaption>
+          </figure>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {golfGarage.map((p) => (
               <figure key={p.src} className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
@@ -198,7 +209,20 @@ export default function GarageMakeoversPage() {
 
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
-          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-4">What Does Another Finished Garage Look Like?</h2></ScrollReveal>
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-4">What Other Garage Jobs Have We Done?</h2></ScrollReveal>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-10 items-start">
+            {[linwoodEpoxy, smithvilleDoors].map((p) => (
+              <figure key={p.id} className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+                <Image src={p.photo.src} alt={p.photo.alt} width={p.photo.width} height={p.photo.height} loading="lazy" sizes="(max-width: 768px) 100vw, 430px" className="w-full h-auto" />
+                <figcaption className="p-4">
+                  <span className="block text-xs font-semibold uppercase tracking-wide text-[#2563eb]">{p.place}, NJ</span>
+                  <span className="block font-semibold text-[#1e3a5f] mt-1">{p.title}</span>
+                  <span className="block text-sm text-[#64748b] mt-1">{p.summary}</span>
+                  <Link href={p.service.href} className="inline-block text-sm text-[#2563eb] font-semibold hover:underline mt-2">{p.service.label} &rarr;</Link>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
           <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
             An earlier garage, from bare taped drywall to smooth, painted walls and ceiling. Read the whole job in <Link href="/blog/garage-drywall-finishing-south-jersey" className="text-[#2563eb] hover:underline">our garage drywall post</Link>.
           </p>
@@ -260,14 +284,15 @@ export default function GarageMakeoversPage() {
           <h2 className="text-3xl font-bold text-white mb-4">Ready to Reimagine Your Garage?</h2>
           <p className="text-white/70 text-lg mb-8">Free on-site estimate. Licensed and insured, NJ HIC 13VH14120900.</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/quiz" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
-              Start 60-Second Quote
+            <Link href="/quiz?service=garage-makeovers" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" /></svg>
             </Link>
-            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2">
+            <a href="tel:+16093774226" className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2">
               Call (609) 377-4226
             </a>
           </div>
+          <TextPhotosLink service="Garage makeover" tone="dark" align="center" />
         </div>
       </section>
 

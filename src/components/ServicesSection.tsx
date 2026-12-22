@@ -14,24 +14,46 @@ interface ServiceCard {
   shortDesc: string;
   details: string[];
   icon: React.ReactNode;
-  // Full-width card at the end of the grid, so 12 regular cards fill every row.
+  // Full-width card (top: popcorn ceilings, bottom: garage makeovers), so the 12 regular cards fill every row.
   featured?: boolean;
 }
 
 const services: ServiceCard[] = [
   {
+    title: "Popcorn Ceiling Removal",
+    featured: true,
+    href: "/popcorn-ceiling-removal",
+    image: "/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp",
+    alt: "Smooth, freshly textured and painted ceiling after popcorn removal in a Mays Landing, NJ home",
+    shortDesc: "Dated popcorn texture scraped off, skim coated smooth, primed, and painted, with the room masked to keep dust contained.",
+    details: [
+      "Room masked & floors covered",
+      "Texture scraped off",
+      "Skim coating where needed",
+      "Primed & painted",
+      "Full ceiling rebuilds when needed",
+      "Most single rooms $400–$800",
+    ],
+    icon: (
+      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5h18M6 5v3M10 5v3M14 5v3M18 5v3M5 12h14M5 16h14M5 20h14" />
+      </svg>
+    ),
+  },
+  {
     title: "Interior Painting",
     href: "/interior-painting",
     image: "/bedroom-repaint-blue-to-white-before-after-pleasantville-nj.webp",
     alt: "Before and after of a Pleasantville bedroom: blue walls with spackle patches and covered furniture, then white walls, a gray bed, and wood-look flooring",
-    shortDesc: "Transform any room with fresh, vibrant colors. Walls, ceilings, trim, and more.",
+    shortDesc: "Single rooms to whole-house repaints: walls, ceilings, trim, doors, two-story foyers and stairwells.",
     details: [
       "Living rooms, bedrooms, kitchens, bathrooms & hallways",
       "Accent walls & custom color matching",
       "Ceiling and crown molding painting",
       "Trim, baseboards, doors & window frames",
       "Proper prep: sanding, patching, priming & taping",
-      "Most rooms completed in 1 day — starting at $500",
+      "Whole-house & larger repaints, foyers & stairwells",
+      "Most single rooms take about a day — starting at $500",
     ],
     icon: (
       <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -40,102 +62,22 @@ const services: ServiceCard[] = [
     ),
   },
   {
-    title: "Exterior Painting",
-    href: "/exterior-painting",
-    image: "/exterior-siding-staining-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame",
-    shortDesc: "Boost curb appeal and protect your home from the elements with quality exterior paint.",
-    details: [
-      "Siding, stucco, brick & vinyl surfaces",
-      "Shutters, doors, trim & fascia boards",
-      "Power washing & surface preparation included",
-      "Weather-resistant acrylic latex paints",
-      "UV & mildew protection for South Jersey climate",
-      "Full exterior projects quoted after free assessment",
-    ],
-    icon: (
-      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-      </svg>
-    ),
-  },
-  {
-    title: "Drywall Repairs",
+    title: "Drywall Repair & Skim Coating",
     href: "/drywall-repair",
     image: "/living-room-ceiling-drywall-repair-before-after-absecon-nj.webp",
     alt: "Before and after of an Absecon living room ceiling: a large peeled patch above the doorway repaired to a smooth white ceiling with crown molding",
-    shortDesc: "Fix holes, cracks, and damage. We restore your walls to a smooth, paint-ready finish.",
+    shortDesc: "Holes, cracks, water damage, skim coating, and full drywall restoration to a smooth, paint-ready finish.",
     details: [
       "Small nail holes to large patch repairs",
       "Crack repair & joint compound finishing",
       "Water damage restoration & texture matching",
       "Smooth, seamless finish ready for paint",
       "Often combined with interior painting for best results",
-      "Same-day repairs available for small jobs",
+      "Skim coating for rough or patched walls & ceilings",
     ],
     icon: (
       <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
-      </svg>
-    ),
-  },
-  {
-    title: "Flooring",
-    href: "/flooring",
-    image: "/bedroom-flooring-installation-painting-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim",
-    shortDesc: "Complete your renovation with professional flooring installation and refinishing.",
-    details: [
-      "Hardwood, laminate & vinyl plank installation",
-      "Tile flooring for kitchens & bathrooms",
-      "Subfloor preparation & leveling",
-      "Baseboard & transition strip installation",
-      "Pairs perfectly with a fresh paint job",
-      "Free estimates — take our 60-second quiz",
-    ],
-    icon: (
-      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
-      </svg>
-    ),
-  },
-  {
-    title: "Deck Staining",
-    href: "/deck-staining",
-    image: "/deck-exterior-painting-before-after-south-jersey-nj.webp",
-    alt: "Before and after of weathered horizontal wood siding and a dark sliding door beside an unstained gray deck, refreshed to orange-brown siding with a white slider frame",
-    shortDesc: "Protect your deck from South Jersey weather with professional staining, sealing, and wood repair.",
-    details: [
-      "Pressure washing & stripping old finish",
-      "Sanding rough grain & splinter repair",
-      "Premium penetrating stain in 1–2 coats",
-      "UV & water-resistant sealer on walking boards",
-      "Railings, risers & trim included",
-      "Most decks done in 2–3 days — starting at $400",
-    ],
-    icon: (
-      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 10h16M4 14h16M4 18h16" />
-      </svg>
-    ),
-  },
-  {
-    title: "Shed Restoration",
-    href: "/shed-restoration",
-    image: "/shed-exterior-painting-before-after-mays-landing-nj.webp",
-    alt: "Before and after of a weathered tan wood shed in Mays Landing repainted white, with black double doors, black shutters, and black corner trim",
-    shortDesc: "Bring your shed back to life with professional restoration, repair, and weather-resistant painting.",
-    details: [
-      "Full shed inspection & assessment",
-      "Wood rot repair & board replacement",
-      "Scraping, sanding & priming",
-      "Weather-resistant exterior painting",
-      "Trim, door & window frame painting",
-      "Caulking & joint sealing",
-    ],
-    icon: (
-      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
       </svg>
     ),
   },
@@ -160,6 +102,26 @@ const services: ServiceCard[] = [
     ),
   },
   {
+    title: "Exterior Painting",
+    href: "/exterior-painting",
+    image: "/exterior-siding-staining-before-after-egg-harbor-township-nj.webp",
+    alt: "Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame",
+    shortDesc: "Boost curb appeal and protect your home from the elements with quality exterior paint.",
+    details: [
+      "Siding, stucco, brick & vinyl surfaces",
+      "Shutters, doors, trim & fascia boards",
+      "Power washing & surface preparation included",
+      "Weather-resistant acrylic latex paints",
+      "UV & mildew protection for South Jersey climate",
+      "Full exterior projects quoted after free assessment",
+    ],
+    icon: (
+      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+      </svg>
+    ),
+  },
+  {
     title: "Cabinet Painting",
     href: "/cabinet-painting",
     image: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",
@@ -180,22 +142,22 @@ const services: ServiceCard[] = [
     ),
   },
   {
-    title: "Fence Staining",
-    href: "/fence-staining",
-    image: "/fence-gate-painting-black-northfield-nj.webp",
-    alt: "Black pointed-picket wooden fence with a lattice skirt, painted beside a house with purple siding and a brick chimney",
-    shortDesc: "Protect and restore wood fences with premium penetrating stain built for South Jersey weather.",
+    title: "Flooring",
+    href: "/flooring",
+    image: "/bedroom-flooring-installation-painting-before-after-egg-harbor-township-nj.webp",
+    alt: "Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim",
+    shortDesc: "Complete your renovation with professional flooring installation and refinishing.",
     details: [
-      "Pressure washing & mildew treatment",
-      "Stripping failing finish when needed",
-      "Semi-transparent, semi-solid, or solid stain",
-      "Replace popped nails & loose pickets",
-      "Privacy, picket, split-rail & gates",
-      "Starting at $3–$8 per linear foot",
+      "Hardwood, laminate & vinyl plank installation",
+      "Tile flooring for kitchens & bathrooms",
+      "Subfloor preparation & leveling",
+      "Baseboard & transition strip installation",
+      "Pairs perfectly with a fresh paint job",
+      "Free estimates — take our 60-second quiz",
     ],
     icon: (
       <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 4v16M10 4v16M15 4v16M20 4v16M3 9h18M3 15h18" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
       </svg>
     ),
   },
@@ -220,22 +182,42 @@ const services: ServiceCard[] = [
     ),
   },
   {
-    title: "Govee Permanent Lighting",
-    href: "/govee-permanent-lighting",
-    image: "/govee-permanent-lighting-warm-white-stone-ranch-linwood-nj.webp",
-    alt: "Night view of a stone-front ranch in Linwood with warm white permanent lights tracing the dormers, eaves, and garage roofline",
-    shortDesc: "Permanent roofline lighting installed by the crew that already works your fascia and trim.",
+    title: "Deck Staining",
+    href: "/deck-staining",
+    image: "/deck-exterior-painting-before-after-south-jersey-nj.webp",
+    alt: "Before and after of weathered horizontal wood siding and a dark sliding door beside an unstained gray deck, refreshed to orange-brown siding with a white slider frame",
+    shortDesc: "Protect your deck from South Jersey weather with professional staining, sealing, and wood repair.",
     details: [
-      "Govee Permanent Outdoor Lights Pro",
-      "Aluminum channel mounted straight to the fascia",
-      "White-head stainless screws matched to white trim",
-      "Every fastener penetration sealed",
-      "Low-voltage cable routed & concealed",
-      "Govee Home app setup, scenes & schedules",
+      "Pressure washing & stripping old finish",
+      "Sanding rough grain & splinter repair",
+      "Premium penetrating stain in 1–2 coats",
+      "UV & water-resistant sealer on walking boards",
+      "Railings, risers & trim included",
+      "Most decks done in 2–3 days — starting at $400",
     ],
     icon: (
       <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9h18M6 9v3m4-3v3m4-3v3m4-3v3M4 5h16a1 1 0 011 1v3H3V6a1 1 0 011-1z" />
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+      </svg>
+    ),
+  },
+  {
+    title: "Fence Staining",
+    href: "/fence-staining",
+    image: "/fence-gate-painting-black-northfield-nj.webp",
+    alt: "Black pointed-picket wooden fence with a lattice skirt, painted beside a house with purple siding and a brick chimney",
+    shortDesc: "Protect and restore wood fences with premium penetrating stain built for South Jersey weather.",
+    details: [
+      "Pressure washing & mildew treatment",
+      "Stripping failing finish when needed",
+      "Semi-transparent, semi-solid, or solid stain",
+      "Replace popped nails & loose pickets",
+      "Privacy, picket, split-rail & gates",
+      "Starting at $3–$8 per linear foot",
+    ],
+    icon: (
+      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 4v16M10 4v16M15 4v16M20 4v16M3 9h18M3 15h18" />
       </svg>
     ),
   },
@@ -256,6 +238,46 @@ const services: ServiceCard[] = [
     icon: (
       <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+      </svg>
+    ),
+  },
+  {
+    title: "Shed Restoration",
+    href: "/shed-restoration",
+    image: "/shed-exterior-painting-before-after-mays-landing-nj.webp",
+    alt: "Before and after of a weathered tan wood shed in Mays Landing repainted white, with black double doors, black shutters, and black corner trim",
+    shortDesc: "Bring your shed back to life with professional restoration, repair, and weather-resistant painting.",
+    details: [
+      "Full shed inspection & assessment",
+      "Wood rot repair & board replacement",
+      "Scraping, sanding & priming",
+      "Weather-resistant exterior painting",
+      "Trim, door & window frame painting",
+      "Caulking & joint sealing",
+    ],
+    icon: (
+      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Govee Lighting (Seasonal)",
+    href: "/govee-permanent-lighting",
+    image: "/govee-permanent-lighting-warm-white-stone-ranch-linwood-nj.webp",
+    alt: "Night view of a stone-front ranch in Linwood with warm white permanent lights tracing the dormers, eaves, and garage roofline",
+    shortDesc: "Permanent roofline lighting installed by the crew that already works your fascia and trim.",
+    details: [
+      "Govee Permanent Outdoor Lights Pro",
+      "Aluminum channel mounted straight to the fascia",
+      "White-head stainless screws matched to white trim",
+      "Every fastener penetration sealed",
+      "Low-voltage cable routed & concealed",
+      "Govee Home app setup, scenes & schedules",
+    ],
+    icon: (
+      <svg className="w-6 h-6 text-[#2563eb]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9h18M6 9v3m4-3v3m4-3v3m4-3v3M4 5h16a1 1 0 011 1v3H3V6a1 1 0 011-1z" />
       </svg>
     ),
   },
@@ -378,10 +400,10 @@ export default function ServicesSection() {
                       </ul>
                       <div className="mt-3 flex flex-col gap-2">
                         <Link
-                          href="/quiz"
+                          href={`/quiz?service=${service.href.replace(/^\//, "").replace(/#.*$/, "")}`}
                           className="inline-flex items-center gap-1.5 bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-4 py-2 rounded-full text-xs font-semibold transition-colors"
                         >
-                          Get Free Estimate
+                          Get My Free Estimate
                           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                           </svg>

@@ -94,7 +94,7 @@ const groups: FaqGroup[] = [
       },
       {
         q: "What paint brands do you use?",
-        a: "We primarily use Sherwin-Williams (Duration and Emerald lines for exteriors, Emerald and Duration Home for interiors) and Benjamin Moore (Aura and Regal Select). Both are premium paints designed for the humidity and salt air of South Jersey. We can apply paint you supply as well — we'll just note it on the estimate so the warranty is clear.",
+        a: "We primarily use Sherwin-Williams: Duration and Emerald for exteriors, Emerald and Duration Home for interiors. They are premium paints that hold up to the humidity and salt air of South Jersey. If you want a specific product or color from another brand, such as Benjamin Moore, we can use it, and we can apply paint you supply as well — we'll just note it on the estimate so the warranty is clear.",
       },
       {
         q: "Do you caulk and fill before painting?",
@@ -259,16 +259,16 @@ export default function FAQPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/quiz"
-              className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg"
+              className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2 shadow-lg"
             >
-              Start 60-Second Quiz
+              Get My Free Estimate
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </Link>
             <a
               href="tel:+16093774226"
-              className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2"
+              className="border-2 border-white/30 text-white hover:bg-white/10 px-8 py-4 rounded-full text-lg font-semibold whitespace-nowrap transition-colors inline-flex items-center justify-center gap-2"
             >
               Call (609) 377-4226
             </a>
