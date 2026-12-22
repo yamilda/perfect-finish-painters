@@ -10,7 +10,12 @@ export interface Review {
 // schema is always truthful (mismatched/inflated counts are a manual-action risk).
 // The `reviews` array below is a curated on-page sample, NOT the full count.
 export const GOOGLE_RATING = "5.0"
-export const GOOGLE_REVIEW_COUNT = "31" // live Google count, checked Dec 14, 2026
+// Live Google count. Verified Dec 22, 2026 with the Places API (New) text search,
+// matched by the GBP phone (609) 377-4226: rating 5, userRatingCount 31.
+export const GOOGLE_REVIEW_COUNT = "31"
+// The Google Maps listing (opens the profile with its reviews). Same place the
+// Places API returned (cid 2468865589514553993).
+export const GOOGLE_REVIEWS_URL = "https://maps.google.com/?cid=2468865589514553993"
 
 export const reviews: Review[] = [
   {
