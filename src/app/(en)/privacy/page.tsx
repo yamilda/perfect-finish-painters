@@ -131,9 +131,11 @@ export default function PrivacyPage() {
 
           <h2 id="sms" className="text-2xl font-bold text-[#1e3a5f] mt-10 mb-4">Text Messages (SMS)</h2>
           <p>
-            If you check &ldquo;OK to text me about my estimate&rdquo; on our quick estimate form or
-            estimate quiz, or you text us first, we may text you about your estimate and your
-            project (questions, photos, scheduling). Checking the box is optional and is never
+            If you check the &ldquo;OK to text me about my estimate&rdquo; box on our quick estimate
+            form or estimate quiz, text us first, or tell us in person or by phone that texts are OK
+            (we note that on your estimate), Perfect Finish Painters may text you about your estimate
+            and project: questions, photos and scheduling, estimate follow-ups, payment reminders and
+            receipts, and a review request after the job. Checking the box is optional and is never
             required to get an estimate.
           </p>
           <ul className="list-disc pl-6 space-y-2">
@@ -141,10 +143,9 @@ export default function PrivacyPage() {
             <li>Msg &amp; data rates may apply.</li>
             <li>Reply <strong>STOP</strong> to opt out at any time. Reply <strong>HELP</strong> for help, or call (609) 377-4226.</li>
             <li>
-              We do not sell or share your mobile number or your text-message consent with third
-              parties or affiliates for their marketing or promotional purposes. Text-messaging
-              opt-in data and consent are not shared with any third party, except the service
-              providers that deliver our messages for us.
+              No mobile information will be shared with third parties or affiliates for marketing or
+              promotional purposes. Text messaging originator opt-in data and consent will not be
+              shared with any third parties.
             </li>
           </ul>
 
