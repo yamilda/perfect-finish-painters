@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // The 2026-11-10 pass updated
   // alt text, social cards, and metadata across the site.
   const defaultDate = '2026-11-10'
-  const homeDate = '2026-12-22'
+  const homeDate = '2027-01-04'
   const summerBlogDate = '2026-11-10'
   const goveeDate = '2026-11-25'
   // 2026-11-25: exterior page projects/FAQ, flat-vs-satin title + quick answer, blog index title.
@@ -218,6 +218,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     {
       url: `${baseUrl}/blog/open-concept-living-dining-repaint-south-jersey`,
       lastModified: defaultDate,
+      changeFrequency: 'monthly' as const,
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/blog/winter-interior-painting-south-jersey`,
+      lastModified: '2027-01-04',
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },

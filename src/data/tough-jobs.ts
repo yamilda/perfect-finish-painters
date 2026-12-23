@@ -12,19 +12,19 @@ export interface ToughJob {
 
 export const toughJobs: ToughJob[] = [
   {
-    title: "Permanent Roofline Lighting",
-    location: "Egg Harbor Township, NJ",
-    blurb: "Govee permanent lights installed by the crew already on your fascia — invisible by day, any color by night, no December ladders.",
-    before: "/projects/govee-permanent-lighting-day-egg-harbor-township-nj.webp",
-    after: "/projects/govee-permanent-lighting-night-egg-harbor-township-nj.webp",
-    href: "/govee-permanent-lighting",
-  },
-  {
     title: "Full Ceiling Rebuild",
     location: "Mays Landing, NJ",
     blurb: "Popcorn ceiling torn out to the bare joists, re-drywalled, taped smooth, and re-textured — start to finish.",
     before: "/projects/popcorn-ceiling-removal-before-mays-landing-nj.webp",
     after: "/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp",
     href: "/popcorn-ceiling-removal",
+  },
+  {
+    title: "Permanent Roofline Lighting",
+    location: "Egg Harbor Township, NJ",
+    blurb: "Govee permanent lights installed by the crew already on your fascia — invisible by day, any color by night, no December ladders.",
+    before: "/projects/govee-permanent-lighting-day-egg-harbor-township-nj.webp",
+    after: "/projects/govee-permanent-lighting-night-egg-harbor-township-nj.webp",
+    href: "/govee-permanent-lighting",
   },
 ];

@@ -11,9 +11,10 @@ import FloatingCTA from "@/components/FloatingCTA";
 import SherwinWilliamsBanner from "@/components/SherwinWilliamsBanner";
 import ToughJobsCard from "@/components/ToughJobsCard";
 import HolidayLightingPromo from "@/components/HolidayLightingPromo";
+import WinterInteriorPromo from "@/components/WinterInteriorPromo";
 import GoogleRatingBadge from "@/components/GoogleRatingBadge";
 import TextPhotosLink from "@/components/TextPhotosLink";
-import { HOLIDAY_LIGHTING_PROMO, GOVEE_PAGE_HREF } from "@/data/promo";
+import { HOLIDAY_LIGHTING_PROMO, WINTER_INTERIOR_PROMO, GOVEE_PAGE_HREF } from "@/data/promo";
 import { GOOGLE_RATING, GOOGLE_REVIEW_COUNT, reviews } from "@/data/reviews";
 
 import { serviceAreas } from "@/data/service-areas";
@@ -69,13 +70,6 @@ const services = [
     href: "/drywall-repair#skim-coating",
   },
   {
-    title: "Exterior Painting",
-    desc: "Siding, shutters, doors, and trim.",
-    image: "/projects/exterior-repaint-white-to-green-before-after-hamilton-township-nj.webp",
-    alt: "Before and after of a house in Hamilton Township, NJ: white siding repainted olive green with white trim",
-    href: "/exterior-painting",
-  },
-  {
     title: "Garage Makeovers",
     desc: "Drywall, paint, and epoxy floors.",
     image: "/projects/garage-golf-simulator-room-before-after-egg-harbor-township-nj.webp",
@@ -88,6 +82,13 @@ const services = [
     image: "/bedroom-flooring-installation-painting-before-after-egg-harbor-township-nj.webp",
     alt: "Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim",
     href: "/flooring",
+  },
+  {
+    title: "Exterior Painting",
+    desc: "Siding, shutters, doors, and trim.",
+    image: "/projects/exterior-repaint-white-to-green-before-after-hamilton-township-nj.webp",
+    alt: "Before and after of a house in Hamilton Township, NJ: white siding repainted olive green with white trim",
+    href: "/exterior-painting",
   },
 ];
 
@@ -287,6 +288,17 @@ export default function Home() {
                 </svg>
               </Link>
             )}
+            {WINTER_INTERIOR_PROMO && (
+              <Link
+                href="/interior-painting"
+                className="inline-flex items-center gap-2 mb-5 bg-white/10 hover:bg-white/15 border border-white/25 text-white text-sm font-semibold px-4 py-2 rounded-full transition-colors"
+              >
+                Now booking January &amp; February interiors
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                </svg>
+              </Link>
+            )}
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
               Painters in Mays Landing, NJ
             </h1>
@@ -366,6 +378,9 @@ export default function Home() {
 
       {/* Holiday Govee permanent lighting promo — seasonal, gated in src/data/promo.ts */}
       {HOLIDAY_LIGHTING_PROMO && <HolidayLightingPromo />}
+
+      {/* New Year interior promo — seasonal, gated in src/data/promo.ts */}
+      {WINTER_INTERIOR_PROMO && <WinterInteriorPromo />}
 
       {/* Sherwin-Williams Designer Paint Banner */}
       <div className="pt-12">

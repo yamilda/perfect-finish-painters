@@ -29,6 +29,14 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "winter-interior-painting-south-jersey",
+    title: "Is Winter a Good Time to Paint Inside Your South Jersey Home?",
+    excerpt: "Yes. The heat keeps rooms steady, the air is drier than in July, and the wait is shorter than in spring. Which jobs to book in January and February, and what should wait for warmer weather.",
+    date: "January 2027",
+    image: "/projects/bedroom-painting-green-to-white-before-after-estell-manor-nj.webp",
+    alt: "Before and after of a bedroom in Estell Manor, NJ: bright green walls repainted white above a dark wood floor",
+  },
+  {
     slug: "permanent-christmas-lights-south-jersey",
     title: "What Are Permanent Christmas Lights - and Why Book in September?",
     excerpt: "One professional Govee install and every December after turns on from your phone. How permanent roofline lighting works at the shore, why it survives salt air, and why September installs beat the November waitlist.",
