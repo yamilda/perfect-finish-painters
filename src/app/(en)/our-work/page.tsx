@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
 import OurWorkGallery from "@/components/OurWorkGallery";
+import JobReels from "@/components/JobReels";
 
 
 
@@ -138,6 +139,8 @@ export default function OurWorkPage() {
           to ever hit a 15% intersection threshold, which left it stuck at opacity:0.
           Each card already has its own fadeSlideUp animation in OurWorkGallery.tsx. */}
       <OurWorkGallery />
+
+      <JobReels />
 
       {/* Before & After Callout */}
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#f1f5f9]">

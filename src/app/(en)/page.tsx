@@ -12,6 +12,7 @@ import SherwinWilliamsBanner from "@/components/SherwinWilliamsBanner";
 import ToughJobsCard from "@/components/ToughJobsCard";
 import HolidayLightingPromo from "@/components/HolidayLightingPromo";
 import WinterInteriorPromo from "@/components/WinterInteriorPromo";
+import RecentJobs from "@/components/RecentJobs";
 import GoogleRatingBadge from "@/components/GoogleRatingBadge";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import { HOLIDAY_LIGHTING_PROMO, WINTER_INTERIOR_PROMO, GOVEE_PAGE_HREF } from "@/data/promo";
@@ -381,6 +382,8 @@ export default function Home() {
 
       {/* New Year interior promo — seasonal, gated in src/data/promo.ts */}
       {WINTER_INTERIOR_PROMO && <WinterInteriorPromo />}
+
+      <RecentJobs />
 
       {/* Sherwin-Williams Designer Paint Banner */}
       <div className="pt-12">

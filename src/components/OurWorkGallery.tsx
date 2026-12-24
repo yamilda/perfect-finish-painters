@@ -18,6 +18,47 @@ const galleryCategory: Record<string, string> = {
   "linwood-epoxy": "Flooring",
   "somers-point-lighthouse": "Exterior",
   "ocean-view-bathroom": "Interior",
+  // Dec 24, 2026 photos
+  "linwood-basement": "Interior",
+  "linwood-basement-living": "Drywall",
+  "linwood-popcorn": "Drywall",
+  "linwood-paneling": "Interior",
+  "linwood-radiators": "Interior",
+  "linwood-wallpaper": "Interior",
+  "linwood-dark-floor": "Flooring",
+  "linwood-basement-floor": "Flooring",
+  "linwood-outside-stairs": "Exterior",
+  "linwood-ceiling-patch": "Drywall",
+  "linwood-fence": "Exterior",
+  "eht-blue-gray": "Exterior",
+  "eht-basement": "Drywall",
+  "eht-garage-epoxy": "Flooring",
+  "eht-nursery": "Interior",
+  "eht-bedroom": "Interior",
+  "eht-foyer": "Interior",
+  "eht-blue-bedroom": "Interior",
+  "northfield-kitchen": "Interior",
+  "northfield-front-door": "Exterior",
+  "northfield-garage-door": "Exterior",
+  "northfield-steps": "Exterior",
+  "hamilton-front": "Exterior",
+  "hamilton-tv-wall": "Drywall",
+  "somers-point-bedroom": "Drywall",
+  "somers-point-hallway": "Drywall",
+  "somers-point-workshop": "Flooring",
+  "vineland-dining": "Interior",
+  "vineland-stairs": "Interior",
+  "ventnor-accent": "Interior",
+  "ventnor-water": "Drywall",
+  "atlantic-city-dining": "Interior",
+  "margate-ceiling": "Drywall",
+  "brigantine-ceiling": "Drywall",
+  "galloway-basement": "Interior",
+  "smithville-drywall": "Drywall",
+  "estell-manor-bathroom": "Interior",
+  "mullica-siding": "Exterior",
+  "longport-doors": "Exterior",
+  "avalon-wainscoting": "Interior",
 };
 const verifiedProjects = verifiedJobs.map((p) => ({
   src: p.photo.src,
@@ -88,6 +129,9 @@ const projects = [
     title: "Shed Transformation",
     desc: "Complete exterior repaint with weather-resistant finish.",
   },
+  // Dec 24, 2026: 14 older cards removed. They showed jobs that are now in projects.ts with
+  // the real town (several had a wrong town in the file name, e.g. a Brigantine ceiling
+  // labeled Pleasantville). The files stay in /public because other pages still use them.
   // "Complete Room Renovation" (basement, EHT) removed Dec 22, 2026: the photo carries a
   // "Created in Collageable" app watermark. Brandon asked for the branded photos instead.
   {
@@ -105,13 +149,6 @@ const projects = [
     desc: "Worn natural oak flooring sanded and refinished to a dark stain.",
   },
   {
-    src: "/basement-floor-epoxy-coating-before-after-galloway-nj.webp",
-    alt: "Before and after of a Galloway basement: stained bare concrete around a furnace and workbench, then a smooth light-gray coated floor",
-    category: "Flooring",
-    title: "Basement Floor Coating",
-    desc: "Durable epoxy-style floor coating for a clean, finished basement.",
-  },
-  {
     src: "/interior-ceiling-painting-living-room-kitchen-absecon-nj.webp",
     alt: "Collage of a whole-home ceiling repaint: living room, hallway, and kitchen ceilings going from patched and taped to a smooth white finish",
     category: "Interior",
@@ -126,41 +163,6 @@ const projects = [
     desc: "Damaged ceiling repaired and restored to a smooth, clean finish.",
   },
   {
-    src: "/exterior-door-painting-black-linwood-nj.webp",
-    alt: "A black six-panel exterior door with white trim set against beige horizontal siding, decorated with string lights above.",
-    category: "Exterior",
-    title: "Exterior Door Repaint",
-    desc: "We refreshed this home's exterior door with a glossy black paint and clean white trim for a modern look.",
-  },
-  {
-    src: "/fence-gate-painting-black-northfield-nj.webp",
-    alt: "Black pointed-picket wooden fence with a lattice skirt, painted beside a house with purple siding and a brick chimney",
-    category: "Exterior",
-    title: "Exterior Fence Painting",
-    desc: "We refreshed this outdoor wooden fence with a durable black paint to enhance its appearance and protection against the elements.",
-  },
-  {
-    src: "/vaulted-ceiling-drywall-repair-before-after-pleasantville-nj.webp",
-    alt: "Before-and-after view of a vaulted ceiling with visible seams on the left repaired to a smooth finish with recessed lights and a ceiling fan on the right.",
-    category: "Drywall",
-    title: "Vaulted Ceiling Repair",
-    desc: "We repaired the prominent seams in this vaulted ceiling, applied a smooth drywall finish, and painted it white for a seamless appearance.",
-  },
-  {
-    src: "/dining-room-wainscoting-painting-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of a dining room: an unfinished wainscoting grid under a patched red wall, then burgundy raised-panel wainscoting with the wall above painted white",
-    category: "Interior",
-    title: "Paneled Wall Transformation",
-    desc: "We painted the vertical paneled walls and wainscoting in a deep maroon color, updating the space from raw wood to a polished, elegant finish.",
-  },
-  {
-    src: "/bathroom-wallpaper-removal-painting-before-after-absecon-nj.webp",
-    alt: "Before-and-after view of a bathroom showing the change from floral wallpaper and beige ceiling to white walls and black ceiling with black tile accents.",
-    category: "Interior",
-    title: "Bathroom Paint Transformation",
-    desc: "Removed outdated floral wallpaper and painted the walls white and ceiling black for a sleek, modern bathroom update.",
-  },
-  {
     src: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",
     alt: "Before and after of a kitchen corner: open drywall cutouts along a gray wall, then a finished wall with white shaker cabinets, a built-in microwave, and a gray veined counter",
     category: "Interior",
@@ -173,13 +175,6 @@ const projects = [
     category: "Drywall",
     title: "Ceiling Vent Repair",
     desc: "We patched the hole in the ceiling around the vent pipe, smoothed the drywall, and painted it white for a clean, finished look.",
-  },
-  {
-    src: "/basement-stairway-renovation-before-after-hammonton-nj.webp",
-    alt: "Before-and-after image of a basement staircase showing old green walls and worn wooden steps transformed to white walls and refinished steps.",
-    category: "Interior",
-    title: "Basement Stairwell remodel",
-    desc: "Transformed a dingy basement stairwell by painting the walls white and refinishing the wooden steps for a bright, clean appearance.",
   },
   {
     src: "/basement-drywall-painting-before-after-pleasantville-nj.webp",
@@ -222,55 +217,6 @@ const projects = [
     category: "Flooring",
     title: "Bedroom Flooring & Paint",
     desc: "Replaced subfloor with vinyl plank flooring and painted walls light gray with clean white trim.",
-  },
-  {
-    src: "/hardwood-floor-painting-refinish-before-after-northfield-nj.webp",
-    alt: "Hardwood floor painting and refinishing before and after in Northfield NJ",
-    category: "Flooring",
-    title: "Hardwood Floor Refinish",
-    desc: "Refinished worn hardwood floors with a glossy black paint finish for a bold, modern look.",
-  },
-  {
-    src: "/bedroom-interior-painting-flooring-before-after-linwood-nj.webp",
-    alt: "Bedroom interior painting and flooring installation before and after in Linwood NJ",
-    category: "Interior",
-    title: "Full Bedroom Transformation",
-    desc: "Removed old carpet, installed vinyl plank flooring, and painted walls a fresh blue-gray with white trim.",
-  },
-  {
-    src: "/front-door-refinishing-before-after-somers-point-nj.webp",
-    alt: "Front door refinishing before and after in Somers Point NJ",
-    category: "Exterior",
-    title: "Front Door Refinish",
-    desc: "Restored a faded craftsman entry door and sidelights to a rich warm brown with crisp white trim.",
-  },
-  {
-    src: "/skylight-drywall-repair-painting-before-after-margate-nj.webp",
-    alt: "Skylight area drywall repair and painting before and after in Margate NJ",
-    category: "Drywall",
-    title: "Skylight Drywall Repair",
-    desc: "Repaired cracked and peeling drywall around a high skylight area — patched smooth and painted white.",
-  },
-  {
-    src: "/garage-door-painting-wood-stain-before-after-brigantine-nj.webp",
-    alt: "Before and after of a carriage-style garage door in Brigantine: white panels refinished to a brown wood-grain look, with gray shingle siding and a white frame",
-    category: "Exterior",
-    title: "Garage Door Wood Stain",
-    desc: "Transformed a plain white garage door with a wood-grain stain finish for a premium look.",
-  },
-  {
-    src: "/living-room-ceiling-drywall-repair-before-after-absecon-nj.webp",
-    alt: "Before and after of an Absecon living room ceiling: a large peeled patch above the doorway repaired to a smooth white ceiling with crown molding",
-    category: "Drywall",
-    title: "Living Room Ceiling Repair",
-    desc: "Patched a large water-damaged ceiling area, skim coated smooth, and painted — crown molding preserved.",
-  },
-  {
-    src: "/bedroom-repaint-blue-to-white-before-after-pleasantville-nj.webp",
-    alt: "Before and after of a Pleasantville bedroom: blue walls with spackle patches and covered furniture, then white walls, a gray bed, and wood-look flooring",
-    category: "Interior",
-    title: "Bedroom Color Transformation",
-    desc: "Full bedroom repaint from blue to warm white with new flooring — completely transformed the space.",
   },
   {
     src: "/basement-wall-painting-egg-harbor-township-nj.webp",
@@ -521,15 +467,12 @@ export default function OurWorkGallery() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#1e3a5f]/90 via-[#1e3a5f]/30 to-transparent opacity-80 group-hover:opacity-100 transition-opacity duration-300" />
 
-                {/* Category Badge */}
-                <div className="absolute top-4 left-4">
-                  <span className="bg-[#2563eb]/90 backdrop-blur-sm text-white text-xs font-semibold px-3 py-1 rounded-full">
-                    {project.category}
-                  </span>
-                </div>
-
                 {/* Content */}
                 <div className="absolute bottom-0 left-0 right-0 p-6 translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                  {/* Down here, not top left: the photos carry their own "Before" label there */}
+                  <span className="inline-block bg-[#2563eb]/90 text-white text-xs font-semibold px-3 py-1 rounded-full mb-2">
+                    {project.category}
+                  </span>
                   <h3 className="text-white font-bold text-lg mb-1">
                     {project.title}
                   </h3>
