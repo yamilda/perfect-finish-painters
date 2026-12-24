@@ -229,13 +229,34 @@ test("contact form: elapsedMs is performance.now() read at submit, with no mount
 });
 
 test("contact form: a held reply still shows the thank-you but fires no Lead analytics", () => {
-  // The Meta Pixel Lead event is the form's only success analytics, and held skips it.
-  assert.match(submit, /if \(data\.held !== true && typeof window\.fbq === "function"\) window\.fbq\("track", "Lead"\);/);
+  // Success analytics (Semetry lead_success + Meta Pixel Lead) sit inside the one held check.
+  assert.match(
+    submit,
+    /if \(data\.held !== true\) \{\n\s+track\("lead_success", \{ formId: FORM_ID \}\);\n\s+if \(typeof window\.fbq === "function"\) window\.fbq\("track", "Lead", \{ content_name: "contact-form" \}\);\n\s+\}/,
+  );
   assert.equal(form.match(/\bfbq\(/g).length, 1);
-  assert.doesNotMatch(form, /Semetry|gtag|dataLayer|sendBeacon/);
+  assert.equal(form.match(/track\("lead_success"/g).length, 1);
+  assert.doesNotMatch(form, /gtag|dataLayer|sendBeacon/);
   // held is read nowhere else, so the thank-you screen cannot depend on it.
   assert.equal(form.match(/\bheld\b/g).length, 1);
   assert.match(submit, /\n      setStatus\("sent"\);\n/);
+});
+
+test("contact form: its source is explicit (formType contact, Semetry form id contact-form)", () => {
+  assert.match(submit, /body: JSON\.stringify\(\{\n\s+formType: "contact",/);
+  assert.match(form, /const FORM_ID = "contact-form";/);
+  assert.match(form, /<form id=\{FORM_ID\} name="contact" onSubmit=\{handleSubmit\} onFocus=\{onStart\}/);
+  assert.match(form, /track\("form_start", \{ formId: FORM_ID \}\)/);
+});
+
+test("lead source: formType contact (or none) is contact-form, quick is quick-form, in Senku and the guard", async () => {
+  for (const [formType, source] of [["contact", "contact-form"], [undefined, "contact-form"], ["quick", "quick-form"]]) {
+    const f = fakeFetch();
+    const r = await handleLead({ ...lead, formType }, ENV, f.fetchFn);
+    assert.equal(r.status, 200, String(formType));
+    assert.equal(JSON.parse(f.calls[0].init.body).formType, source, String(formType));
+    assert.equal(JSON.parse(f.calls[1].init.body).leadSource, source, String(formType));
+  }
 });
 
 // ── Quick estimate form (Dec 22, 2026): town, photos, SMS consent ──────────────
