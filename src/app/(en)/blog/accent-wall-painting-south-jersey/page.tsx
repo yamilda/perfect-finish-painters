@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 
 export const metadata: Metadata = {
-  title: "Accent Wall Painting in South Jersey | Perfect Finish Painters",
+  title: "Accent Wall Painting in South Jersey | Perfect Finish",
   description:
     "A navy accent wall changed this South Jersey living room. Color choice, prep, and crisp lines from Perfect Finish Painters in Mays Landing.",
   openGraph: {

@@ -8,7 +8,7 @@ import FloatingCTA from "@/components/FloatingCTA";
 export const metadata: Metadata = {
   title: "Garage Drywall Finishing in South Jersey | Perfect Finish",
   description:
-    "A bare taped-drywall garage finished and painted in South Jersey — seams, ceiling, and walls by Perfect Finish Painters.",
+    "A bare, taped-drywall garage in South Jersey finished smooth, primed and painted: seams, screw dimples, ceiling and walls. Free estimates: (609) 377-4226.",
   openGraph: {
     title: "Garage Drywall Finishing & Painting in South Jersey",
     description: "Bare taped drywall to a fully finished, painted garage — a recent Perfect Finish project in South Jersey.",

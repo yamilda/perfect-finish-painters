@@ -8,7 +8,7 @@ import FloatingCTA from "@/components/FloatingCTA";
 export const metadata: Metadata = {
   title: "Kitchen Drywall Repair in South Jersey | Perfect Finish",
   description:
-    "A damaged kitchen wall patched seamless and repainted. Drywall repair by Perfect Finish Painters in South Jersey.",
+    "A cut-up kitchen wall in South Jersey patched, feathered, primed and repainted so the repair disappears. Free drywall repair estimates: (609) 377-4226.",
   openGraph: {
     title: "Kitchen Drywall Repair & Repaint in South Jersey",
     description: "Seamless drywall repair and a clean repaint that makes the patch disappear — a recent Perfect Finish kitchen project.",
