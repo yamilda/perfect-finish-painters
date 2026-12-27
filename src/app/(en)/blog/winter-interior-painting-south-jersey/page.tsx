@@ -41,7 +41,7 @@ export default function WinterInteriorPaintingPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Winter Interior Painting in South Jersey",
-    image: "https://perfectfinishpainter.com/projects/bedroom-painting-green-to-white-before-after-estell-manor-nj.webp",
+    image: "https://perfectfinishpainter.com/projects/bedroom-painting-before-after-estell-manor-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2027-01-04",
@@ -78,10 +78,10 @@ export default function WinterInteriorPaintingPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/projects/bedroom-painting-green-to-white-before-after-estell-manor-nj.webp"
+              src="/projects/bedroom-painting-before-after-estell-manor-nj.webp"
               alt="Before and after of a bedroom in Estell Manor, NJ: bright green walls repainted white above a dark wood floor"
               width={1440}
-              height={960}
+              height={1080}
               className="w-full h-auto"
               priority
             />

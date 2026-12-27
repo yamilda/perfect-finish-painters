@@ -96,7 +96,7 @@ export default function FlooringPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/bedroom-flooring-installation-painting-before-after-egg-harbor-township-nj.webp" alt="Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/bedroom-painting-before-after-egg-harbor-township-nj.webp" alt="Before and after of a bedroom in Egg Harbor Township, NJ: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls and white trim" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>

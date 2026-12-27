@@ -40,11 +40,11 @@ const exteriorProjects = [
   { src: hamiltonRepaint.photo.src, width: hamiltonRepaint.photo.width, height: hamiltonRepaint.photo.height, town: "Hamilton Township", title: "White siding to olive green", alt: hamiltonRepaint.photo.alt },
   { src: hamiltonDoor.photo.src, width: hamiltonDoor.photo.width, height: hamiltonDoor.photo.height, town: "Hamilton Township", title: "Entry door, wood-grain finish", alt: hamiltonDoor.photo.alt },
   { src: "/exterior-painting-olive-green-siding-white-trim-south-jersey-nj.webp", width: 1448, height: 1086, town: "Hamilton Township", title: "Full exterior repaint", alt: "Two-story house in Hamilton Township, NJ with olive green siding, white trim and soffits, black shutters, and a black porch railing" },
-  { src: "/front-door-refinishing-before-after-somers-point-nj.webp", width: 3076, height: 2048, town: "Somers Point", title: "Front door refinish", alt: "Front door refinishing before and after in Somers Point NJ" },
-  { src: "/garage-door-painting-wood-stain-before-after-brigantine-nj.webp", width: 3076, height: 2048, town: "Brigantine", title: "Garage door wood-grain finish", alt: "Before and after of a carriage-style garage door in Brigantine: white panels refinished to a brown wood-grain look, with gray shingle siding and a white frame" },
-  { src: "/shed-exterior-painting-before-after-mays-landing-nj.webp", width: 1440, height: 1440, town: "Mays Landing", title: "Shed repaint with black trim", alt: "Before and after of a weathered tan wood shed in Mays Landing repainted white, with black double doors, black shutters, and black corner trim" },
+  { src: "/projects/front-door-refinish-before-after-northfield-nj.webp", width: 1440, height: 1080, town: "Northfield", title: "Front door refinish", alt: "Before and after of a front door in Northfield, NJ: faded and weathered, then refinished red-brown" },
+  { src: "/projects/garage-door-white-to-brown-before-after-northfield-nj.webp", width: 1440, height: 1080, town: "Northfield", title: "Garage door, white to brown", alt: "Before and after of a garage door in Northfield, NJ: white, then refinished red-brown" },
+  { src: "/projects/shed-painting-before-after-hamilton-township-nj.webp", width: 1440, height: 1080, town: "Hamilton Township", title: "Shed repainted white", alt: "Before and after of a shed in Hamilton Township, NJ: weathered tan siding, shutters and double doors repainted white" },
   { src: "/exterior-door-painting-black-linwood-nj.webp", width: 1440, height: 1920, town: "Linwood", title: "Exterior door repaint", alt: "A black six-panel exterior door with white trim set against beige horizontal siding" },
-  { src: "/fence-gate-painting-black-northfield-nj.webp", width: 1200, height: 1600, town: "Northfield", title: "Fence and gate painting", alt: "Black pointed-picket wooden fence with a lattice skirt, painted beside a house with purple siding and a brick chimney" },
+  { src: "/projects/fence-painting-black-before-after-linwood-nj.webp", width: 1440, height: 1080, town: "Linwood", title: "Picket fence painted black", alt: "Before and after of a picket fence in Linwood, NJ: white, then painted black" },
 ];
 
 export default function ExteriorPaintingPage() {
@@ -137,7 +137,7 @@ export default function ExteriorPaintingPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/exterior-siding-staining-before-after-egg-harbor-township-nj.webp" alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame" width={600} height={450} className="w-full h-auto" />
+                <Image src="/wood-siding-refresh-before-after-northfield-nj.webp" alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>

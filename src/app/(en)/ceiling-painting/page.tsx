@@ -7,6 +7,8 @@ import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
 import ServiceTestimonials from "@/components/ServiceTestimonials";
+import Image from "next/image";
+import { projectById } from "@/data/projects";
 import { areaServedCities } from "@/data/service-areas";
 
 export const metadata: Metadata = {
@@ -29,6 +31,9 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "https://perfectfinishpainter.com/ceiling-painting" },
 };
+
+const margateCeiling = projectById("margate-ceiling")!;
+const margateKitchen = projectById("margate-kitchen")!;
 
 export default function CeilingPaintingPage() {
   const breadcrumbJsonLd = {
@@ -134,6 +139,26 @@ export default function CeilingPaintingPage() {
             </a>
           </div>
           <TextPhotosLink service="Ceiling painting" />
+        </div>
+      </section>
+
+      {/* Real job photos with verified towns (src/data/projects.ts) */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">What Does a Ceiling Job Look Like?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg leading-relaxed mb-6">
+            Two recent kitchen ceilings in <Link href="/painters-margate-nj" className="text-[#2563eb] hover:underline">Margate</Link>: peeling paint and repairs taken back to a smooth, freshly painted finish.
+          </p>
+          <div className="grid gap-6 md:grid-cols-2">
+            <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+              <Image src={margateCeiling.photo.src} alt={margateCeiling.photo.alt} width={margateCeiling.photo.width} height={margateCeiling.photo.height} loading="lazy" sizes="(max-width: 768px) 100vw, 448px" className="w-full h-auto" />
+              <figcaption className="p-4 text-sm text-[#64748b]"><span className="block font-semibold text-[#1e3a5f]">{margateCeiling.title}, {margateCeiling.place}, NJ</span>{margateCeiling.summary}</figcaption>
+            </figure>
+            <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+              <Image src={margateKitchen.photo.src} alt={margateKitchen.photo.alt} width={margateKitchen.photo.width} height={margateKitchen.photo.height} loading="lazy" sizes="(max-width: 768px) 100vw, 448px" className="w-full h-auto" />
+              <figcaption className="p-4 text-sm text-[#64748b]"><span className="block font-semibold text-[#1e3a5f]">{margateKitchen.title}, {margateKitchen.place}, NJ</span>{margateKitchen.summary}</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 

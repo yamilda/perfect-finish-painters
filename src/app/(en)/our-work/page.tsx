@@ -66,7 +66,7 @@ export default function OurWorkPage() {
       <section className="pt-36 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
         <div className="absolute inset-0 bg-[#1e3a5f]">
           <Image
-            src="/shed-exterior-painting-before-after-mays-landing-nj.webp"
+            src="/projects/shed-painting-before-after-hamilton-township-nj.webp"
             alt=""
             aria-hidden
             fill

@@ -6,6 +6,8 @@ import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
+import Image from "next/image";
+import { projectById } from "@/data/projects";
 import { areaServedCities } from "@/data/service-areas";
 
 export const metadata: Metadata = {
@@ -28,6 +30,8 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "https://perfectfinishpainter.com/wallpaper-removal" },
 };
+
+const linwoodWallpaper = projectById("linwood-wallpaper")!;
 
 export default function WallpaperRemovalPage() {
   const breadcrumbJsonLd = {
@@ -133,6 +137,22 @@ export default function WallpaperRemovalPage() {
             </a>
           </div>
           <TextPhotosLink service="Wallpaper removal" />
+        </div>
+      </section>
+
+      {/* Real job photos with verified towns (src/data/projects.ts) */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">What Does Wallpaper Removal Look Like?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg leading-relaxed mb-6">
+            A recent bathroom in <Link href="/painters-linwood-nj" className="text-[#2563eb] hover:underline">Linwood</Link>: the floral wallpaper came down, the walls were repaired and repainted white, and the ceiling went black.
+          </p>
+          <div className="max-w-2xl">
+            <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+              <Image src={linwoodWallpaper.photo.src} alt={linwoodWallpaper.photo.alt} width={linwoodWallpaper.photo.width} height={linwoodWallpaper.photo.height} loading="lazy" sizes="(max-width: 768px) 100vw, 672px" className="w-full h-auto" />
+              <figcaption className="p-4 text-sm text-[#64748b]"><span className="block font-semibold text-[#1e3a5f]">{linwoodWallpaper.title}, {linwoodWallpaper.place}, NJ</span>{linwoodWallpaper.summary}</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 

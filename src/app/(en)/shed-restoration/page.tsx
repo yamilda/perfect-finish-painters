@@ -115,7 +115,7 @@ export default function ShedRestorationPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/shed-exterior-painting-before-after-mays-landing-nj.webp" alt="Before and after of a weathered tan wood shed in Mays Landing repainted white, with black double doors, black shutters, and black corner trim" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/shed-painting-before-after-hamilton-township-nj.webp" alt="Before and after of a shed in Hamilton Township, NJ: weathered tan siding, shutters and double doors repainted white" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>

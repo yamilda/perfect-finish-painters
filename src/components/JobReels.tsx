@@ -1,10 +1,14 @@
 // Short job videos, hosted on our own site (no third-party player). Nothing downloads
 // until someone presses play: preload="none" with a poster image.
+// Plain clips first (Brandon, Dec 26, 2026: real work, no title card, no sound). The
+// cutting-in clip replaces the old Vineland reel that opened with a title card.
 const reels = [
+  { file: "garage-door-painting-smithville-nj", title: "Painting a garage door", place: "Smithville, NJ" },
+  { file: "exterior-spray-painting-hamilton-township-nj", title: "Spraying siding", place: "Hamilton Township, NJ" },
+  { file: "cutting-in-by-hand-vineland-nj", title: "Cutting in by hand", place: "Vineland, NJ" },
   { file: "basement-makeover-linwood-nj", title: "Basement makeover", place: "Linwood, NJ" },
   { file: "exterior-repaint-start-to-finish-hamilton-township-nj", title: "Exterior repaint", place: "Hamilton Township, NJ" },
   { file: "two-story-room-painting-northfield-nj", title: "Two-story room", place: "Northfield, NJ" },
-  { file: "brush-cut-in-vineland-nj", title: "No tape, just a brush", place: "Vineland, NJ" },
 ];
 
 export default function JobReels() {
@@ -13,9 +17,9 @@ export default function JobReels() {
       <div className="max-w-7xl mx-auto">
         <h2 className="text-3xl sm:text-4xl font-bold text-[#1e3a5f] text-center mb-4">Watch the Work</h2>
         <p className="text-[#64748b] text-center mb-10 max-w-2xl mx-auto text-lg">
-          Start to finish in under 25 seconds each.
+          Real work on real jobs, each under 25 seconds.
         </p>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
           {reels.map((r) => (
             <figure key={r.file}>
               <video

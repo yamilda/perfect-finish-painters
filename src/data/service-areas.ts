@@ -174,13 +174,6 @@ export const serviceAreas: ServiceArea[] = [
   {
     name: "Absecon",
     slug: "painters-absecon-nj",
-    nearby: {
-      text: "We haven't posted an Absecon job on this site yet. The closest recent ones are next door:",
-      links: [
-        { label: "two garage doors painted black in Smithville, Galloway Township", href: "/painters-galloway-nj" },
-        { label: "a foyer, great room and office repainted in Northfield", href: "/painters-northfield-nj" },
-      ],
-    },
     state: "NJ",
     description: "Affordable painting services in Absecon, NJ — interior painting, exterior painting, drywall repair, and more.",
     metaTitle: "Painters in Absecon NJ | Perfect Finish Painters",
@@ -281,13 +274,6 @@ export const serviceAreas: ServiceArea[] = [
   {
     name: "Brigantine",
     slug: "painters-brigantine-nj",
-    nearby: {
-      text: "We haven't posted a Brigantine job on this site yet. The closest recent ones are on the mainland:",
-      links: [
-        { label: "a foyer, great room and office repainted in Northfield", href: "/painters-northfield-nj" },
-        { label: "a garage turned golf simulator room in Egg Harbor Township", href: "/painters-egg-harbor-township-nj" },
-      ],
-    },
     state: "NJ",
     description: "Quality painting services in Brigantine, NJ — residential painting, drywall repair, and flooring for island homes.",
     metaTitle: "Painters in Brigantine NJ | Perfect Finish Painters",
@@ -324,16 +310,8 @@ export const serviceAreas: ServiceArea[] = [
       { question: "How fast can you start a Mays Landing project?", answer: "Mays Landing is home — we can usually be on-site for an estimate within 24 hours, and most accepted quotes start within a few days. For urgent jobs (selling a home, moving in) we'll flex the schedule to fit." },
       { question: "Are you licensed and insured for Hamilton Township work?", answer: "Yes — fully licensed and insured. We carry general liability and workers' comp, and we're happy to share a current certificate of insurance before any project starts." },
     ],
-    projectsHeading: "What Else Have We Painted in Hamilton Township?",
-    projectsIntro: "Two more recent jobs in Hamilton Township, the township Mays Landing belongs to.",
-    project: {
-      title: "Recent Mays Landing Job: Ceiling Tear-Out & Re-Texture",
-      caption: "A ceiling we rebuilt from scratch in a home right here in Mays Landing. The old textured ceiling had to come down to the joists before we hung new drywall, finished it smooth, and re-textured it — the kind of full ceiling rebuild we can turn around fast because this is our home turf.",
-      images: [
-        { src: "/projects/popcorn-ceiling-removal-before-mays-landing-nj.webp", alt: "Before: old textured ceiling in a Mays Landing, NJ home, room masked off for the job" },
-        { src: "/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp", alt: "After: smooth, freshly re-textured and painted ceiling in a Mays Landing, NJ home" },
-      ],
-    },
+    projectsHeading: "What Have We Painted in Hamilton Township Recently?",
+    projectsIntro: "Recent jobs in Hamilton Township, the township Mays Landing belongs to.",
   },
   {
     name: "Egg Harbor City",

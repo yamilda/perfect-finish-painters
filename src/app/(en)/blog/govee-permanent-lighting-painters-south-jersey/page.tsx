@@ -41,7 +41,7 @@ export default function GoveePaintersPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Why Your Painter Should Install Your Govee Permanent Lighting",
-    image: "https://perfectfinishpainter.com/exterior-siding-staining-before-after-egg-harbor-township-nj.webp",
+    image: "https://perfectfinishpainter.com/wood-siding-refresh-before-after-northfield-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-08-04",
@@ -78,14 +78,14 @@ export default function GoveePaintersPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/exterior-siding-staining-before-after-egg-harbor-township-nj.webp"
-              alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame"
+              src="/wood-siding-refresh-before-after-northfield-nj.webp"
+              alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame"
               width={1440}
               height={957}
               className="w-full h-auto"
               priority
             />
-            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Fascia, soffit and trim in Egg Harbor Township — the exact surfaces a Govee track lives on.</figcaption>
+            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Fascia, soffit and trim in Northfield — the exact surfaces a Govee track lives on.</figcaption>
           </figure>
 
           <div className="prose prose-lg max-w-none text-[#374151] space-y-6">

@@ -41,7 +41,7 @@ export default function WallpaperRemovalRepaintPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Wallpaper Removal & Repaint in South Jersey",
-    image: "https://perfectfinishpainter.com/bathroom-wallpaper-removal-painting-before-after-absecon-nj.webp",
+    image: "https://perfectfinishpainter.com/projects/bathroom-wallpaper-removal-before-after-linwood-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-07-14",
@@ -78,14 +78,14 @@ export default function WallpaperRemovalRepaintPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/bathroom-wallpaper-removal-painting-before-after-absecon-nj.webp"
-              alt="Bathroom wallpaper removal and repaint, before and after, in Absecon, NJ"
+              src="/projects/bathroom-wallpaper-removal-before-after-linwood-nj.webp"
+              alt="Bathroom wallpaper removal and repaint, before and after, in Linwood, NJ"
               width={1440}
-              height={960}
+              height={1080}
               className="w-full h-auto"
               priority
             />
-            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">An Absecon bathroom — dated wallpaper stripped, walls restored, and repainted clean.</figcaption>
+            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">A Linwood bathroom — dated wallpaper stripped, walls restored, and repainted clean.</figcaption>
           </figure>
 
           <div className="prose prose-lg max-w-none text-[#374151] space-y-6">

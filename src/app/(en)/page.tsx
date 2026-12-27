@@ -52,15 +52,15 @@ const services = [
   {
     title: "Interior & Whole-House Repaints",
     desc: "Single rooms to whole homes, foyers and stairwells.",
-    image: "/projects/great-room-painting-before-after-northfield-nj.webp",
+    image: "/projects/interior-painting-great-room-before-after-northfield-nj.webp",
     alt: "Before and after of a Northfield, NJ great room with a vaulted ceiling and arched windows: tan walls repainted a light neutral",
     href: "/interior-painting#whole-house-repaints",
   },
   {
     title: "Popcorn Ceiling Removal",
     desc: "Scraped, skim coated smooth, primed and painted.",
-    image: "/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp",
-    alt: "Smooth, freshly textured and painted ceiling after popcorn removal in a Mays Landing, NJ home",
+    image: "/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp",
+    alt: "Smooth, freshly textured and painted ceiling after popcorn removal in an Egg Harbor Township, NJ home",
     href: "/popcorn-ceiling-removal",
   },
   {
@@ -80,14 +80,14 @@ const services = [
   {
     title: "Flooring",
     desc: "Hardwood, laminate, vinyl, and tile.",
-    image: "/bedroom-flooring-installation-painting-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim",
+    image: "/projects/bedroom-painting-before-after-egg-harbor-township-nj.webp",
+    alt: "Before and after of a bedroom in Egg Harbor Township, NJ: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls and white trim",
     href: "/flooring",
   },
   {
     title: "Exterior Painting",
     desc: "Siding, shutters, doors, and trim.",
-    image: "/projects/exterior-repaint-white-to-green-before-after-hamilton-township-nj.webp",
+    image: "/projects/exterior-house-painting-before-after-hamilton-township-nj.webp",
     alt: "Before and after of a house in Hamilton Township, NJ: white siding repainted olive green with white trim",
     href: "/exterior-painting",
   },
@@ -560,7 +560,7 @@ export default function Home() {
 
             {[
               { img: "/projects/kitchen-drywall-repair.webp", label: "Kitchen drywall repair & repaint", href: "/blog/kitchen-drywall-repair-south-jersey" },
-              { img: "/projects/bathroom-repaint.webp", label: "Bathroom repaint", href: "/blog/bathroom-repaint-south-jersey" },
+              { img: "/projects/bathroom-white-to-blue-before-after-upper-township-nj.webp", label: "Bathroom repaint", href: "/blog/bathroom-repaint-south-jersey" },
               { img: "/projects/living-room-accent-wall.webp", label: "Living room accent wall", href: "/blog/accent-wall-painting-south-jersey" },
               { img: "/projects/open-concept-living-dining.webp", label: "Open-concept living & dining refresh", href: "/blog/open-concept-living-dining-repaint-south-jersey" },
             ].map((p) => (

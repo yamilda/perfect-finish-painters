@@ -41,7 +41,7 @@ export default function ExteriorBeforeFallPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Exterior Painting Before Fall in South Jersey",
-    image: "https://perfectfinishpainter.com/deck-exterior-painting-before-after-south-jersey-nj.webp",
+    image: "https://perfectfinishpainter.com/wood-siding-and-slider-before-after-northfield-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-08-18",
@@ -78,8 +78,8 @@ export default function ExteriorBeforeFallPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/deck-exterior-painting-before-after-south-jersey-nj.webp"
-              alt="Before and after of weathered horizontal wood siding and a dark sliding door beside an unstained gray deck, refreshed to orange-brown siding with a white slider frame"
+              src="/wood-siding-and-slider-before-after-northfield-nj.webp"
+              alt="Before and after of weathered horizontal wood siding and a dark sliding door beside a gray deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame"
               width={1804}
               height={1200}
               className="w-full h-auto"

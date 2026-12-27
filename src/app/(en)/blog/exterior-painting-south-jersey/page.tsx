@@ -90,14 +90,14 @@ export default function BlogPost() {
 
           <figure className="my-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/front-door-refinishing-before-after-somers-point-nj.webp"
-              alt="Front door refinishing before and after in Somers Point NJ"
-              width={1200}
-              height={675}
+              src="/projects/front-door-refinish-before-after-northfield-nj.webp"
+              alt="Before and after of a front door in Northfield, NJ: faded and weathered, then refinished red-brown"
+              width={1440}
+              height={1080}
               className="w-full h-auto"
               loading="lazy"
             />
-            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Front door refinishing in Somers Point — proper prep + a weather-rated exterior finish make these last.</figcaption>
+            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Front door refinishing in Northfield — proper prep + a weather-rated exterior finish make these last.</figcaption>
           </figure>
 
           <div className="mt-12 bg-[#f1f5f9] rounded-2xl p-8 text-center">

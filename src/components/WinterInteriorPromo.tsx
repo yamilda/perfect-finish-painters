@@ -54,7 +54,7 @@ export default function WinterInteriorPromo() {
             </div>
             <figure className="relative order-first lg:order-last min-h-[240px] sm:min-h-[380px] lg:min-h-full">
               <Image
-                src="/projects/two-story-foyer-painting-before-after-northfield-nj.webp"
+                src="/projects/interior-painting-foyer-before-after-northfield-nj.webp"
                 alt="Before and after of a two-story foyer in Northfield, NJ: gold walls along the staircase repainted a soft neutral"
                 fill
                 sizes="(min-width: 1024px) 640px, 100vw"

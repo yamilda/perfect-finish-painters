@@ -123,7 +123,7 @@ export default function FenceStainingPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/fence-gate-painting-black-northfield-nj.webp" alt="Black pointed-picket wooden fence with a lattice skirt, painted beside a house with purple siding and a brick chimney in Northfield" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/fence-painting-black-before-after-linwood-nj.webp" alt="Before and after of a picket fence in Linwood, NJ: white, then painted black" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>

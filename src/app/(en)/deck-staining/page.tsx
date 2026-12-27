@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
+import { projectById } from "@/data/projects";
 import { areaServedCities } from "@/data/service-areas";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -32,6 +33,8 @@ export const metadata: Metadata = {
   },
   alternates: { canonical: "https://perfectfinishpainter.com/deck-staining" },
 };
+
+const mullicaPorch = projectById("mullica-front-porch")!;
 
 export default function DeckStainingPage() {
   const breadcrumbJsonLd = {
@@ -125,9 +128,25 @@ export default function DeckStainingPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/deck-exterior-painting-before-after-south-jersey-nj.webp" alt="Before and after of weathered horizontal wood siding and a dark sliding door beside an unstained gray deck, refreshed to orange-brown siding with a white slider frame" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/porch-floor-painting-before-after-mullica-township-nj.webp" alt="Before and after of a covered porch in Mullica Township, NJ: worn gray porch floor painted a solid brown" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Real job photos with verified towns (src/data/projects.ts) */}
+      <section className="py-16 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-4xl mx-auto">
+          <ScrollReveal><h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">What Does a Porch Refinish Look Like?</h2></ScrollReveal>
+          <p className="text-[#64748b] text-lg leading-relaxed mb-6">
+            A recent front porch in Mullica Township: weathered railings, lattice and floor finished in a solid brown color that covers the old gray wood. The porch floor in the photo above is from the same job.
+          </p>
+          <div className="max-w-2xl">
+            <figure className="rounded-2xl overflow-hidden border border-[#e2e8f0] bg-white shadow-sm">
+              <Image src={mullicaPorch.photo.src} alt={mullicaPorch.photo.alt} width={mullicaPorch.photo.width} height={mullicaPorch.photo.height} loading="lazy" sizes="(max-width: 768px) 100vw, 672px" className="w-full h-auto" />
+              <figcaption className="p-4 text-sm text-[#64748b]"><span className="block font-semibold text-[#1e3a5f]">{mullicaPorch.title}, {mullicaPorch.place}, NJ</span>{mullicaPorch.summary}</figcaption>
+            </figure>
           </div>
         </div>
       </section>

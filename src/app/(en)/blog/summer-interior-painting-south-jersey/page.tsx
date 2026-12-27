@@ -41,7 +41,7 @@ export default function SummerInteriorPaintingPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Summer Interior Painting in South Jersey",
-    image: "https://perfectfinishpainter.com/bedroom-repaint-blue-to-white-before-after-pleasantville-nj.webp",
+    image: "https://perfectfinishpainter.com/projects/bedroom-blue-to-white-before-after-egg-harbor-township-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-06-23",
@@ -78,14 +78,14 @@ export default function SummerInteriorPaintingPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/bedroom-repaint-blue-to-white-before-after-pleasantville-nj.webp"
-              alt="Bedroom interior repaint from blue to bright white, before and after, in Pleasantville, NJ"
-              width={1200}
-              height={630}
+              src="/projects/bedroom-blue-to-white-before-after-egg-harbor-township-nj.webp"
+              alt="Bedroom interior repaint from blue to bright white, before and after, in Egg Harbor Township, NJ"
+              width={1440}
+              height={1080}
               className="w-full h-auto"
               priority
             />
-            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">A summer bedroom repaint in Pleasantville — dark blue to a clean, bright white.</figcaption>
+            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">A summer bedroom repaint in Egg Harbor Township — dark blue to a clean, bright white.</figcaption>
           </figure>
 
           <div className="prose prose-lg max-w-none text-[#374151] space-y-6">

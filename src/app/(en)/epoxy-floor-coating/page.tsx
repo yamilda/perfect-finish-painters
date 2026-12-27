@@ -126,7 +126,7 @@ export default function EpoxyFloorCoatingPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/basement-floor-epoxy-coating-before-after-galloway-nj.webp" alt="Before and after of a Galloway basement: stained bare concrete around a furnace and workbench, then a smooth light-gray coated floor" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/garage-walls-and-epoxy-floor-before-after-egg-harbor-township-nj.webp" alt="Before and after of a garage in Egg Harbor Township, NJ: taped drywall and drop cloths, then painted walls and a flake epoxy floor" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>

@@ -51,8 +51,8 @@ export default function PopcornCeilingRemovalPage() {
     areaServed: areaServedCities,
     url: "https://perfectfinishpainter.com/popcorn-ceiling-removal",
     image: [
-      "https://perfectfinishpainter.com/projects/popcorn-ceiling-removal-before-mays-landing-nj.webp",
-      "https://perfectfinishpainter.com/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp",
+      "https://perfectfinishpainter.com/projects/popcorn-ceiling-removal-before-egg-harbor-township-nj.webp",
+      "https://perfectfinishpainter.com/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp",
     ],
   };
 
@@ -173,20 +173,20 @@ export default function PopcornCeilingRemovalPage() {
       <section className="py-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <ScrollReveal>
-            <h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">Recent Project: Popcorn Ceiling Removal in Mays Landing, NJ</h2>
+            <h2 className="text-3xl font-bold text-[#1e3a5f] mb-3">Recent Project: Popcorn Ceiling Removal in Egg Harbor Township, NJ</h2>
           </ScrollReveal>
           <p className="text-[#64748b] text-lg leading-relaxed mb-8">
-            A start-to-finish ceiling job in a home in Mays Landing. The original textured ceiling was scraped and torn out down to the joists, hung with new drywall, taped and skim-coated smooth, then finished with a clean knockdown texture and fresh ceiling paint — all with the room fully masked to keep dust contained, exactly the process described above.
+            A start-to-finish ceiling job in a home in Egg Harbor Township. The original textured ceiling was scraped and torn out down to the joists, hung with new drywall, taped and skim-coated smooth, then finished with a clean knockdown texture and fresh ceiling paint — all with the room fully masked to keep dust contained, exactly the process described above.
           </p>
           <figure>
             <div className="grid grid-cols-2 gap-3 sm:gap-4">
-              <Image src="/projects/popcorn-ceiling-removal-before-mays-landing-nj.webp" alt="Before: dated popcorn-textured ceiling in a Mays Landing, NJ home with the room masked for dust containment" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" />
-              <Image src="/projects/popcorn-ceiling-removal-demo-mays-landing-nj.webp" alt="During: the textured ceiling removed down to the joists in a Mays Landing, NJ home" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" loading="lazy" />
-              <Image src="/projects/popcorn-ceiling-removal-drywall-mays-landing-nj.webp" alt="During: new drywall hung and the first mud coat applied to the ceiling in Mays Landing, NJ" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" loading="lazy" />
-              <Image src="/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp" alt="After: smooth knockdown-textured ceiling finished and painted in a Mays Landing, NJ home" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" loading="lazy" />
+              <Image src="/projects/popcorn-ceiling-removal-before-egg-harbor-township-nj.webp" alt="Before: dated popcorn-textured ceiling in an Egg Harbor Township, NJ home with the room masked for dust containment" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" />
+              <Image src="/projects/popcorn-ceiling-removal-demo-egg-harbor-township-nj.webp" alt="During: the textured ceiling removed down to the joists in an Egg Harbor Township, NJ home" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" loading="lazy" />
+              <Image src="/projects/popcorn-ceiling-removal-drywall-egg-harbor-township-nj.webp" alt="During: new drywall hung and the first mud coat applied to the ceiling in Egg Harbor Township, NJ" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" loading="lazy" />
+              <Image src="/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp" alt="After: smooth knockdown-textured ceiling finished and painted in an Egg Harbor Township, NJ home" width={1536} height={2048} className="rounded-xl w-full h-auto" sizes="(max-width:640px) 50vw, 320px" loading="lazy" />
             </div>
             <figcaption className="text-[#64748b] text-sm mt-3 italic">
-              Before, tear-out, new drywall, and the finished result — a real Perfect Finish Painters popcorn ceiling removal in Mays Landing, NJ.
+              Before, tear-out, new drywall, and the finished result — a real Perfect Finish Painters popcorn ceiling removal in Egg Harbor Township, NJ.
             </figcaption>
           </figure>
         </div>
@@ -202,7 +202,7 @@ export default function PopcornCeilingRemovalPage() {
             Popcorn ceiling removal is about <strong className="text-[#1e3a5f]">$1,200 per room</strong>, depending on room size. Ceiling height and the condition of the surface underneath can change the price, and your written estimate spells that out. Multi-room projects often qualify for volume pricing. We provide free, detailed estimates before any work begins — no surprises and no obligation. Take our 60-second quiz or call (609) 377-4226 to get started.
           </p>
           <PriceIncludesNote>
-            masking the room for dust, scraping the texture, skim coating where the ceiling needs it, priming, ceiling paint, and cleanup. These are typical ranges, not quotes. Asbestos testing, water damage, and replacing drywall (like the Mays Landing ceiling above) are listed in your free written estimate if your ceiling needs them.
+            masking the room for dust, scraping the texture, skim coating where the ceiling needs it, priming, ceiling paint, and cleanup. These are typical ranges, not quotes. Asbestos testing, water damage, and replacing drywall (like the Egg Harbor Township ceiling above) are listed in your free written estimate if your ceiling needs them.
           </PriceIncludesNote>
         </div>
       </section>

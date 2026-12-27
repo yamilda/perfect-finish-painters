@@ -59,6 +59,36 @@ const galleryCategory: Record<string, string> = {
   "mullica-siding": "Exterior",
   "longport-doors": "Exterior",
   "avalon-wainscoting": "Interior",
+  // Dec 26, 2026 photos
+  "eht-popcorn-ceiling": "Drywall",
+  "absecon-ceiling": "Drywall",
+  "eht-basement-drywall": "Drywall",
+  "eht-bathroom-drywall": "Drywall",
+  "eht-kitchen-ceiling": "Drywall",
+  "eht-white-bedroom": "Interior",
+  "eht-bedroom-floor": "Flooring",
+  "eht-storage-closet": "Drywall",
+  "eht-green-blue-bathroom": "Interior",
+  "eht-front-door-frame": "Exterior",
+  "eht-blue-gray-side": "Exterior",
+  "eht-nursery-pink": "Interior",
+  "linwood-black-floor": "Flooring",
+  "linwood-basement-floor-walls": "Interior",
+  "linwood-laundry-counter": "Interior",
+  "linwood-basement-stairs": "Interior",
+  "ventnor-skylight": "Drywall",
+  "ventnor-ceiling-crack": "Drywall",
+  "margate-kitchen": "Drywall",
+  "northfield-gable-siding": "Exterior",
+  "northfield-shower-pan": "Interior",
+  "mullica-porch-floor": "Exterior",
+  "mullica-front-porch": "Exterior",
+  "mullica-sage-siding": "Exterior",
+  "mullica-playset": "Exterior",
+  "mullica-playset-ladder": "Exterior",
+  "hamilton-shed": "Exterior",
+  "weymouth-dining": "Interior",
+  "millville-bathroom-trim": "Drywall",
 };
 const verifiedProjects = verifiedJobs.map((p) => ({
   src: p.photo.src,
@@ -122,101 +152,18 @@ const projects = [
     title: "Garage Epoxy Flake Floor",
     desc: "Blue-gray epoxy flake floor in the same garage, ready for the golf simulator.",
   },
-  {
-    src: "/shed-exterior-painting-before-after-mays-landing-nj.webp",
-    alt: "Before and after of a weathered tan wood shed in Mays Landing repainted white, with black double doors, black shutters, and black corner trim",
-    category: "Exterior",
-    title: "Shed Transformation",
-    desc: "Complete exterior repaint with weather-resistant finish.",
-  },
-  // Dec 24, 2026: 14 older cards removed. They showed jobs that are now in projects.ts with
-  // the real town (several had a wrong town in the file name, e.g. a Brigantine ceiling
-  // labeled Pleasantville). The files stay in /public because other pages still use them.
-  // "Complete Room Renovation" (basement, EHT) removed Dec 22, 2026: the photo carries a
-  // "Created in Collageable" app watermark. Brandon asked for the branded photos instead.
-  {
-    src: "/basement-ceiling-painting-black-before-after-hammonton-nj.webp",
-    alt: "Before and after of an exposed basement ceiling in Hammonton: unfinished joists, ducts, and beams painted black",
-    category: "Interior",
-    title: "Basement Ceiling Painted Black",
-    desc: "Exposed joists, ducts, and beams in a basement painted black.",
-  },
-  {
-    src: "/radiator-painting-before-after-somers-point-nj.webp",
-    alt: "Before and after of a worn natural oak floor refinished to a dark stain, with a floor sander standing in the before photo",
-    category: "Flooring",
-    title: "Dark Hardwood Floor Refinish",
-    desc: "Worn natural oak flooring sanded and refinished to a dark stain.",
-  },
-  {
-    src: "/interior-ceiling-painting-living-room-kitchen-absecon-nj.webp",
-    alt: "Collage of a whole-home ceiling repaint: living room, hallway, and kitchen ceilings going from patched and taped to a smooth white finish",
-    category: "Interior",
-    title: "Whole House Interior",
-    desc: "Full home interior — every room painted top to bottom.",
-  },
-  {
-    src: "/drywall-ceiling-repair-before-after-mays-landing-nj.webp",
-    alt: "Before and after of a stained, patched drywall ceiling in a Mays Landing living area repaired and painted smooth white, with walls going from beige to light gray",
-    category: "Drywall",
-    title: "Ceiling Restoration",
-    desc: "Damaged ceiling repaired and restored to a smooth, clean finish.",
-  },
+  // Dec 26, 2026 (Brandon's photo review): the older cards with a wrong town now use his
+  // clean photos with the right town, from src/data/projects.ts. Removed here: cards with a
+  // "Created in Collageable" stamp or black bars and no clean version (basement ceiling
+  // painted black, ceiling restoration, siding refresh), the whole-house collage, and the
+  // radiator file, which was really the Linwood black floor. "Kitchen Cabinet Update" was
+  // a drywall repair, so it is retitled.
   {
     src: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",
-    alt: "Before and after of a kitchen corner: open drywall cutouts along a gray wall, then a finished wall with white shaker cabinets, a built-in microwave, and a gray veined counter",
-    category: "Interior",
-    title: "Kitchen Cabinet Update",
-    desc: "The kitchen features freshly painted white cabinets and soft gray walls, complementing the stone-like countertops and modern fixtures.",
-  },
-  {
-    src: "/ceiling-drywall-patch-repair-before-after-galloway-nj.webp",
-    alt: "Before and after images of a room's ceiling with a vent pipe, showing the left side with a hole and plastic sheeting, and the right side with the hole patched, painted white, and light fixture installed.",
+    alt: "Before and after of a kitchen corner: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets",
     category: "Drywall",
-    title: "Ceiling Vent Repair",
-    desc: "We patched the hole in the ceiling around the vent pipe, smoothed the drywall, and painted it white for a clean, finished look.",
-  },
-  {
-    src: "/basement-drywall-painting-before-after-pleasantville-nj.webp",
-    alt: "Before-and-after view of a basement room with left side showing unfinished, sanded drywall and tools, and right side displaying smooth, primed white walls with a work light.",
-    category: "Drywall",
-    title: "Basement Drywall Finishing",
-    desc: "We sanded and primed the basement drywall to achieve a smooth, flawless finish ready for final painting.",
-  },
-  {
-    src: "/bathroom-drywall-repair-painting-before-after-mays-landing-nj.webp",
-    alt: "Before-and-after photo of a bathroom showing patched and spackled walls with a ladder and tools on the left, and a cleanly painted white room with tiled floor and shower on the right.",
-    category: "Drywall",
-    title: "Bathroom Drywall Repair",
-    desc: "Transformed a bathroom by repairing drywall holes and patches, then painting the walls and ceiling white for a fresh, finished look.",
-  },
-  {
-    src: "/exterior-siding-staining-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame",
-    category: "Exterior",
-    title: "Exterior Siding Refresh",
-    desc: "We repainted the home's exterior siding in a vibrant orange and updated the sliding door frame to crisp white for a revitalized appearance.",
-  },
-  {
-    src: "/sunroom-ceiling-insulation-drywall-before-after-brigantine-nj.webp",
-    alt: "Before-and-after view of a room where the left side shows a ceiling covered in brown textured material with protective plastic sheeting on walls and floor, and the right side displays a smooth white painted ceiling in an empty room with green carpet and window blinds.",
-    category: "Interior",
-    title: "Ceiling Texture Removal",
-    desc: "We removed the old popcorn texture from the ceiling, repaired the surface, and applied a fresh coat of white paint for a clean, modern appearance.",
-  },
-  {
-    src: "/kitchen-ceiling-water-damage-drywall-repair-before-after-galloway-nj.webp",
-    alt: "Before and after of a Galloway kitchen ceiling: open holes with exposed insulation and plastic sheeting, then a smooth white ceiling with a vent",
-    category: "Drywall",
-    title: "Kitchen Ceiling Water Damage Repair",
-    desc: "Repaired water-damaged kitchen ceiling with exposed insulation — replaced drywall, patched, and painted for a seamless finish.",
-  },
-  {
-    src: "/bedroom-flooring-installation-painting-before-after-egg-harbor-township-nj.webp",
-    alt: "Before and after of a bedroom in Egg Harbor Township: bare OSB subfloor replaced with light wood-look vinyl plank, light gray walls, and white trim",
-    category: "Flooring",
-    title: "Bedroom Flooring & Paint",
-    desc: "Replaced subfloor with vinyl plank flooring and painted walls light gray with clean white trim.",
+    title: "Kitchen Drywall Repair",
+    desc: "Open drywall cutouts along the kitchen wall patched, finished smooth and painted to match.",
   },
   {
     src: "/basement-wall-painting-egg-harbor-township-nj.webp",

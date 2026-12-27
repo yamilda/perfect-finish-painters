@@ -41,7 +41,7 @@ export default function BestExteriorPaintPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Best Exterior Paint for South Jersey Homes",
-    image: "https://perfectfinishpainter.com/deck-exterior-painting-before-after-south-jersey-nj.webp",
+    image: "https://perfectfinishpainter.com/wood-siding-and-slider-before-after-northfield-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2025-02-01",
@@ -78,8 +78,8 @@ export default function BestExteriorPaintPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/deck-exterior-painting-before-after-south-jersey-nj.webp"
-              alt="Before and after of weathered horizontal wood siding and a dark sliding door beside an unstained gray deck, refreshed to orange-brown siding with a white slider frame"
+              src="/wood-siding-and-slider-before-after-northfield-nj.webp"
+              alt="Before and after of weathered horizontal wood siding and a dark sliding door beside a gray deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame"
               width={1200}
               height={675}
               className="w-full h-auto"
@@ -134,14 +134,14 @@ export default function BestExteriorPaintPost() {
 
             <figure className="my-8 rounded-2xl overflow-hidden shadow-lg not-prose">
               <Image
-                src="/exterior-siding-staining-before-after-egg-harbor-township-nj.webp"
-                alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Egg Harbor Township, refreshed to orange-brown siding with a white slider frame"
+                src="/wood-siding-refresh-before-after-northfield-nj.webp"
+                alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame"
                 width={1200}
                 height={675}
                 className="w-full h-auto"
                 loading="lazy"
               />
-              <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Horizontal wood siding and a sliding door in Egg Harbor Township, before and after a fresh exterior finish.</figcaption>
+              <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Horizontal wood siding and a sliding door in Northfield, before and after a fresh exterior finish.</figcaption>
             </figure>
 
             <h2 className="text-2xl font-bold text-[#1e3a5f] mt-10 mb-4">Why Does Prep Matter More Than the Paint?</h2>

@@ -13,10 +13,10 @@ export interface ToughJob {
 export const toughJobs: ToughJob[] = [
   {
     title: "Full Ceiling Rebuild",
-    location: "Mays Landing, NJ",
+    location: "Egg Harbor Township, NJ",
     blurb: "Popcorn ceiling torn out to the bare joists, re-drywalled, taped smooth, and re-textured — start to finish.",
-    before: "/projects/popcorn-ceiling-removal-before-mays-landing-nj.webp",
-    after: "/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp",
+    before: "/projects/popcorn-ceiling-removal-before-egg-harbor-township-nj.webp",
+    after: "/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp",
     href: "/popcorn-ceiling-removal",
   },
   {

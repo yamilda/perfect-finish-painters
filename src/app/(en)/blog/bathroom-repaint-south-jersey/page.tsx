@@ -41,7 +41,7 @@ export default function BathroomRepaintPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Bathroom Repaint in South Jersey",
-    image: "https://perfectfinishpainter.com/projects/bathroom-repaint.webp",
+    image: "https://perfectfinishpainter.com/projects/bathroom-white-to-blue-before-after-upper-township-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-06-07",
@@ -78,10 +78,10 @@ export default function BathroomRepaintPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/projects/bathroom-repaint.webp"
-              alt="Bathroom repaint before and after — walls, trim, and beadboard ceiling refreshed in South Jersey"
-              width={1600}
-              height={1218}
+              src="/projects/bathroom-white-to-blue-before-after-upper-township-nj.webp"
+              alt="Bathroom repaint before and after in Upper Township, NJ: white walls repainted a soft light blue, with the trim and beadboard ceiling refreshed"
+              width={1440}
+              height={1080}
               className="w-full h-auto"
               priority
             />

@@ -125,7 +125,7 @@ export default function GarageDoorPaintingPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/garage-door-painting-wood-stain-before-after-brigantine-nj.webp" alt="Before and after of a carriage-style garage door in Brigantine: white panels refinished to a brown wood-grain look, with gray shingle siding and a white frame" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/garage-door-white-to-brown-before-after-northfield-nj.webp" alt="Before and after of a garage door in Northfield, NJ: white, then refinished red-brown" width={600} height={450} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>
