@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 
@@ -158,6 +159,18 @@ export default function ShedRestorationPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Shed Restoration Job Go?"
+        gray
+        steps={[
+          { title: "Free On-Site Estimate", desc: "We come look at the shed, check for rot, and tell you honestly if it's worth restoring. If it is, you get a written estimate." },
+          { title: "Wood Repair", desc: "We repair or replace rotted boards first. Painting over rot just hides the problem." },
+          { title: "Prep", desc: "We scrape and sand loose or peeling paint, caulk the gaps, and prime bare wood and repaired areas." },
+          { title: "Paint", desc: "We paint the shed, trim, doors, and window frames with weather-resistant exterior paint." },
+          { title: "Walkthrough & Cleanup", desc: "We walk around the shed with you and clean up the area before we leave." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

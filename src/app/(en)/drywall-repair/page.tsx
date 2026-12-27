@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import ServiceTestimonials from "@/components/ServiceTestimonials";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
@@ -207,6 +208,17 @@ export default function DrywallRepairPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Drywall Repair Job Go?"
+        steps={[
+          { title: "Free Estimate", desc: "Send photos or have us out to look at the damage. You get a written estimate before we start." },
+          { title: "Protect the Room", desc: "We move furniture out of the way and cover it and the floors with drop cloths." },
+          { title: "Cut Out & Patch", desc: "We remove damaged drywall where it's needed, patch the hole, and tape the seams." },
+          { title: "Compound, Sand & Texture", desc: "Joint compound goes on in coats, and each coat has to dry before the next. Then we sand it smooth or match the texture on the rest of the wall." },
+          { title: "Prime, Paint & Walkthrough", desc: "We prime the repair, paint it if painting is part of the job, clean up, and walk it with you." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

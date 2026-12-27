@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import { projectById } from "@/data/projects";
 import TextPhotosLink from "@/components/TextPhotosLink";
@@ -214,6 +215,17 @@ export default function EpoxyFloorCoatingPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does an Epoxy Floor Job Go?"
+        steps={[
+          { title: "Free Estimate & Moisture Test", desc: "We look at the slab, test it for moisture, and go over colors and finishes with samples. Then you get a written estimate." },
+          { title: "Grinding", desc: "We diamond-grind the concrete so the coating can bond, with dust containment while we grind." },
+          { title: "Crack & Spall Repair", desc: "We fill cracks and spalls before any coating goes down." },
+          { title: "Coating", desc: "Primer first, then the epoxy or polyaspartic base coat, your flake, metallic, or solid color, and a topcoat." },
+          { title: "Cure & Walkthrough", desc: "We walk the floor with you and tell you when you can use it. Foot traffic is typically 24 hours after the final coat, light vehicles 3 days, and full use 7 days. Polyaspartic topcoats cure faster." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

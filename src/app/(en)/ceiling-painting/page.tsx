@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
@@ -246,6 +247,17 @@ export default function CeilingPaintingPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Ceiling Painting Job Go?"
+        steps={[
+          { title: "Free Estimate", desc: "We look at the ceilings in person or from photos you send, then give you a written estimate." },
+          { title: "Protect the Room", desc: "We move furniture to the center of the room and cover it and the floors with drop cloths." },
+          { title: "Repair & Prime", desc: "We patch cracks and nail pops and seal water stains with stain-blocking primer." },
+          { title: "Paint", desc: "We cut in along the walls and trim, then roll the ceiling. Most ceilings need two coats." },
+          { title: "Cleanup & Walkthrough", desc: "We pick up the drop cloths, clean up, and walk the room with you." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

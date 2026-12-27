@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import { areaServedCities } from "@/data/service-areas";
@@ -215,6 +216,17 @@ export default function CommercialPaintingPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Commercial Painting Job Go?"
+        steps={[
+          { title: "Free On-Site Estimate", desc: "We walk the space with you, look at the surfaces, and give you a written estimate." },
+          { title: "Schedule Around Your Hours", desc: "We set the work for evenings, weekends, or whatever keeps your business running." },
+          { title: "Protect & Prep", desc: "We cover floors, furniture, and fixtures, then patch, sand, and prime where the surface needs it. Exteriors get power washed first." },
+          { title: "Paint", desc: "We apply the finish coats the job needs, typically two, with low-VOC paint in occupied spaces." },
+          { title: "Walkthrough & Cleanup", desc: "We walk the job with you, touch up anything we find, and leave the space clean." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

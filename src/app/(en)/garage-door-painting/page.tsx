@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
@@ -197,6 +198,17 @@ export default function GarageDoorPaintingPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Garage Door Painting Job Go?"
+        steps={[
+          { title: "Free On-Site Estimate", desc: "We look at the door, bring color samples, and give you a written estimate." },
+          { title: "Wash & Sand", desc: "We wash and degrease the door, then sand it lightly so the new finish sticks." },
+          { title: "Mask & Prime", desc: "We cover the driveway and mask off what isn't getting painted. Steel and aluminum doors get a bonding primer." },
+          { title: "Paint or Stain", desc: "We apply your solid color or wood-grain finish, typically in two coats, then paint the trim, frame, and jamb. The door stays on the whole time." },
+          { title: "Walkthrough & Cleanup", desc: "We go over the door with you and clean up before we leave." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

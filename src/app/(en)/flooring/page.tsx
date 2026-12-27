@@ -5,6 +5,7 @@ import { areaServedCities } from "@/data/service-areas";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
@@ -136,6 +137,17 @@ export default function FlooringPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Flooring Job Go?"
+        steps={[
+          { title: "Free Estimate", desc: "We measure the rooms, go over the flooring you want (hardwood, laminate, vinyl plank, or tile), and give you a written estimate." },
+          { title: "Old Floor Out", desc: "We pull up the old flooring and haul it away." },
+          { title: "Subfloor Prep", desc: "We prep and level the subfloor so the new floor sits flat." },
+          { title: "Installation", desc: "We install the new floor, then the baseboards and transition strips." },
+          { title: "Walkthrough & Cleanup", desc: "We walk the rooms with you and clean up before we leave." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">
