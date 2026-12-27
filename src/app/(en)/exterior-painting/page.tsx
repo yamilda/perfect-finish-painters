@@ -138,7 +138,7 @@ export default function ExteriorPaintingPage() {
             </div>
             <ScrollReveal direction="left">
               <div className="relative rounded-2xl overflow-hidden shadow-xl">
-                <Image src="/wood-siding-refresh-before-after-northfield-nj.webp" alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame" width={600} height={450} className="w-full h-auto" />
+                <Image src="/projects/gable-siding-repaint-before-after-northfield-nj.webp" alt="Before and after of a gable end in Northfield, NJ: worn white siding, then freshly painted" width={1440} height={1080} className="w-full h-auto" />
               </div>
             </ScrollReveal>
           </div>

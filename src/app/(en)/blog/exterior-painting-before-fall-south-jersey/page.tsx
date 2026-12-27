@@ -41,7 +41,7 @@ export default function ExteriorBeforeFallPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Exterior Painting Before Fall in South Jersey",
-    image: "https://perfectfinishpainter.com/wood-siding-and-slider-before-after-northfield-nj.webp",
+    image: "https://perfectfinishpainter.com/projects/exterior-house-painting-before-after-hamilton-township-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-08-18",
@@ -78,14 +78,14 @@ export default function ExteriorBeforeFallPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/wood-siding-and-slider-before-after-northfield-nj.webp"
-              alt="Before and after of weathered horizontal wood siding and a dark sliding door beside a gray deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame"
-              width={1804}
-              height={1200}
+              src="/projects/exterior-house-painting-before-after-hamilton-township-nj.webp"
+              alt="Before and after of a house in Hamilton Township, NJ: white siding over two garage doors repainted olive green with white trim"
+              width={1440}
+              height={1080}
               className="w-full h-auto"
               priority
             />
-            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">A South Jersey siding and sliding-door refresh finished in the early-fall window.</figcaption>
+            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">A Hamilton Township exterior repaint: white siding to olive green with white trim.</figcaption>
           </figure>
 
           <div className="prose prose-lg max-w-none text-[#374151] space-y-6">

@@ -104,8 +104,8 @@ const services: ServiceCard[] = [
   {
     title: "Exterior Painting",
     href: "/exterior-painting",
-    image: "/wood-siding-refresh-before-after-northfield-nj.webp",
-    alt: "Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame",
+    image: "/projects/gable-siding-repaint-before-after-northfield-nj.webp",
+    alt: "Before and after of a gable end in Northfield, NJ: worn white siding, then freshly painted",
     shortDesc: "Boost curb appeal and protect your home from the elements with quality exterior paint.",
     details: [
       "Siding, stucco, brick & vinyl surfaces",

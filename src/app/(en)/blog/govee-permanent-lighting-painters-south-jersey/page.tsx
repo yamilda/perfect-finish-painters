@@ -41,7 +41,7 @@ export default function GoveePaintersPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Why Your Painter Should Install Your Govee Permanent Lighting",
-    image: "https://perfectfinishpainter.com/wood-siding-refresh-before-after-northfield-nj.webp",
+    image: "https://perfectfinishpainter.com/projects/gable-siding-repaint-before-after-northfield-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-08-04",
@@ -78,10 +78,10 @@ export default function GoveePaintersPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/wood-siding-refresh-before-after-northfield-nj.webp"
-              alt="Before and after of weathered horizontal wood siding and a dark sliding door on a deck in Northfield, NJ, refreshed to orange-brown siding with a white slider frame"
+              src="/projects/gable-siding-repaint-before-after-northfield-nj.webp"
+              alt="Before and after of a gable end in Northfield, NJ: worn white siding, then freshly painted"
               width={1440}
-              height={957}
+              height={1080}
               className="w-full h-auto"
               priority
             />
