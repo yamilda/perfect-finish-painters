@@ -195,7 +195,7 @@ export function QuickEstimateForm({ service, town, placement }: { service?: stri
       if (!res.ok) throw new Error(data.error || "Something went wrong.");
       if (data.held !== true) {
         track("lead_success", { formId, photos: photos.length });
-        if (typeof window.fbq === "function") window.fbq("track", "Lead");
+        if (typeof window.fbq === "function") window.fbq("track", "Lead", { content_name: "quick-form" });
       }
       submissionId.current = null;
       setStatus("sent");
