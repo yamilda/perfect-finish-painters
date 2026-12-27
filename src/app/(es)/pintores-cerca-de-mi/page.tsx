@@ -38,51 +38,38 @@ export const metadata: Metadata = {
 };
 
 export default function PintoresCercaDeMiPage() {
+  // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
+  const faqs = [
+    {
+      q: "¿Cuánto cuesta pintar una habitación en New Jersey?",
+      a: "La mayoría de las habitaciones cuestan entre $500 y $1,000 dependiendo del tamaño, la condición de las paredes y la calidad de la pintura. Estimados gratis — llama al 609-377-4226.",
+    },
+    {
+      q: "¿Hablan español?",
+      a: "Sí. Nos comunicamos completamente en español durante todo el proyecto — desde el estimado hasta la inspección final.",
+    },
+    {
+      q: "¿Están licenciados y asegurados en New Jersey?",
+      a: "Sí. Tenemos licencia HIC del estado de New Jersey y seguro completo para proteger tu hogar y nuestra tripulación.",
+    },
+    {
+      q: "¿Qué áreas sirven en South Jersey?",
+      a: "Servimos Mays Landing, Pleasantville, Atlantic City, Egg Harbor Township, Galloway, Northfield, Linwood, Somers Point, Ventnor City, Margate City, Hammonton, Vineland, Brigantine y toda la región de Atlantic County.",
+    },
+    {
+      q: "¿Ofrecen estimados gratis?",
+      a: "Sí, 100% gratis y sin compromiso. Llama al 609-377-4226 o escríbenos por WhatsApp para programar tu estimado.",
+    },
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "¿Cuánto cuesta pintar una habitación en New Jersey?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "$500-$1,000. Estimados gratis — 609-377-4226.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Hablan español?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí. Completamente en español durante todo el proyecto.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Están licenciados y asegurados en New Jersey?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí. Licencia HIC del estado de NJ y seguro completo.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Qué áreas sirven en South Jersey?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Servimos Mays Landing, Pleasantville, Atlantic City, Egg Harbor Township, Galloway, Northfield, Linwood, Somers Point, Ventnor City, Margate City, Hammonton, Vineland, Brigantine y toda la región de Atlantic County y South Jersey.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Ofrecen estimados gratis?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí, 100% gratis. Llama al 609-377-4226 o escríbenos por WhatsApp.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
   };
 
   const breadcrumbJsonLd = {
@@ -234,28 +221,7 @@ export default function PintoresCercaDeMiPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-8">Preguntas Frecuentes — Pintores en Atlantic County NJ</h2>
           </ScrollReveal>
           <div className="space-y-6">
-            {[
-              {
-                q: "¿Cuánto cuesta pintar una habitación en New Jersey?",
-                a: "La mayoría de las habitaciones cuestan entre $500 y $1,000 dependiendo del tamaño, la condición de las paredes y la calidad de la pintura. Estimados gratis — llama al 609-377-4226.",
-              },
-              {
-                q: "¿Hablan español?",
-                a: "Sí. Nos comunicamos completamente en español durante todo el proyecto — desde el estimado hasta la inspección final.",
-              },
-              {
-                q: "¿Están licenciados y asegurados en New Jersey?",
-                a: "Sí. Tenemos licencia HIC del estado de New Jersey y seguro completo para proteger tu hogar y nuestra tripulación.",
-              },
-              {
-                q: "¿Qué áreas sirven en South Jersey?",
-                a: "Servimos Mays Landing, Pleasantville, Atlantic City, Egg Harbor Township, Galloway, Northfield, Linwood, Somers Point, Ventnor City, Margate City, Hammonton, Vineland, Brigantine y toda la región de Atlantic County.",
-              },
-              {
-                q: "¿Ofrecen estimados gratis?",
-                a: "Sí, 100% gratis y sin compromiso. Llama al 609-377-4226 o escríbenos por WhatsApp para programar tu estimado.",
-              },
-            ].map((faq) => (
+            {faqs.map((faq) => (
               <ScrollReveal key={faq.q}>
                 <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
                   <h3 className="text-[#1e3a5f] font-semibold text-lg mb-2">{faq.q}</h3>
