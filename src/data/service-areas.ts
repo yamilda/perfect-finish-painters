@@ -296,7 +296,7 @@ export const serviceAreas: ServiceArea[] = [
     slug: "painters-mays-landing-nj",
     state: "NJ",
     description: "Professional painting services in Mays Landing, NJ — interior painting, exterior painting, drywall repair, and flooring.",
-    metaTitle: "Painters in Mays Landing NJ | Perfect Finish — Local & Licensed",
+    metaTitle: "Painters in Mays Landing NJ | Perfect Finish Painters",
     metaDescription: "Painters in Mays Landing NJ — locally based. Interior, exterior, drywall, and flooring with the fastest response in the area. (609) 377-4226.",
     latitude: 39.4526,
     longitude: -74.7279,

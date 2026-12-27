@@ -32,9 +32,9 @@ export default function SherwinWilliamsBannerES() {
                 </svg>
                 Pintura Sherwin-Williams
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">
+              <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">
                 Usamos Principalmente Pintura Premium Sherwin-Williams
-              </h3>
+              </h2>
               <p className="text-white/80 text-sm sm:text-base leading-relaxed max-w-2xl">
                 Nuestras pinturas principales son las l&iacute;neas premium de Sherwin-Williams, incluyendo{" "}
                 <span className="text-[#60a5fa] font-semibold">Duration</span> exterior con tecnolog&iacute;a PermaLast&#174; que ofrece 70% m&aacute;s grosor de pel&iacute;cula sin descascararse ni ampollarse, y{" "}

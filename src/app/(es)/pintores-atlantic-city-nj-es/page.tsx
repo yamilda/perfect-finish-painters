@@ -37,35 +37,30 @@ export const metadata: Metadata = {
 };
 
 export default function PintoresAtlanticCityNJPage() {
+  // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
+  const faqs = [
+    {
+      q: "¿Cuánto cuesta pintar un apartamento en Atlantic City?",
+      a: "Depende del tamaño y condición de las paredes. Una habitación típica cuesta entre $500 y $1,000. Llama al 609-377-4226 para un estimado gratis personalizado.",
+    },
+    {
+      q: "¿Hacen trabajos comerciales en Atlantic City?",
+      a: "Sí. Pintamos oficinas, locales comerciales, y propiedades de alquiler en toda la zona de Atlantic City. Ofrecemos horarios flexibles.",
+    },
+    {
+      q: "¿Cuánto tiempo toma pintar una casa en Atlantic City?",
+      a: "Una habitación típica se completa en un día. Una casa completa toma de 3 a 5 días dependiendo del tamaño y la preparación necesaria.",
+    },
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "¿Cuánto cuesta pintar un apartamento en Atlantic City?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Depende del tamaño y condición. Una habitación típica cuesta entre $500 y $1,000. Llama al 609-377-4226 para un estimado gratis.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Hacen trabajos comerciales en Atlantic City?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí. Pintamos oficinas, locales comerciales, y propiedades de alquiler en toda la zona de Atlantic City.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Cuánto tiempo toma pintar una casa en Atlantic City?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Una habitación típica se completa en un día. Una casa completa toma de 3 a 5 días dependiendo del tamaño y la preparación necesaria.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
   };
 
   const breadcrumbJsonLd = {
@@ -208,20 +203,7 @@ export default function PintoresAtlanticCityNJPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-8">Preguntas Frecuentes — Pintores en Atlantic City NJ</h2>
           </ScrollReveal>
           <div className="space-y-6">
-            {[
-              {
-                q: "¿Cuánto cuesta pintar un apartamento en Atlantic City?",
-                a: "Depende del tamaño y condición de las paredes. Una habitación típica cuesta entre $500 y $1,000. Llama al 609-377-4226 para un estimado gratis personalizado.",
-              },
-              {
-                q: "¿Hacen trabajos comerciales en Atlantic City?",
-                a: "Sí. Pintamos oficinas, locales comerciales, y propiedades de alquiler en toda la zona de Atlantic City. Ofrecemos horarios flexibles.",
-              },
-              {
-                q: "¿Cuánto tiempo toma pintar una casa en Atlantic City?",
-                a: "Una habitación típica se completa en un día. Una casa completa toma de 3 a 5 días dependiendo del tamaño y la preparación necesaria.",
-              },
-            ].map((faq) => (
+            {faqs.map((faq) => (
               <ScrollReveal key={faq.q}>
                 <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
                   <h3 className="text-[#1e3a5f] font-semibold text-lg mb-2">{faq.q}</h3>

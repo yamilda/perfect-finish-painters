@@ -54,43 +54,34 @@ export default function WallpaperRemovalPage() {
     url: "https://perfectfinishpainter.com/wallpaper-removal",
   };
 
+  // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
+  const faqs = [
+    {
+      q: "How much does wallpaper removal cost in NJ?",
+      a: "$1–$3 per square foot depending on layers and wall condition. Free estimates — call (609) 377-4226.",
+    },
+    {
+      q: "Can you paint the walls immediately after wallpaper removal?",
+      a: "No. Walls need repair, skim coating, priming, and drying before painting. We handle the full process so you get a lasting, professional finish.",
+    },
+    {
+      q: "Do you repair damage caused by wallpaper removal?",
+      a: "Yes. Wallpaper removal often tears drywall paper and reveals gouges or adhesive residue. We patch, skim coat, and prime before painting.",
+    },
+    {
+      q: "How long does wallpaper removal take?",
+      a: "A single room typically takes one to two days including wall prep. Multi-room projects are quoted individually based on scope.",
+    },
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How much does wallpaper removal cost in NJ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "$1-$3 per square foot depending on layers and wall condition. Free estimates — 609-377-4226.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can you paint the walls immediately after wallpaper removal?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "No. Walls need repair, skim coating, priming, and drying before painting. We handle the full process.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you repair damage caused by wallpaper removal?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. Wallpaper removal often tears drywall paper. We patch, skim coat, and prime before painting.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How long does wallpaper removal take?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "A single room typically takes one to two days including wall prep. Multi-room projects quoted individually.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
   };
 
   return (
@@ -223,30 +214,14 @@ export default function WallpaperRemovalPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-8">Wallpaper Removal FAQs — South Jersey</h2>
           </ScrollReveal>
           <div className="space-y-6">
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">How much does wallpaper removal cost in NJ?</h3>
-                <p className="text-[#64748b] leading-relaxed">$1–$3 per square foot depending on layers and wall condition. Free estimates — call (609) 377-4226.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">Can you paint the walls immediately after wallpaper removal?</h3>
-                <p className="text-[#64748b] leading-relaxed">No. Walls need repair, skim coating, priming, and drying before painting. We handle the full process so you get a lasting, professional finish.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">Do you repair damage caused by wallpaper removal?</h3>
-                <p className="text-[#64748b] leading-relaxed">Yes. Wallpaper removal often tears drywall paper and reveals gouges or adhesive residue. We patch, skim coat, and prime before painting.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">How long does wallpaper removal take?</h3>
-                <p className="text-[#64748b] leading-relaxed">A single room typically takes one to two days including wall prep. Multi-room projects are quoted individually based on scope.</p>
-              </div>
-            </ScrollReveal>
+            {faqs.map((faq) => (
+              <ScrollReveal key={faq.q}>
+                <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
+                  <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">{faq.q}</h3>
+                  <p className="text-[#64748b] leading-relaxed">{faq.a}</p>
+                </div>
+              </ScrollReveal>
+            ))}
           </div>
         </div>
       </section>

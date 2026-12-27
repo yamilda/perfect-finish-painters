@@ -104,11 +104,6 @@ const jsonLd = {
     "https://www.yelp.com/biz/perfect-finish-painters-mays-landing",
     "https://g.page/r/CYlKM00sLEMiEAI",
   ],
-  award: [
-    "5-Star Rated on Google",
-    "5-Star Rated on Facebook",
-    "Top Rated Painter on Yelp — Mays Landing",
-  ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Painting Services",

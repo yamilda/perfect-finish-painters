@@ -37,27 +37,26 @@ export const metadata: Metadata = {
 };
 
 export default function PintoresVinelandNJPage() {
+  // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
+  const faqs = [
+    {
+      q: "¿Cuánto cuesta pintar una casa en Vineland, NJ?",
+      a: "La mayoría de las habitaciones cuestan entre $500 y $1,000 dependiendo del tamaño y la condición de las paredes. Llama al 609-377-4226 para un estimado gratis y detallado.",
+    },
+    {
+      q: "¿Sirven toda la ciudad de Vineland?",
+      a: "Sí. Servimos todas las áreas de Vineland y los alrededores incluyendo Millville, Bridgeton y todo Cumberland County. No importa dónde estés en Vineland — llegamos.",
+    },
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "¿Cuánto cuesta pintar una casa en Vineland, NJ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "La mayoría de las habitaciones cuestan entre $500 y $1,000 dependiendo del tamaño y la condición. Llama al 609-377-4226 para un estimado gratis.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Sirven toda la ciudad de Vineland?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí. Servimos todas las áreas de Vineland y los alrededores incluyendo Millville, Bridgeton y todo Cumberland County.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
   };
 
   const breadcrumbJsonLd = {
@@ -169,16 +168,7 @@ export default function PintoresVinelandNJPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-8">Preguntas Frecuentes — Pintores en Vineland NJ</h2>
           </ScrollReveal>
           <div className="space-y-6">
-            {[
-              {
-                q: "¿Cuánto cuesta pintar una casa en Vineland, NJ?",
-                a: "La mayoría de las habitaciones cuestan entre $500 y $1,000 dependiendo del tamaño y la condición de las paredes. Llama al 609-377-4226 para un estimado gratis y detallado.",
-              },
-              {
-                q: "¿Sirven toda la ciudad de Vineland?",
-                a: "Sí. Servimos todas las áreas de Vineland y los alrededores incluyendo Millville, Bridgeton y todo Cumberland County. No importa dónde estés en Vineland — llegamos.",
-              },
-            ].map((faq) => (
+            {faqs.map((faq) => (
               <ScrollReveal key={faq.q}>
                 <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
                   <h3 className="text-[#1e3a5f] font-semibold text-lg mb-2">{faq.q}</h3>

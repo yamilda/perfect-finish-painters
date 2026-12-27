@@ -32,9 +32,9 @@ export default function SherwinWilliamsBanner() {
                 </svg>
                 Sherwin-Williams Paint
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold text-white mb-2">
+              <h2 className="text-xl sm:text-2xl font-bold text-white mb-2">
                 We Primarily Use Sherwin-Williams Premium Paint
-              </h3>
+              </h2>
               <p className="text-white/80 text-sm sm:text-base leading-relaxed max-w-2xl">
                 Our go-to paints are Sherwin-Williams premium lines, including{" "}
                 <span className="text-[#60a5fa] font-semibold">Duration</span> exterior with PermaLast&#174; technology for 70% higher film build that won&apos;t peel or blister, and{" "}

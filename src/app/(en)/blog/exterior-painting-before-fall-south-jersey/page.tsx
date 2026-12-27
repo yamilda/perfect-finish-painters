@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 
 export const metadata: Metadata = {
-  title: "Exterior Painting Before Fall in South Jersey | Perfect Finish",
+  title: "Exterior Painting Before Fall in South Jersey",
   description:
     "Late summer through early fall is the last great exterior painting window in South Jersey. See why the timing works and book your project at 609-377-4226.",
   openGraph: {

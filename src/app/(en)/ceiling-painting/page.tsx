@@ -3,6 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import TextPhotosLink from "@/components/TextPhotosLink";
 import PriceIncludesNote from "@/components/PriceIncludesNote";
@@ -56,43 +57,36 @@ export default function CeilingPaintingPage() {
     url: "https://perfectfinishpainter.com/ceiling-painting",
   };
 
+  // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
+  const faqs: { q: string; a: string; link?: { text: string; href: string } }[] = [
+    {
+      q: "How much does it cost to paint a ceiling in NJ?",
+      a: "$200–$600 depending on size, height, and condition. Free estimates — call (609) 377-4226.",
+      link: { text: "(609) 377-4226", href: "tel:+16093774226" },
+    },
+    {
+      q: "Do you paint popcorn ceilings or just remove them?",
+      a: "Both. We can paint over popcorn texture if it's in good condition, or remove it entirely for a smooth finish. See our popcorn ceiling removal page for details.",
+      link: { text: "popcorn ceiling removal", href: "/popcorn-ceiling-removal" },
+    },
+    {
+      q: "How many coats does a ceiling need?",
+      a: "Most ceilings need two coats for even coverage, especially when going from a dark color to white or covering water stains and discoloration.",
+    },
+    {
+      q: "Can you paint vaulted ceilings in Atlantic County homes?",
+      a: "Yes. We have the equipment and experience to safely paint high vaulted and cathedral ceilings with even, professional-quality coverage.",
+    },
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "How much does it cost to paint a ceiling in NJ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "$200-$600 depending on size, height, condition. Free estimates — 609-377-4226.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Do you paint popcorn ceilings or just remove them?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Both. Paint over if good condition, or remove for smooth finish. See our popcorn ceiling removal page.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "How many coats does a ceiling need?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Most need two coats for even coverage, especially going from dark to white or covering stains.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Can you paint vaulted ceilings in Atlantic County homes?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Yes. We have equipment and experience for high vaulted and cathedral ceilings safely.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
   };
 
   return (
@@ -225,30 +219,22 @@ export default function CeilingPaintingPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-8">Ceiling Painting FAQs — Atlantic County, NJ</h2>
           </ScrollReveal>
           <div className="space-y-6">
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">How much does it cost to paint a ceiling in NJ?</h3>
-                <p className="text-[#64748b] leading-relaxed">$200–$600 depending on size, height, and condition. Free estimates — call <a href="tel:+16093774226" className="text-[#2563eb] hover:underline">(609) 377-4226</a>.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">Do you paint popcorn ceilings or just remove them?</h3>
-                <p className="text-[#64748b] leading-relaxed">Both. We can paint over popcorn texture if it&apos;s in good condition, or remove it entirely for a smooth finish. See our <Link href="/popcorn-ceiling-removal" className="text-[#2563eb] hover:underline">popcorn ceiling removal</Link> page for details.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">How many coats does a ceiling need?</h3>
-                <p className="text-[#64748b] leading-relaxed">Most ceilings need two coats for even coverage, especially when going from a dark color to white or covering water stains and discoloration.</p>
-              </div>
-            </ScrollReveal>
-            <ScrollReveal>
-              <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
-                <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">Can you paint vaulted ceilings in Atlantic County homes?</h3>
-                <p className="text-[#64748b] leading-relaxed">Yes. We have the equipment and experience to safely paint high vaulted and cathedral ceilings with even, professional-quality coverage.</p>
-              </div>
-            </ScrollReveal>
+            {faqs.map((faq) => {
+              // The link sits on a phrase inside the answer, so the words stay exactly faq.a.
+              const [before, after] = faq.link ? faq.a.split(faq.link.text) : [faq.a, ""];
+              return (
+                <ScrollReveal key={faq.q}>
+                  <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
+                    <h3 className="text-lg font-semibold text-[#1e3a5f] mb-2">{faq.q}</h3>
+                    <p className="text-[#64748b] leading-relaxed">
+                      {before}
+                      {faq.link && <Link href={faq.link.href} className="text-[#2563eb] hover:underline">{faq.link.text}</Link>}
+                      {after}
+                    </p>
+                  </div>
+                </ScrollReveal>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -286,6 +272,17 @@ export default function CeilingPaintingPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does a Ceiling Painting Job Go?"
+        steps={[
+          { title: "Free Estimate", desc: "We look at the ceilings in person or from photos you send, then give you a written estimate." },
+          { title: "Protect the Room", desc: "We move furniture to the center of the room and cover it and the floors with drop cloths." },
+          { title: "Repair & Prime", desc: "We patch cracks and nail pops and seal water stains with stain-blocking primer." },
+          { title: "Paint", desc: "We cut in along the walls and trim, then roll the ceiling. Most ceilings need two coats." },
+          { title: "Cleanup & Walkthrough", desc: "We pick up the drop cloths, clean up, and walk the room with you." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">

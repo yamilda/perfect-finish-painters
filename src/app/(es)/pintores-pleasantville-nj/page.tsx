@@ -37,35 +37,30 @@ export const metadata: Metadata = {
 };
 
 export default function PintoresPleasantvilleNJPage() {
+  // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
+  const faqs = [
+    {
+      q: "¿Cuánto cuesta pintar una casa en Pleasantville, NJ?",
+      a: "Depende del tamaño y la condición de las paredes. La mayoría de las habitaciones cuestan entre $500 y $1,000. Llama al 609-377-4226 para un estimado gratis personalizado.",
+    },
+    {
+      q: "¿Ofrecen servicio de reparación de drywall en Pleasantville?",
+      a: "Sí. Reparamos huecos, grietas y daño por agua en paredes y techos antes de pintar. Servimos todo Pleasantville y las áreas cercanas.",
+    },
+    {
+      q: "¿Están licenciados para trabajar en New Jersey?",
+      a: "Sí. Tenemos licencia HIC del estado de NJ y seguro completo. Tu hogar está protegido con nosotros.",
+    },
+  ];
+
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "¿Cuánto cuesta pintar una casa en Pleasantville, NJ?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Depende del tamaño y la condición de las paredes. La mayoría de las habitaciones cuestan entre $500 y $1,000. Llama al 609-377-4226 para un estimado gratis.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Ofrecen servicio de reparación de drywall en Pleasantville?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí. Reparamos huecos, grietas y daño por agua en paredes y techos antes de pintar. Servimos todo Pleasantville y alrededores.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Están licenciados para trabajar en New Jersey?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Sí. Tenemos licencia HIC del estado de NJ y seguro completo. Licenciados y asegurados.",
-        },
-      },
-    ],
+    mainEntity: faqs.map((faq) => ({
+      "@type": "Question",
+      name: faq.q,
+      acceptedAnswer: { "@type": "Answer", text: faq.a },
+    })),
   };
 
   const breadcrumbJsonLd = {
@@ -216,20 +211,7 @@ export default function PintoresPleasantvilleNJPage() {
             <h2 className="text-3xl font-bold text-[#1e3a5f] mb-8">Preguntas Frecuentes — Pintores en Pleasantville NJ</h2>
           </ScrollReveal>
           <div className="space-y-6">
-            {[
-              {
-                q: "¿Cuánto cuesta pintar una casa en Pleasantville, NJ?",
-                a: "Depende del tamaño y la condición de las paredes. La mayoría de las habitaciones cuestan entre $500 y $1,000. Llama al 609-377-4226 para un estimado gratis personalizado.",
-              },
-              {
-                q: "¿Ofrecen servicio de reparación de drywall en Pleasantville?",
-                a: "Sí. Reparamos huecos, grietas y daño por agua en paredes y techos antes de pintar. Servimos todo Pleasantville y las áreas cercanas.",
-              },
-              {
-                q: "¿Están licenciados para trabajar en New Jersey?",
-                a: "Sí. Tenemos licencia HIC del estado de NJ y seguro completo. Tu hogar está protegido con nosotros.",
-              },
-            ].map((faq) => (
+            {faqs.map((faq) => (
               <ScrollReveal key={faq.q}>
                 <div className="bg-white rounded-xl p-6 shadow-sm border border-[#e2e8f0]">
                   <h3 className="text-[#1e3a5f] font-semibold text-lg mb-2">{faq.q}</h3>

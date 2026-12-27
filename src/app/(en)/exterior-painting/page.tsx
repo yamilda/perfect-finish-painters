@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FAQSection from "@/components/FAQSection";
 import FloatingCTA from "@/components/FloatingCTA";
+import JobSteps from "@/components/JobSteps";
 import ScrollReveal from "@/components/ScrollReveal";
 import { projectById } from "@/data/projects";
 import TextPhotosLink from "@/components/TextPhotosLink";
@@ -227,6 +228,18 @@ export default function ExteriorPaintingPage() {
           </p>
         </div>
       </section>
+
+      <JobSteps
+        heading="How Does an Exterior Painting Job Go?"
+        gray
+        steps={[
+          { title: "Free Estimate", desc: "We look at the house in person or from photos you send, then give you a written estimate." },
+          { title: "Wash & Protect", desc: "We power wash the surfaces and cover plants, walkways, and anything near the work that isn't getting painted." },
+          { title: "Prep", desc: "We scrape loose paint, sand rough spots, caulk gaps, and prime bare wood and problem areas." },
+          { title: "Paint", desc: "We apply the finish coats the surface needs, typically two. We primarily use Sherwin-Williams Duration and can use another brand if you ask." },
+          { title: "Walkthrough & Cleanup", desc: "We walk the house with you, touch up anything we find, and clean up before we leave." },
+        ]}
+      />
 
       <section className="py-16 px-4 sm:px-6 lg:px-8 bg-[#1e3a5f]">
         <div className="max-w-3xl mx-auto text-center">
