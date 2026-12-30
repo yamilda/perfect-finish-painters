@@ -41,11 +41,11 @@ export default function KitchenDrywallRepairPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: "Kitchen Drywall Repair & Repaint in South Jersey",
-    image: "https://perfectfinishpainter.com/projects/kitchen-drywall-repair.webp",
+    image: "https://perfectfinishpainter.com/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
     datePublished: "2026-06-07",
-    dateModified: "2026-06-07",
+    dateModified: "2026-12-30",
     description: "A recent kitchen drywall repair and repaint in South Jersey — patched, damaged drywall made seamless and freshly painted.",
   };
 
@@ -78,19 +78,19 @@ export default function KitchenDrywallRepairPost() {
 
           <figure className="mb-8 rounded-2xl overflow-hidden shadow-lg">
             <Image
-              src="/projects/kitchen-drywall-repair.webp"
-              alt="Kitchen drywall repair before and after — a patched, damaged wall made seamless and repainted in South Jersey"
-              width={1600}
-              height={1065}
+              src="/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp"
+              alt="Before and after of a kitchen corner in Somers Point, NJ: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets"
+              width={1440}
+              height={960}
               className="w-full h-auto"
               priority
             />
-            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Before &amp; after: a damaged, patched wall behind the counter — repaired seamless and repainted.</figcaption>
+            <figcaption className="text-sm text-[#64748b] px-4 py-2 bg-[#f8fafc]">Before &amp; after in Somers Point: a damaged, patched wall behind the counter — repaired seamless and repainted.</figcaption>
           </figure>
 
           <div className="prose prose-lg max-w-none text-[#374151] space-y-6">
             <p className="text-lg leading-relaxed">
-              Kitchens take a beating. Plumbing access, an old backsplash removal, a wall outlet that got chewed up — and you&apos;re left with gouged, patched drywall that catches the eye every time you walk in. This South Jersey kitchen had exactly that: a rough, cut-up section of wall behind the counter. The fix isn&apos;t just slapping mud on it — it&apos;s repairing it so the patch disappears.
+              Kitchens take a beating. Plumbing access, an old backsplash removal, a wall outlet that got chewed up — and you&apos;re left with gouged, patched drywall that catches the eye every time you walk in. This kitchen in Somers Point had exactly that: a rough, cut-up section of wall behind the counter. The fix isn&apos;t just slapping mud on it — it&apos;s repairing it so the patch disappears.
             </p>
 
             <h2 className="text-2xl font-bold text-[#1e3a5f] mt-10 mb-4">What Did This Kitchen Drywall Repair Involve?</h2>

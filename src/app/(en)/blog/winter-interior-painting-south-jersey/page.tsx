@@ -44,8 +44,8 @@ export default function WinterInteriorPaintingPost() {
     image: "https://perfectfinishpainter.com/projects/bedroom-painting-before-after-estell-manor-nj.webp",
     author: { "@type": "Person", name: "Brandon Panameno", url: "https://perfectfinishpainter.com/about" },
     publisher: { "@type": "Organization", name: "Perfect Finish Painters", logo: { "@type": "ImageObject", url: "https://perfectfinishpainter.com/logo.webp" } },
-    datePublished: "2027-01-04",
-    dateModified: "2027-01-04",
+    datePublished: "2026-12-30",
+    dateModified: "2026-12-30",
     description: "Is winter a good time to paint inside? Yes. How cold weather affects drying, what to book, and typical wait times. Call (609) 377-4226 for a free quote.",
   };
 
@@ -71,7 +71,7 @@ export default function WinterInteriorPaintingPost() {
 
       <article className="pt-8 pb-16 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto">
-          <span className="text-[#94a3b8] text-sm">Seasonal Guide · January 2027</span>
+          <span className="text-[#94a3b8] text-sm">Seasonal Guide · December 30, 2026</span>
           <h1 className="text-4xl sm:text-5xl font-bold text-[#1e3a5f] mt-2 mb-8">
             Is Winter a Good Time to Paint Inside Your South Jersey Home?
           </h1>

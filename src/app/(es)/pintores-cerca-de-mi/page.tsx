@@ -37,6 +37,13 @@ export const metadata: Metadata = {
   },
 };
 
+// Towns with their own Spanish page. The rest of the list stays plain text.
+const ES_TOWN_PAGES: Record<string, string> = {
+  "Vineland": "/pintores-vineland-nj",
+  "Pleasantville": "/pintores-pleasantville-nj",
+  "Atlantic City": "/pintores-atlantic-city-nj-es",
+};
+
 export default function PintoresCercaDeMiPage() {
   // One list feeds both the visible FAQ and the FAQPage schema, so they always match.
   const faqs = [
@@ -205,11 +212,17 @@ export default function PintoresCercaDeMiPage() {
           <div className="flex flex-wrap gap-3">
             {/* Derived from service-areas.ts so this list can't drift from the
                 cities the schema and the English site actually claim. */}
-            {serviceAreas.map((a) => a.name).map((city) => (
-              <span key={city} className="bg-white border border-[#e2e8f0] rounded-full px-4 py-2 text-sm text-[#374151] shadow-sm">
-                {city}, NJ
-              </span>
-            ))}
+            {serviceAreas.map((a) => a.name).map((city) =>
+              ES_TOWN_PAGES[city] ? (
+                <Link key={city} href={ES_TOWN_PAGES[city]} className="bg-white border border-[#2563eb]/40 rounded-full px-4 py-2 text-sm text-[#2563eb] font-medium shadow-sm hover:bg-[#2563eb] hover:text-white transition-colors">
+                  {city}, NJ
+                </Link>
+              ) : (
+                <span key={city} className="bg-white border border-[#e2e8f0] rounded-full px-4 py-2 text-sm text-[#374151] shadow-sm">
+                  {city}, NJ
+                </span>
+              ),
+            )}
           </div>
         </div>
       </section>

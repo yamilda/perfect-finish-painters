@@ -159,10 +159,10 @@ const projects = [
   // radiator file, which was really the Linwood black floor. "Kitchen Cabinet Update" was
   // a drywall repair, so it is retitled.
   {
-    src: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",
-    alt: "Before and after of a kitchen corner: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets",
+    src: "/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp",
+    alt: "Before and after of a kitchen corner in Somers Point, NJ: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets",
     category: "Drywall",
-    title: "Kitchen Drywall Repair",
+    title: "Kitchen Drywall Repair, Somers Point",
     desc: "Open drywall cutouts along the kitchen wall patched, finished smooth and painted to match.",
   },
   {

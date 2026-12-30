@@ -73,6 +73,10 @@ const nextConfig: NextConfig = {
         ["/projects/popcorn-ceiling-removal-drywall-mays-landing-nj.webp", "/projects/popcorn-ceiling-removal-drywall-egg-harbor-township-nj.webp"],
         ["/projects/popcorn-ceiling-removal-after-mays-landing-nj.webp", "/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp"],
         ["/videos/brush-cut-in-vineland-nj.mp4", "/videos/cutting-in-by-hand-vineland-nj.mp4"],
+        // Dec 30, 2026: the kitchen drywall repair is in Somers Point, not Northfield. Both old
+        // files (small logo, wrong town) go to Brandon's plain photo.
+        ["/kitchen-drywall-repair-painting-before-after-northfield-nj.webp", "/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp"],
+        ["/projects/kitchen-drywall-repair.webp", "/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp"],
       ] as const).map(([source, destination]) => ({ source, destination, permanent: true })),
     ];
   },

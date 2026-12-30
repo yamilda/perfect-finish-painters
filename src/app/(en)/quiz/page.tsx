@@ -44,6 +44,7 @@ const SITE_SERVICE_TO_SENKU: Record<string, string> = {
   "drywall-repair": "drywall",
   flooring: "flooring",
   "epoxy-floor-coating": "flooring",
+  "govee-permanent-lighting": "govee-lighting",
 };
 
 const PAGE_SLUG = /^[a-z0-9-]{2,40}$/;

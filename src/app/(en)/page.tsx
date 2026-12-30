@@ -60,7 +60,7 @@ const services = [
     title: "Popcorn Ceiling Removal",
     desc: "Scraped, skim coated smooth, primed and painted.",
     image: "/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp",
-    alt: "Smooth, freshly textured and painted ceiling after popcorn removal in an Egg Harbor Township, NJ home",
+    alt: "New knockdown-textured ceiling, painted white, after popcorn removal in an Egg Harbor Township, NJ home",
     href: "/popcorn-ceiling-removal",
   },
   {
@@ -237,14 +237,6 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <Header />
-
-      {/* Preload the hero's background photo — now the LCP element behind the navy overlay */}
-      <link
-        rel="preload"
-        as="image"
-        href="/projects/open-concept-living-dining.webp"
-        fetchPriority="high"
-      />
 
       {/* Hero Section — split: brand + CTA on the left, "tough jobs we tackle" showcase on the right.
           Real finished-room photo sits behind a navy gradient overlay so the background reads as
@@ -559,7 +551,7 @@ export default function Home() {
             </ScrollReveal>
 
             {[
-              { img: "/projects/kitchen-drywall-repair.webp", label: "Kitchen drywall repair & repaint", href: "/blog/kitchen-drywall-repair-south-jersey" },
+              { img: "/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp", label: "Kitchen drywall repair & repaint", href: "/blog/kitchen-drywall-repair-south-jersey", place: "Somers Point", alt: "Before and after of a kitchen corner in Somers Point, NJ: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets" },
               { img: "/projects/bathroom-white-to-blue-before-after-upper-township-nj.webp", label: "Bathroom repaint", href: "/blog/bathroom-repaint-south-jersey" },
               { img: "/projects/living-room-accent-wall.webp", label: "Living room accent wall", href: "/blog/accent-wall-painting-south-jersey" },
               { img: "/projects/open-concept-living-dining.webp", label: "Open-concept living & dining refresh", href: "/blog/open-concept-living-dining-repaint-south-jersey" },
@@ -569,7 +561,7 @@ export default function Home() {
                   <div className="relative aspect-[16/9] overflow-hidden">
                     <Image
                       src={p.img}
-                      alt={`${p.label} before and after in South Jersey`}
+                      alt={p.alt ?? `${p.label} before and after in South Jersey`}
                       fill
                       sizes="(max-width: 640px) 100vw, 33vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -577,7 +569,7 @@ export default function Home() {
                   </div>
                   <div className="p-4">
                     <h3 className="text-base font-bold text-[#1e3a5f]">{p.label}</h3>
-                    <p className="text-[#64748b] text-xs mt-0.5">South Jersey</p>
+                    <p className="text-[#64748b] text-xs mt-0.5">{p.place ?? "South Jersey"}</p>
                   </div>
                 </Link>
               </ScrollReveal>

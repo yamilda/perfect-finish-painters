@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // The 2026-11-10 pass updated
   // alt text, social cards, and metadata across the site.
   const defaultDate = '2026-11-10'
-  const homeDate = '2027-01-04'
+  const homeDate = '2026-12-30'
   const summerBlogDate = '2026-11-10'
   const goveeDate = '2026-11-25'
   // 2026-11-25: exterior page projects/FAQ, flat-vs-satin title + quick answer, blog index title.
@@ -28,7 +28,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }))
 
-  return [
+  // 2026-12-30: New Year launch. Every page listed here went live that day with changed
+  // text, photos or links (town corrections, plain job photos, new jobs, winter update).
+  // Compared page by page against the site as it was before the launch.
+  const launchDate = '2026-12-30'
+  const launchUpdated = new Set([
+    '/', '/blog', '/blog/accent-wall-painting-south-jersey', '/blog/bathroom-repaint-south-jersey',
+    '/blog/best-exterior-paint-south-jersey', '/blog/cedar-siding-repair-south-jersey', '/blog/difference-between-flat-and-satin-paint-finish',
+    '/blog/exterior-painting-before-fall-south-jersey', '/blog/exterior-painting-south-jersey',
+    '/blog/garage-drywall-finishing-south-jersey', '/blog/govee-permanent-lighting-painters-south-jersey',
+    '/blog/kitchen-drywall-repair-south-jersey', '/blog/summer-interior-painting-south-jersey',
+    '/blog/wallpaper-removal-repaint-south-jersey', '/blog/winter-interior-painting-south-jersey',
+    '/ceiling-painting', '/commercial-painting', '/deck-staining', '/drywall-repair', '/epoxy-floor-coating',
+    '/exterior-painting', '/fence-staining', '/flooring', '/garage-door-painting', '/garage-makeovers',
+    '/interior-painting', '/our-work', '/painters-absecon-nj', '/painters-atlantic-city-nj', '/painters-brigantine-nj',
+    '/painters-egg-harbor-township-nj', '/painters-estell-manor-nj', '/painters-galloway-nj', '/painters-linwood-nj',
+    '/painters-margate-nj', '/painters-mays-landing-nj', '/painters-northfield-nj', '/painters-somers-point-nj',
+    '/painters-ventnor-nj', '/painters-vineland-nj', '/pintores-cerca-de-mi', '/popcorn-ceiling-removal',
+    '/services', '/shed-restoration', '/wallpaper-removal',
+  ])
+
+  const entries: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
       lastModified: homeDate,
@@ -211,7 +231,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blog/kitchen-drywall-repair-south-jersey`,
-      lastModified: defaultDate,
+      lastModified: '2026-12-30',
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
@@ -223,7 +243,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/blog/winter-interior-painting-south-jersey`,
-      lastModified: '2027-01-04',
+      lastModified: '2026-12-30',
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     },
@@ -313,4 +333,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     ...cityPages,
   ]
+
+  return entries.map((entry) =>
+    launchUpdated.has(entry.url.slice(baseUrl.length) || '/') ? { ...entry, lastModified: launchDate } : entry,
+  )
 }

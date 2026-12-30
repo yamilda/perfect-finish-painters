@@ -24,7 +24,7 @@ const services: ServiceCard[] = [
     featured: true,
     href: "/popcorn-ceiling-removal",
     image: "/projects/popcorn-ceiling-removal-after-egg-harbor-township-nj.webp",
-    alt: "Smooth, freshly textured and painted ceiling after popcorn removal in an Egg Harbor Township, NJ home",
+    alt: "New knockdown-textured ceiling, painted white, after popcorn removal in an Egg Harbor Township, NJ home",
     shortDesc: "Dated popcorn texture scraped off, skim coated smooth, primed, and painted, with the room masked to keep dust contained.",
     details: [
       "Room masked & floors covered",
@@ -124,8 +124,9 @@ const services: ServiceCard[] = [
   {
     title: "Cabinet Painting",
     href: "/cabinet-painting",
-    image: "/kitchen-drywall-repair-painting-before-after-northfield-nj.webp",
-    alt: "Before and after of a kitchen corner: open drywall cutouts along a gray wall, then a finished wall with white shaker cabinets, a built-in microwave, and a gray veined counter",
+    // No job photo yet: Brandon has no finished cabinet job photos (Dec 29, 2026). The
+    // kitchen photo that was here is a drywall repair, so the card shows the brand
+    // gradient until he sends a real cabinet job.
     shortDesc: "Transform your kitchen for a fraction of replacement cost with professional cabinet painting.",
     details: [
       "Full kitchen cabinet painting",
