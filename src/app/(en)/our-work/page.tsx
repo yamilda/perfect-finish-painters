@@ -5,6 +5,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FloatingCTA from "@/components/FloatingCTA";
 import ScrollReveal from "@/components/ScrollReveal";
+import Breadcrumbs from "@/components/Breadcrumbs";
 import OurWorkGallery from "@/components/OurWorkGallery";
 import JobReels from "@/components/JobReels";
 
@@ -63,7 +64,7 @@ export default function OurWorkPage() {
       />
 
       {/* Hero */}
-      <section className="pt-36 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+      <section className="pt-28 sm:pt-36 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
         <div className="absolute inset-0 bg-[#1e3a5f]">
           <Image
             src="/projects/shed-painting-before-after-hamilton-township-nj.webp"
@@ -74,6 +75,9 @@ export default function OurWorkPage() {
             sizes="100vw"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-[#1e3a5f]/80 via-[#1e3a5f]/60 to-[#1e3a5f]" />
+        </div>
+        <div className="max-w-4xl mx-auto mb-8 relative z-10">
+          <Breadcrumbs items={breadcrumbJsonLd.itemListElement} dark />
         </div>
         <div className="max-w-4xl mx-auto text-center relative z-10">
           <ScrollReveal>

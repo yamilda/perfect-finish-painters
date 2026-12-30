@@ -174,7 +174,7 @@ export default function WallpaperRemovalPage() {
               <div>
                 <h3 className="text-xl font-semibold text-[#1e3a5f] mb-3">Paint-Ready Wall Prep &amp; Priming</h3>
                 <p className="text-[#64748b] leading-relaxed">
-                  After wallpaper is removed and walls are repaired, proper priming is essential before any paint goes on. We apply a high-quality primer that seals the repaired surface, blocks residual adhesive stains, and provides a uniform base for paint. From there, we can handle the full <Link href="/interior-painting" className="text-[#2563eb] hover:underline">interior painting</Link> so you get a complete transformation — from dated wallpaper to a beautiful, modern painted finish.
+                  After wallpaper is removed and walls are repaired, proper priming is essential before any paint goes on. We apply a high-quality primer that seals the repaired surface, blocks residual adhesive stains, and provides a uniform base for paint. From there, we can handle the full <Link href="/interior-painting" className="text-[#2563eb] hover:underline">interior painting</Link> so you get a complete transformation — from dated wallpaper to a beautiful, modern painted finish. More in our post on <Link href="/blog/wallpaper-removal-repaint-south-jersey" className="text-[#2563eb] hover:underline">what wallpaper removal and a repaint really involve</Link>.
                 </p>
               </div>
             </ScrollReveal>

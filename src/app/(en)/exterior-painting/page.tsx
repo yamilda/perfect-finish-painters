@@ -152,7 +152,7 @@ export default function ExteriorPaintingPage() {
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">House Painting for South Jersey Shore Properties</h3>
           <p className="text-[#64748b] mb-4">For homes in Margate, Ventnor, and Brigantine, salt air is the enemy. We use mildew-resistant primers and top-coat paints rated for coastal environments. Our exterior jobs in shore towns are built to last through nor&apos;easters, salt spray, and intense summer sun.</p>
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Siding, Shutters, Doors &amp; Trim Painting</h3>
-          <p className="text-[#64748b] mb-4">We paint all exterior surfaces — vinyl and wood siding, shutters, front doors, garage doors, fascia, and trim. Every surface gets proper prep including power washing, scraping, and priming before paint goes on.</p>
+          <p className="text-[#64748b] mb-4">We paint all exterior surfaces — vinyl and wood siding, shutters, front doors, garage doors, fascia, and trim. Every surface gets proper prep including power washing, scraping, and priming before paint goes on. Have cedar siding? Read <Link href="/blog/cedar-siding-repair-south-jersey" className="text-[#2563eb] hover:underline">how we handle cedar siding repair</Link>.</p>
           <h3 className="text-xl font-semibold text-[#1e3a5f] mt-8 mb-3">Surface Prep — Power Washing, Scraping &amp; Priming</h3>
           <p className="text-[#64748b] mb-4">Proper prep is what separates a paint job that lasts from one that peels in two years. We power wash all surfaces, scrape loose paint, sand rough spots, caulk gaps, and apply primer before the finish coat. This is non-negotiable on every job.</p>
           <h2 className="text-2xl font-bold text-[#1e3a5f] mt-12 mb-4">How Often Should You Repaint Your Home in NJ?</h2>
@@ -212,7 +212,7 @@ export default function ExteriorPaintingPage() {
             Late spring through early fall. Exterior paint needs a dry surface, no rain in the forecast while it cures, and air and surface temperatures above the minimum printed on the can. In South Jersey that usually means May through October, with spring and early fall the easiest stretches because the summer heat and humidity aren&apos;t working against the paint.
           </p>
           <p className="text-[#64748b] text-lg leading-relaxed">
-            Spring calendars fill up fast, so the best time to get your estimate is before the season starts. For more on timing and products, read <Link href="/blog/exterior-painting-before-fall-south-jersey" className="text-[#2563eb] hover:underline">why to paint your exterior before fall</Link> and <Link href="/blog/best-exterior-paint-south-jersey" className="text-[#2563eb] hover:underline">the best exterior paint for South Jersey homes</Link>.
+            Spring calendars fill up fast, so the best time to get your estimate is before the season starts. For more on timing and products, read <Link href="/blog/exterior-painting-before-fall-south-jersey" className="text-[#2563eb] hover:underline">why to paint your exterior before fall</Link>, <Link href="/blog/best-exterior-paint-south-jersey" className="text-[#2563eb] hover:underline">the best exterior paint for South Jersey homes</Link>, and <Link href="/blog/exterior-painting-south-jersey" className="text-[#2563eb] hover:underline">what a professional exterior paint job does for curb appeal</Link>.
           </p>
         </div>
       </section>

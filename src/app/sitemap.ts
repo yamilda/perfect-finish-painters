@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/painters-egg-harbor-township-nj', '/painters-estell-manor-nj', '/painters-galloway-nj', '/painters-linwood-nj',
     '/painters-margate-nj', '/painters-mays-landing-nj', '/painters-northfield-nj', '/painters-somers-point-nj',
     '/painters-ventnor-nj', '/painters-vineland-nj', '/pintores-cerca-de-mi', '/popcorn-ceiling-removal',
-    '/services', '/shed-restoration', '/wallpaper-removal',
+    '/services', '/shed-restoration', '/wallpaper-removal', '/govee-permanent-lighting', '/reviews',
   ])
 
   const entries: MetadataRoute.Sitemap = [

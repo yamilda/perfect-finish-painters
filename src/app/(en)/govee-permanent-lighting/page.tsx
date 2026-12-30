@@ -252,7 +252,7 @@ export default function GoveePermanentLightingPage() {
             Govee permanent outdoor lights go up once. The track lives under your roofline year-round, and the colors change from your phone — warm white for ordinary evenings, orange in October, red and green in December, team colors on a Sunday. No ladder, no storage bin, no untangling.
           </p>
           <p className="text-[#64748b] text-lg mb-8 leading-relaxed">
-            Here&apos;s why a <strong className="text-[#1e3a5f]">painting contractor</strong> is the right crew for it: we are already on ladders at your fascia, trim, and roofline all season. The same crew that cuts a clean line where trim meets siding is the crew that keeps a light channel dead straight across the front of your house, sets screws flush without tearing paint.
+            Here&apos;s why a <strong className="text-[#1e3a5f]">painting contractor</strong> is the right crew for it: we are already on ladders at your fascia, trim, and roofline all season. The same crew that cuts a clean line where trim meets siding is the crew that keeps a light channel dead straight across the front of your house, sets screws flush without tearing paint. More in our post on <Link href="/blog/govee-permanent-lighting-painters-south-jersey" className="text-[#2563eb] hover:underline">why a painter should install your Govee lighting</Link>.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <Link href="/quiz?service=govee-lighting" className="bg-[#2563eb] hover:bg-[#1d4ed8] text-white px-8 py-4 rounded-full text-lg font-semibold transition-colors inline-flex items-center justify-center gap-2 shadow-lg">
