@@ -43,6 +43,7 @@ const galleryCategory: Record<string, string> = {
   "northfield-steps": "Exterior",
   "hamilton-front": "Exterior",
   "hamilton-tv-wall": "Drywall",
+  "somers-point-kitchen": "Drywall",
   "somers-point-bedroom": "Drywall",
   "somers-point-hallway": "Drywall",
   "somers-point-workshop": "Flooring",
@@ -157,14 +158,8 @@ const projects = [
   // "Created in Collageable" stamp or black bars and no clean version (basement ceiling
   // painted black, ceiling restoration, siding refresh), the whole-house collage, and the
   // radiator file, which was really the Linwood black floor. "Kitchen Cabinet Update" was
-  // a drywall repair, so it is retitled.
-  {
-    src: "/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp",
-    alt: "Before and after of a kitchen corner in Somers Point, NJ: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets",
-    category: "Drywall",
-    title: "Kitchen Drywall Repair, Somers Point",
-    desc: "Open drywall cutouts along the kitchen wall patched, finished smooth and painted to match.",
-  },
+  // a drywall repair in Somers Point; since Dec 30, 2026 that job comes from
+  // src/data/projects.ts ("somers-point-kitchen"), so it has no card here.
   {
     src: "/basement-wall-painting-egg-harbor-township-nj.webp",
     alt: "A basement corner with freshly painted white walls, exposed wooden ceiling beams, plastic insulation sheeting on some walls, a small wooden shelf holding household items, hanging coats, and a white staircase railing.",

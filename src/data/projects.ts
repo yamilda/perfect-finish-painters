@@ -554,6 +554,22 @@ export const projects: Project[] = [
       alt: "Before and after of a room in Hamilton Township, NJ: open studs, then a finished recessed TV wall",
     },
   },
+  // Town from Brandon's plain photo of this job (Dec 29, 2026): Somers Point, not
+  // Northfield. A drywall repair and repaint; it is not cabinet work.
+  {
+    id: "somers-point-kitchen",
+    place: "Somers Point",
+    townSlug: "painters-somers-point-nj",
+    title: "Kitchen drywall repair and painting",
+    summary: "Open drywall cutouts along the kitchen wall above the counter patched, finished smooth and painted to match.",
+    service: { label: "Drywall repair & finishing", href: "/drywall-repair" },
+    photo: {
+      src: "/projects/kitchen-drywall-repair-painting-before-after-somers-point-nj.webp",
+      width: 1440,
+      height: 960,
+      alt: "Before and after of a kitchen corner in Somers Point, NJ: open drywall cutouts along a gray wall, then the wall patched, finished smooth and painted beside white shaker cabinets",
+    },
+  },
   {
     id: "somers-point-bedroom",
     place: "Somers Point",
